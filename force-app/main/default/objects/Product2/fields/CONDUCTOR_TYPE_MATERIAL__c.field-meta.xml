@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CONDUCTOR_TYPE_MATERIAL__c</fullName>
+    <label>CONDUCTOR TYPE / MATERIAL</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Product_Category__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Stranded Aluminium Conductor</fullName>
+                <default>false</default>
+                <label>Stranded Aluminium Conductor</label>
+            </value>
+            <value>
+                <fullName>Stranded Annealed Bare Copper Conductor</fullName>
+                <default>false</default>
+                <label>Stranded Annealed Bare Copper Conductor</label>
+            </value>
+            <value>
+                <fullName>Stranded Annealed Tinned Copper Conductor</fullName>
+                <default>false</default>
+                <label>Stranded Annealed Tinned Copper Conductor</label>
+            </value>
+            <value>
+                <fullName>Solid Aluminium Conductor</fullName>
+                <default>false</default>
+                <label>Solid Aluminium Conductor</label>
+            </value>
+            <value>
+                <fullName>Solid Bare Copper Conductor</fullName>
+                <default>false</default>
+                <label>Solid Bare Copper Conductor</label>
+            </value>
+            <value>
+                <fullName>Stranded Bare Copper Conductor</fullName>
+                <default>false</default>
+                <label>Stranded Bare Copper Conductor</label>
+            </value>
+            <value>
+                <fullName>Aluminium Flexible Wire (Class 5)</fullName>
+                <default>false</default>
+                <label>ALUMINIUM FLEXIBLE WIRE (CLASS 5)</label>
+            </value>
+            <value>
+                <fullName>Annealed Bare Copper Conductor (Class 5)</fullName>
+                <default>false</default>
+                <label>ANNEALED BARE COPPER CONDUCTOR (CLASS 5)</label>
+            </value>
+            <value>
+                <fullName>Annealed Tinned Copper Conductor (Class 5)</fullName>
+                <default>false</default>
+                <label>ANNEALED TINNED COPPER CONDUCTOR (CLASS 5)</label>
+            </value>
+            <value>
+                <fullName>SOLID ALUMINIUM</fullName>
+                <default>false</default>
+                <label>SOLID ALUMINIUM</label>
+            </value>
+            <value>
+                <fullName>STANDARD ALUMINIUM</fullName>
+                <default>false</default>
+                <label>STANDARD ALUMINIUM</label>
+            </value>
+            <value>
+                <fullName>SOLID BARE COPPER</fullName>
+                <default>false</default>
+                <label>SOLID BARE COPPER</label>
+            </value>
+            <value>
+                <fullName>STANDARD BARE COPPER</fullName>
+                <default>false</default>
+                <label>STANDARD BARE COPPER</label>
+            </value>
+            <value>
+                <fullName>TINNED COPPER</fullName>
+                <default>false</default>
+                <label>TINNED COPPER</label>
+            </value>
+            <value>
+                <fullName>FLEXIBLE COPPER</fullName>
+                <default>false</default>
+                <label>FLEXIBLE COPPER</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Stranded Aluminium Conductor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <valueName>Stranded Annealed Bare Copper Conductor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Stranded Annealed Tinned Copper Conductor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Solid Aluminium Conductor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Solid Bare Copper Conductor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Stranded Bare Copper Conductor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Aluminium Flexible Wire (Class 5)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Annealed Bare Copper Conductor (Class 5)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Annealed Tinned Copper Conductor (Class 5)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>SOLID ALUMINIUM</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>STANDARD ALUMINIUM</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>SOLID BARE COPPER</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>STANDARD BARE COPPER</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>TINNED COPPER</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>FLEXIBLE COPPER</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

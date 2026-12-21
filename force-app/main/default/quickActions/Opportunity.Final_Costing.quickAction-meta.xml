@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Update Costing Sub Stage &amp; the Final Costing</description>
+    <flowDefinition>FG_Opportunity_Field_Update</flowDefinition>
+    <label>Final Costing</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

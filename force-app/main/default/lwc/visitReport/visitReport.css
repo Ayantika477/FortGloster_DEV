@@ -1,0 +1,222 @@
+/* ─── Wrapper ─── */
+.table-wrapper {
+    overflow: auto;
+    max-height: 500px;
+    position: relative;
+    display: block;
+}
+.table-wrapper::-webkit-scrollbar { height: 6px; width: 6px; }
+.table-wrapper::-webkit-scrollbar-thumb { background: #bbb; border-radius: 10px; }
+.table-wrapper::-webkit-scrollbar-track { background: #f1f1f1; }
+
+/* ─── Table base ─── */
+.custom-table {
+    border-collapse: collapse;
+    width: max-content;
+    min-width: 100%;
+    font-size: 12.5px;
+    table-layout: auto;
+}
+
+/* ─── Sticky header ─── */
+.custom-table thead { position: sticky; top: 0; z-index: 30; }
+.custom-table thead th {
+    position: sticky;
+    top: 0;
+    background: #1a3a5c;
+    color: #e8f0f9;
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 10px 14px;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 2px solid #0d2a47;
+    white-space: nowrap;
+    text-align: left;
+    z-index: 31;
+}
+
+/* ─── Sticky column widths ─── */
+.sticky-col { position: sticky; z-index: 20; }
+.first  { left: 0;     min-width: 155px; max-width: 155px; }
+.second { left: 155px; min-width: 165px; max-width: 165px;
+          border-right: 2px solid #c5cdd8 !important; }
+
+/* ─── Sticky header corners — highest z-index ─── */
+.custom-table thead th.first  { z-index: 42; }
+.custom-table thead th.second { z-index: 41; border-right: 2px solid rgba(255,255,255,0.2) !important; }
+
+/* ─── Body cells ─── */
+.custom-table td {
+    border-right: 1px solid #e8ebee;
+    border-bottom: 1px solid #e8ebee;
+    padding: 8px 14px;
+    background: #ffffff;
+    white-space: nowrap;
+    vertical-align: middle;
+    color: #1a1a1a;
+}
+
+/* ─── Data rows ─── */
+tr.data-row td                          { background: #ffffff; }
+tr.data-row td.sticky-col               { background: #ffffff; }
+tr.data-row:nth-child(even) td          { background: #f4f8fd; }
+tr.data-row:nth-child(even) td.sticky-col { background: #f4f8fd; }
+tr.data-row:hover td                    { background: #ddeeff !important; }
+tr.data-row:hover td.sticky-col         { background: #ddeeff !important; }
+
+/* ─── USER header row — light bg, DARK text so name is visible ─── */
+tr.user-row td {
+    background: #d6e8f7 !important;
+    color: #0d2a47 !important;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 10px 14px;
+    border-top: 2px solid #b3cfe8;
+    border-bottom: 1px solid #b3cfe8;
+}
+tr.user-row td.sticky-col { background: #d6e8f7 !important; }
+
+/* ─── LOG header row ─── */
+tr.log-row td {
+    background: #eaf3fb !important;
+    color: #2c5f8a !important;
+    font-size: 12px;
+    padding: 7px 14px;
+    border-bottom: 1px solid #cddff0;
+}
+tr.log-row td.sticky-col { background: #eaf3fb !important; }
+tr.log-row a { color: #0176d3; font-weight: 500; text-decoration: none; }
+tr.log-row a:hover { text-decoration: underline; }
+
+/* ─── Links ─── */
+.custom-table a { color: #0176d3; text-decoration: none; }
+.custom-table a:hover { text-decoration: underline; }
+
+/* ─── KM badge ─── */
+.km-badge {
+    display: inline-block;
+    background: #eaf3de;
+    color: #27500a;
+    border: 1px solid #97c459;
+    border-radius: 999px;
+    padding: 2px 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* ─── No data ─── */
+.no-data {
+    text-align: center;
+    padding: 48px;
+    font-size: 13px;
+    color: #999;
+    background: #fafafa;
+}
+
+/* ───────── FILTER BAR ───────── */
+.filter-bar {
+    background: #ffffff;
+    padding: 14px 18px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    align-items: flex-end;
+    gap: 12px;
+}
+
+/* Date inputs */
+.filter-bar lightning-input {
+    min-width: 180px;
+}
+
+/* Labels */
+.filter-bar label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #444;
+}
+
+/* Buttons container */
+.filter-bar .slds-col {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Load button (primary) */
+.filter-bar lightning-button[variant="brand"] button {
+    background: #1b75d0;
+    border-radius: 20px;
+    padding: 0 16px;
+    font-weight: 600;
+}
+
+/* Secondary buttons */
+.filter-bar lightning-button:not([variant="brand"]) button {
+    border-radius: 20px;
+    padding: 0 14px;
+    background: #f4f6f9;
+    border: 1px solid #d1d5db;
+    font-weight: 500;
+}
+
+/* Hover effect */
+.filter-bar lightning-button button:hover {
+    transform: translateY(-1px);
+    transition: 0.2s ease;
+}
+
+
+/* ───────── FILTER BAR FIXED ───────── */
+.filter-bar {
+    background: #ffffff;
+    padding: 8px 12px;            /* 🔥 reduce height */
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+
+    display: flex !important;     /* 🔥 override SLDS */
+    align-items: center !important;
+    gap: 10px;
+
+    flex-wrap: wrap;
+}
+
+/* Date inputs compact */
+.filter-bar lightning-input {
+    min-width: 150px;
+}
+
+/* Remove extra spacing from SLDS */
+.filter-bar.slds-grid {
+    margin: 0;
+}
+
+/* Button container FIX */
+.filter-bar .slds-col {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding-left: 0 !important;   /* 🔥 remove extra left space */
+}
+
+/* Buttons size FIX */
+.filter-bar lightning-button button {
+    height: 30px;
+    font-size: 12px;
+}
+
+/* Primary button */
+.filter-bar lightning-button[variant="brand"] button {
+    background: #2e7dd1;
+    border-radius: 16px;
+    padding: 0 12px;
+}
+
+/* Secondary buttons */
+.filter-bar lightning-button:not([variant="brand"]) button {
+    background: #f3f4f6;
+    border: 1px solid #d1d5db;
+    border-radius: 16px;
+    padding: 0 10px;
+}

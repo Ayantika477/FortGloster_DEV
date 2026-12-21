@@ -1,0 +1,635 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inner_Sheath_Material__c</fullName>
+    <label>Inner Sheath Material</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Product_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Extruded PVC ST1 Inner Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST1 Inner Sheath</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST1 (FR) Inner Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST1 (FR) Inner Sheath</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST1 (FRLSH) Inner Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST1 (FRLSH) Inner Sheath</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST2 Inner Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST2 Inner Sheath</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST2 (FR) Inner Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST2 (FR) Inner Sheath</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST2 (FRLSH) Inner Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST2 (FRLSH) Inner Sheath</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST1 Inner Sheath With ATR</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST1 Inner Sheath With ATR</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST1 (FR) Inner Sheath With ATR</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST1 (FR) Inner Sheath With ATR</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST1 (FRLSH) Inner Sheath With ATR</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST1 (FRLSH) Inner Sheath With ATR</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST2 Inner Sheath With ATR</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST2 Inner Sheath With ATR</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST2 (FR) Inner Sheath With ATR</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST2 (FR) Inner Sheath With ATR</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST2 (FRLSH) Inner Sheath With ATR</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST2 (FRLSH) Inner Sheath With ATR</label>
+            </value>
+            <value>
+                <fullName>LSZH Inner Sheath</fullName>
+                <default>false</default>
+                <label>LSZH Inner Sheath</label>
+            </value>
+            <value>
+                <fullName>LSZH Inner Sheath With ATR</fullName>
+                <default>false</default>
+                <label>LSZH Inner Sheath With ATR</label>
+            </value>
+            <value>
+                <fullName>HDPE Inner Sheath</fullName>
+                <default>false</default>
+                <label>HDPE Inner Sheath</label>
+            </value>
+            <value>
+                <fullName>HDPE Inner Sheath With ATR</fullName>
+                <default>false</default>
+                <label>HDPE Inner Sheath With ATR</label>
+            </value>
+            <value>
+                <fullName>HDPE Inner Sheath (FR)</fullName>
+                <default>false</default>
+                <label>HDPE Inner Sheath (FR)</label>
+            </value>
+            <value>
+                <fullName>HDPE Inner Sheath (FR) With ATR</fullName>
+                <default>false</default>
+                <label>HDPE Inner Sheath (FR) With ATR</label>
+            </value>
+            <value>
+                <fullName>MDPE Inner Sheath</fullName>
+                <default>false</default>
+                <label>MDPE Inner Sheath</label>
+            </value>
+            <value>
+                <fullName>MDPE Inner Sheath (FR)</fullName>
+                <default>false</default>
+                <label>MDPE Inner Sheath (FR)</label>
+            </value>
+            <value>
+                <fullName>MDPE Inner Sheath With ATR</fullName>
+                <default>false</default>
+                <label>MDPE Inner Sheath With ATR</label>
+            </value>
+            <value>
+                <fullName>MDPE Inner Sheath (FR) With ATR</fullName>
+                <default>false</default>
+                <label>MDPE Inner Sheath (FR) With ATR</label>
+            </value>
+            <value>
+                <fullName>Wrapped PVC Tape Inner Sheath</fullName>
+                <default>false</default>
+                <label>Wrapped PVC Tape Inner Sheath</label>
+            </value>
+            <value>
+                <fullName>Wrapped PE Tape Inner Sheath</fullName>
+                <default>false</default>
+                <label>Wrapped PE Tape Inner Sheath</label>
+            </value>
+            <value>
+                <fullName>Wrapped Tape PVC Inner Sheath</fullName>
+                <default>false</default>
+                <label>Wrapped Tape PVC Inner Sheath</label>
+            </value>
+            <value>
+                <fullName>Wrapped Tape PE Inner Sheath</fullName>
+                <default>false</default>
+                <label>Wrapped Tape PE Inner Sheath</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST2</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST2</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST2 FR</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST2 FR</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST2 FR-LSH</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST2 FR-LSH</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST1</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST1</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST1 FR</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST1 FR</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST1 FR-LSH</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST1 FR-LSH</label>
+            </value>
+            <value>
+                <fullName>WRAPPED TAPE</fullName>
+                <default>false</default>
+                <label>WRAPPED TAPE</label>
+            </value>
+            <value>
+                <fullName>NOT APPLICABLE</fullName>
+                <default>false</default>
+                <label>NOT APPLICABLE</label>
+            </value>
+            <value>
+                <fullName>NONE</fullName>
+                <default>false</default>
+                <label>NONE</label>
+            </value>
+            <value>
+                <fullName>EXTRUDED PVC ST1</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>EXTRUDED PVC ST1</label>
+            </value>
+            <value>
+                <fullName>EXTRUDED PVC ST1 (FR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>EXTRUDED PVC ST1 (FR)</label>
+            </value>
+            <value>
+                <fullName>EXTRUDED PVC ST1 (FR) WITH ATR</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>EXTRUDED PVC ST1 (FR) WITH ATR</label>
+            </value>
+            <value>
+                <fullName>EXTRUDED PVC ST1 (FRLSH)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>EXTRUDED PVC ST1 (FRLSH)</label>
+            </value>
+            <value>
+                <fullName>EXTRUDED PVC ST1 (FRLSH) WITH ATR</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>EXTRUDED PVC ST1 (FRLSH) WITH ATR</label>
+            </value>
+            <value>
+                <fullName>EXTRUDED PVC ST1 WITH ATR</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>EXTRUDED PVC ST1 WITH ATR</label>
+            </value>
+            <value>
+                <fullName>EXTRUDED PVC ST2</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>EXTRUDED PVC ST2</label>
+            </value>
+            <value>
+                <fullName>EXTRUDED PVC ST2 (FR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>EXTRUDED PVC ST2 (FR)</label>
+            </value>
+            <value>
+                <fullName>EXTRUDED PVC ST2 (FR) WITH ATR</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>EXTRUDED PVC ST2 (FR) WITH ATR</label>
+            </value>
+            <value>
+                <fullName>EXTRUDED PVC ST2 (FRLSH)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>EXTRUDED PVC ST2 (FRLSH)</label>
+            </value>
+            <value>
+                <fullName>EXTRUDED PVC ST2 (FRLSH) WITH ATR</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>EXTRUDED PVC ST2 (FRLSH) WITH ATR</label>
+            </value>
+            <value>
+                <fullName>EXTRUDED PVC ST2 WITH ATR</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>EXTRUDED PVC ST2 WITH ATR</label>
+            </value>
+            <value>
+                <fullName>FR HDPE</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FR HDPE</label>
+            </value>
+            <value>
+                <fullName>FR HDPE WITH ARAT</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FR HDPE WITH ARAT</label>
+            </value>
+            <value>
+                <fullName>FR MDPE</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FR MDPE</label>
+            </value>
+            <value>
+                <fullName>FR MDPE WITH ARAT</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FR MDPE WITH ARAT</label>
+            </value>
+            <value>
+                <fullName>HDPE</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HDPE</label>
+            </value>
+            <value>
+                <fullName>HDPE (FR) Inner Sheath</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HDPE (FR) Inner Sheath</label>
+            </value>
+            <value>
+                <fullName>HDPE (FR) Inner Sheath With ATR</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HDPE (FR) Inner Sheath With ATR</label>
+            </value>
+            <value>
+                <fullName>HDPE (FR) With ATR</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HDPE (FR) With ATR</label>
+            </value>
+            <value>
+                <fullName>HDPE WITH ARAT</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HDPE WITH ARAT</label>
+            </value>
+            <value>
+                <fullName>HDPE With ATR</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HDPE With ATR</label>
+            </value>
+            <value>
+                <fullName>LSZH</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>LSZH</label>
+            </value>
+            <value>
+                <fullName>LSZH WITH ARAT</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>LSZH WITH ARAT</label>
+            </value>
+            <value>
+                <fullName>LSZH With ATR</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>LSZH With ATR</label>
+            </value>
+            <value>
+                <fullName>MDPE</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>MDPE</label>
+            </value>
+            <value>
+                <fullName>MDPE (FR) With ATR</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>MDPE (FR) With ATR</label>
+            </value>
+            <value>
+                <fullName>MDPE WITH ARAT</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>MDPE WITH ARAT</label>
+            </value>
+            <value>
+                <fullName>MDPE With ATR</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>MDPE With ATR</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST1 FR WITH ARAT</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PVC TYPE ST1 FR WITH ARAT</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST1 FR-LSH WITH ARAT</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PVC TYPE ST1 FR-LSH WITH ARAT</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST1 WITH ARAT</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PVC TYPE ST1 WITH ARAT</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST2 FR WITH ARAT</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PVC TYPE ST2 FR WITH ARAT</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST2 FR-LSH WITH ARAT</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PVC TYPE ST2 FR-LSH WITH ARAT</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST2 WITH ARAT</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PVC TYPE ST2 WITH ARAT</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST3</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PVC TYPE ST3</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST3 FR</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PVC TYPE ST3 FR</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST3 FR-LSH</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PVC TYPE ST3 FR-LSH</label>
+            </value>
+            <value>
+                <fullName>UNSHEATHED</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>UNSHEATHED</label>
+            </value>
+            <value>
+                <fullName>WRAPPED PE TAPE</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>WRAPPED PE TAPE</label>
+            </value>
+            <value>
+                <fullName>WRAPPED PVC TAPE</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>WRAPPED PVC TAPE</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Extruded PVC ST2 Inner Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Extruded PVC ST2 (FR) Inner Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Extruded PVC ST2 (FRLSH) Inner Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Extruded PVC ST2 Inner Sheath With ATR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Extruded PVC ST2 (FR) Inner Sheath With ATR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Extruded PVC ST2 (FRLSH) Inner Sheath With ATR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>LSZH Inner Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>LSZH Inner Sheath With ATR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>HDPE Inner Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>HDPE Inner Sheath With ATR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>HDPE Inner Sheath (FR)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>HDPE Inner Sheath (FR) With ATR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>MDPE Inner Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <valueName>MDPE Inner Sheath (FR)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <valueName>MDPE Inner Sheath With ATR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <valueName>MDPE Inner Sheath (FR) With ATR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Wrapped PVC Tape Inner Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Wrapped PE Tape Inner Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Extruded PVC ST1 Inner Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Extruded PVC ST1 (FR) Inner Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Extruded PVC ST1 (FRLSH) Inner Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Extruded PVC ST1 Inner Sheath With ATR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Extruded PVC ST1 (FR) Inner Sheath With ATR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>Extruded PVC ST1 (FRLSH) Inner Sheath With ATR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>NONE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST2 FR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST2 FR-LSH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST1</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST1 FR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST1 FR-LSH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>WRAPPED TAPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>NOT APPLICABLE</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

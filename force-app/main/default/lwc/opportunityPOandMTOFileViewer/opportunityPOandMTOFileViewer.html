@@ -1,0 +1,145 @@
+<template>
+
+    <div class="mainWrapper">
+
+        <!-- Loading -->
+        <template if:true={isLoading}>
+            <div class="spinnerWrapper">
+                <lightning-spinner
+                    alternative-text="Loading files"
+                    size="medium">
+                </lightning-spinner>
+            </div>
+        </template>
+
+        <!-- Main Content -->
+        <template if:false={isLoading}>
+
+            <!-- Header -->
+            <div class="header">
+                <div class="headerLeft">
+
+                    <div class="iconBox">
+                        <lightning-icon
+                            icon-name="utility:files"
+                            size="small">
+                        </lightning-icon>
+                    </div>
+
+                    <div>
+                        <h1>MTO File Center</h1>
+                        <p>
+                            Access uploaded MTO description files securely
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            
+
+            <!-- MTO Section -->
+            <div class="sectionCard">
+
+                <div class="sectionHeader">
+                    <div class="sectionTitle">
+
+                        <lightning-icon
+                            icon-name="utility:package"
+                            size="x-small">
+                        </lightning-icon>
+
+                        <span>
+                            MTO - Description & Weight
+                        </span>
+
+                    </div>
+                </div>
+
+                <template if:true={hasMtoFiles}>
+
+                    <div class="fileGrid">
+
+                        <template for:each={mtoFiles} for:item="file">
+
+                            <div
+                                key={file.contentDocumentId}
+                                class="fileCard">
+
+                                <div class="fileLeft">
+
+                                    <div class="fileIcon">
+                                        <lightning-icon
+                                            icon-name={file.iconName}
+                                            size="small">
+                                        </lightning-icon>
+                                    </div>
+
+                                    <div class="fileInfo">
+
+                                        <div
+                                            class="fileName"
+                                            title={file.fileName}>
+                                            {file.fileName}
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="actionButtons">
+
+                                    <button
+                                        class="iconBtn"
+                                        data-url={file.previewUrl}
+                                        onclick={handlePreview}
+                                        title="Preview">
+
+                                        👁
+
+                                    </button>
+
+                                    <button
+                                        class="iconBtn"
+                                        data-url={file.downloadUrl}
+                                        onclick={handleDownload}
+                                        title="Download">
+
+                                        ⬇
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </template>
+
+                    </div>
+
+                </template>
+
+                <template if:false={hasMtoFiles}>
+
+                    <div class="emptyState">
+
+                        <lightning-icon
+                            icon-name="utility:ban"
+                            size="small">
+                        </lightning-icon>
+
+                        <p>
+                            No MTO files available or you don't have permission to view them.
+                        </p>
+
+                    </div>
+
+                </template>
+
+            </div>
+
+        </template>
+
+    </div>
+
+</template>

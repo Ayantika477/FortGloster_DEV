@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tour_Plan_Number__c</fullName>
+    <description>This field is used in Email Templates and Reports. Do not Delete</description>
+    <externalId>false</externalId>
+    <formula>Name</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>This field is used in Email Templates and Reports. Do not Delete</inlineHelpText>
+    <label>Tour Plan Number</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

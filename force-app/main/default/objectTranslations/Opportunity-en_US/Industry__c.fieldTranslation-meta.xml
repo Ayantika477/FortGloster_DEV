@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Industry --></label>
+    <name>Industry__c</name>
+    <picklistValues>
+        <masterLabel>Data, Digital &amp; Communications</masterLabel>
+        <translation><!-- Data, Digital &amp; Communications --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Industrial &amp; Process Industries</masterLabel>
+        <translation><!-- Industrial &amp; Process Industries --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Infrastructure &amp; Construction</masterLabel>
+        <translation><!-- Infrastructure &amp; Construction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mobility, Manufacturing &amp; Specialized Industries</masterLabel>
+        <translation><!-- Mobility, Manufacturing &amp; Specialized Industries --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Power &amp; Energy</masterLabel>
+        <translation><!-- Power &amp; Energy --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

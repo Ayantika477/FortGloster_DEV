@@ -1,0 +1,13 @@
+Dear Team,
+
+We are pleased to inform you that the quote has been approved.
+
+Quote Details:
+
+Quote Name: {!Quote.Name}
+Quote Status: Approved
+
+
+Please proceed with the next steps .
+
+Thank you.

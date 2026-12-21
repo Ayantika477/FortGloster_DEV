@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sale Timeframe --></label>
+    <name>Sale_Timeframe__c</name>
+    <picklistValues>
+        <masterLabel>30 Days</masterLabel>
+        <translation><!-- 30 Days --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>30-90 Days</masterLabel>
+        <translation><!-- 30-90 Days --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>90-120 Days</masterLabel>
+        <translation><!-- 90-120 Days --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>&gt;120 Days</masterLabel>
+        <translation><!-- &gt;120 Days --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

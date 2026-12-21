@@ -1,0 +1,111 @@
+.title-text {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #032d60;
+}
+
+/* 3 rows x 3.75rem = 11.25rem; the rest scrolls */
+.members-scroll {
+    max-height: 11.25rem;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.member-row {
+    display: flex;
+    align-items: center;
+    height: 3.75rem;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.member-info {
+    min-width: 0;
+}
+
+.member-link {
+    color: #0b5cab;
+    text-decoration: none;
+    font-size: 0.875rem;
+}
+
+.member-link:hover {
+    text-decoration: underline;
+}
+
+.member-role {
+    font-size: 0.8125rem;
+    margin-top: 0.125rem;
+}
+
+.role-label {
+    display: inline-block;
+    width: 5.5rem;
+    color: #5c5c5c;
+}
+
+.role-value {
+    color: #181818;
+}
+
+/* ---------- Hover popover ---------- */
+.hover-card {
+    position: fixed;
+    z-index: 9999;
+    background: #ffffff;
+    border: 1px solid #c9c9c9;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+    padding: 1rem;
+}
+
+.hover-close {
+    position: absolute;
+    top: 0.25rem;
+    right: 0.5rem;
+    border: none;
+    background: transparent;
+    font-size: 1.25rem;
+    line-height: 1;
+    color: #444;
+    cursor: pointer;
+}
+
+.hover-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    padding-right: 1.25rem;
+}
+
+.hover-title {
+    font-size: 1.25rem;
+    color: #181818;
+    line-height: 1.3;
+}
+
+.hover-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem 1rem;
+    font-size: 0.8125rem;
+}
+
+.hover-label {
+    color: #5c5c5c;
+    margin-bottom: 0.125rem;
+}
+
+.hover-value {
+    color: #181818;
+    word-break: break-word;
+}
+
+.hover-link {
+    color: #0b5cab;
+    text-decoration: none;
+}
+
+.hover-link:hover {
+    text-decoration: underline;
+}

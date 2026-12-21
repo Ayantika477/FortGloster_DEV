@@ -1,0 +1,268 @@
+<template>
+        <lightning-card title={oppNameFind} class="config-card">
+            <div class="container">
+
+                <!-- ── Loading Overlay ──────────────────────────────────────── -->
+                <template if:true={isSaving}>
+                    <div class="loading-overlay">
+                        <div class="loading-box">
+                            <lightning-spinner alternative-text="Saving..." size="medium" variant="brand">
+                            </lightning-spinner>
+                            <p class="loading-text">Uploading files &amp; saving products…</p>
+                        </div>
+                    </div>
+                </template>
+
+                <!-- ── Top Form Section ─────────────────────────────────────── -->
+                <div class="form-section">
+
+                    <!-- ════════════════════════════════════════════════════════
+                        CHANGED: Two distinct file upload sections
+                    ════════════════════════════════════════════════════════ -->
+                    <div class="upload-sections-grid">
+
+                        <!-- ── Section 1: Description & Weight ─────────────── -->
+                        <div class="upload-box upload-box--section1">
+                            <div class="upload-header">
+                                <span class="upload-icon">📄</span>
+                                <div>
+                                    <div class="upload-title-row">
+                                        <p class="upload-title">
+                                            Description &amp; Weight
+                                            <span class="required-star">*</span>
+                                        </p>
+                                        <span class="section-badge section-badge--internal">
+                                            🔒 Costing Team Only
+                                        </span>
+                                    </div>
+                                    <p class="upload-subtitle">
+                                        Product drawings, weight charts, and BOQ documents.
+                                        Visible to the Costing Team (internal users) only.
+                                    </p>
+                                </div>
+                            </div>
+
+                    <lightning-file-upload record-id={mtoUploadSessionId} multiple onuploadfinished={handleUploadSection1}>
+                    </lightning-file-upload>
+
+
+                            <!-- File Pill List — Section 1 -->
+                            <template if:true={hasFilesSection1}>
+                                <div class="file-list">
+                                    <template for:each={uploadedFilesSection1} for:item="file" for:index="index">
+                                        <div key={file.documentId} class="file-pill file-pill--section1">
+                                            <span class="file-type-badge file-type-badge--section1">{file.ext}</span>
+                                            <span class="file-name" title={file.name}>{file.name}</span>
+                                            <span class="file-size">{file.sizeLabel}</span>
+                                            <button
+                                                class="remove-file-btn"
+                                                data-index={index}
+                                                onclick={handleRemoveFileSection1}
+                                                title="Remove file">
+                                                ✕
+                                            </button>
+                                        </div>
+                                    </template>
+                                </div>
+                            </template>
+                        </div>
+
+                        <!-- ── Section 2: TDS & Others ──────────────────────── -->
+                        <div class="upload-box upload-box--section2">
+                            <div class="upload-header">
+                                <span class="upload-icon">📎</span>
+                                <div>
+                                    <div class="upload-title-row">
+                                        <p class="upload-title">TDS &amp; Others</p>
+                                        <span class="section-badge section-badge--public">
+                                            🌐 All Users
+                                        </span>
+                                    </div>
+                                    <p class="upload-subtitle">
+                                        Technical data sheets and supporting documents.
+                                        Shared with all users within this opportunity.
+                                    </p>
+                                </div>
+                            </div>
+
+                        <lightning-file-upload record-id={oppId} multiple onuploadfinished={handleUploadSection2}>
+                        </lightning-file-upload>
+
+
+                            <!-- File Pill List — Section 2 -->
+                            <template if:true={hasFilesSection2}>
+                                <div class="file-list">
+                                    <template for:each={uploadedFilesSection2} for:item="file" for:index="index">
+                                        <div key={file.documentId} class="file-pill file-pill--section2">
+                                            <span class="file-type-badge file-type-badge--section2">{file.ext}</span>
+                                            <span class="file-name" title={file.name}>{file.name}</span>
+                                            <span class="file-size">{file.sizeLabel}</span>
+                                            <button
+                                                class="remove-file-btn remove-file-btn--section2"
+                                                data-index={index}
+                                                onclick={handleRemoveFileSection2}
+                                                title="Remove file">
+                                                ✕
+                                            </button>
+                                        </div>
+                                    </template>
+                                </div>
+                            </template>
+                        </div>
+
+                    </div>
+                    <!-- ── end upload-sections-grid ── -->
+
+                    <!-- No file warning (shown if neither section has files on save attempt) -->
+                    <template if:true={showFileError}>
+                        <p class="file-error">⚠ Please attach at least one file before saving.</p>
+                    </template>
+                    <!-- ════════════════════════════════════════════════════════ -->
+
+                    <div class="divider"></div>
+
+                    <!-- Product Description -->
+                    <div class="desc-wrapper">
+                        <lightning-textarea
+                            label="Product Description"
+                            value={previewDescription}
+                            placeholder="Type or paste the product description here..."
+                            rows="3"
+                            onchange={handleDescriptionChange}>
+                        </lightning-textarea>
+                    </div>
+
+                    <!-- Add Product Button -->
+                    <div class="button-container">
+                        <lightning-button
+                            label="Add Product"
+                            variant="brand"
+                            icon-name="utility:add"
+                            onclick={handleAddProduct}>
+                        </lightning-button>
+                    </div>
+                </div>
+
+                <!-- ── Products Table ───────────────────────────────────────── -->
+                <div class="table-wrapper">
+                    <table class="custom-table">
+                        <thead>
+                            <tr>
+                                <th class="col-sr">Sr. No</th>
+                                <th class="col-core">Core</th>
+                                <th class="col-lbl"></th>
+                                <th class="col-lbl"></th>
+                                <th class="col-cond">Conductor</th>
+                                <th class="col-lbl"></th>
+                                <th class="col-act">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+
+                            <!-- Empty State -->
+                            <template if:true={isTableEmpty}>
+                                <tr>
+                                    <td colspan="7" class="empty-msg">
+                                        <div class="empty-inner">
+                                            <span class="empty-icon">📋</span>
+                                            <p>No products added yet.</p>
+                                            <p class="empty-sub">Enter a description above and click
+                                                <strong>Add Product</strong>.</p>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </template>
+
+                            <!-- Products -->
+                            <template if:false={isTableEmpty}>
+                                <template for:each={products} for:item="prod">
+
+                                    <!-- Description header row -->
+                                    <tr key={prod.id} class="desc-row">
+                                        <td class="product-id">{prod.id}</td>
+                                        <td colspan="5" class="desc-text">{prod.description}</td>
+                                        <td class="action-cell">
+                                            <button class="add-btn" data-id={prod.id} onclick={handleAddRow}>
+                                                + Row
+                                            </button>
+                                        </td>
+                                    </tr>
+
+                                    <!-- Data rows -->
+                                    <template for:each={prod.rows} for:item="row" for:index="index">
+                                        <tr key={row.key} class="data-row">
+
+                                            <td class="sr-number">{row.srNo}</td>
+
+                                            <!-- Core Dropdown -->
+                                            <td>
+                                                <div class="combobox-container">
+                                                    <lightning-combobox
+                                                        variant="label-hidden"
+                                                        value={row.numberOfCore}
+                                                        options={coreOptions}
+                                                        placeholder="Select"
+                                                        data-field="numberOfCore"
+                                                        data-index={index}
+                                                        data-productid={prod.id}
+                                                        onchange={handleInputChange}>
+                                                    </lightning-combobox>
+                                                </div>
+                                            </td>
+                                            <td class="static-label">Core</td>
+                                            <td class="static-label">X</td>
+
+                                            <!-- Conductor Dropdown -->
+                                            <td>
+                                                <div class="combobox-container">
+                                                    <lightning-combobox
+                                                        variant="label-hidden"
+                                                        value={row.sizeOfConductor}
+                                                        options={sizeOptions}
+                                                        placeholder="Select"
+                                                        data-field="sizeOfConductor"
+                                                        data-index={index}
+                                                        data-productid={prod.id}
+                                                        onchange={handleInputChange}>
+                                                    </lightning-combobox>
+                                                </div>
+                                            </td>
+                                            <td class="static-label">Sq.mm</td>
+
+                                            <!-- Delete -->
+                                            <td class="action-cell">
+                                                <button
+                                                    class="delete-btn"
+                                                    data-index={index}
+                                                    data-productid={prod.id}
+                                                    onclick={handleDeleteRow}>
+                                                    Delete
+                                                </button>
+                                            </td>
+
+                                        </tr>
+                                    </template>
+
+                                </template>
+                            </template>
+
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- ── Save Section ─────────────────────────────────────────── -->
+                <template if:false={isTableEmpty}>
+                    <div class="save-section">
+                        <span class="row-count">{totalRowCount} row(s) ready to save</span>
+                        <lightning-button
+                            label="Save Products"
+                            variant="brand"
+                            disabled={isSaving}
+                            onclick={handleSave}>
+                        </lightning-button>
+                    </div>
+                </template>
+
+            </div>
+        </lightning-card>
+    </template>

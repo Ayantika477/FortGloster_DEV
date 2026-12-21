@@ -1,0 +1,474 @@
+/* ============================================================
+   CREATE ACCOUNT — Refined Slate & Gold Theme
+   LWC-SAFE: No @import, no position:fixed
+   slds-modal handles all positioning — we style only inner card
+   ============================================================ */
+
+/* ---------- Variables on host ---------- */
+:host {
+    --ca-accent: #B8922A;
+    --ca-accent-light: #F5E6C3;
+    --ca-navy: #0D1B3E;
+    --ca-slate: #3A4A6B;
+    --ca-body-text: #2C3A52;
+    --ca-muted: #7A8BA8;
+    --ca-border: #E2E8F4;
+    --ca-input-bg: #F7F9FD;
+    --ca-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    --ca-font-serif: Georgia, 'Times New Roman', serif;
+    --ca-radius: 14px;
+    --ca-transition: 0.2s ease;
+    z-index: 10000;
+}
+
+.slds-modal {
+    z-index: 10001;
+}
+
+/* ---------- Override slds container to remove its default bg/shadow ---------- */
+.ca-container {
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border-radius: var(--ca-radius) !important;
+    overflow: hidden;
+    z-index: 10000;
+}
+
+/* ---------- The actual styled card ---------- */
+.ca-modal-card {
+    background: #f2f2f2;
+    border-radius: var(--ca-radius);
+    overflow: hidden;
+    font-family: var(--ca-font);
+}
+
+/* ---------- Gold Accent Bar ---------- */
+.ca-accent-bar {
+    height: 5px;
+    background: linear-gradient(90deg, #9a83ff 0%, #ffdd81 55%, #f2c150 100%);
+}
+
+/* ---------- Header ---------- */
+.ca-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px 24px 16px;
+    background: #ffffff;
+}
+
+.ca-header-icon {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--ca-navy), var(--ca-slate));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--ca-accent);
+}
+
+.ca-header-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.ca-eyebrow {
+    display: block;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ca-accent);
+    margin-bottom: 2px;
+}
+
+.ca-title {
+    margin: 0;
+    font-family: var(--ca-font-serif);
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--ca-navy);
+    line-height: 1.2;
+}
+
+/* ---------- Close Button ---------- */
+.ca-close-btn {
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1.5px solid var(--ca-border);
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: var(--ca-muted);
+    transition: background var(--ca-transition), color var(--ca-transition),
+        border-color var(--ca-transition), transform var(--ca-transition);
+    padding: 0;
+}
+
+.ca-close-btn:hover {
+    background: #FEF3F3;
+    border-color: #F4A5A5;
+    color: #C0392B;
+    transform: rotate(90deg);
+}
+
+/* ---------- Divider ---------- */
+.ca-divider {
+    height: 1px;
+    background: var(--ca-border);
+    margin: 0 24px;
+}
+
+/* ---------- Body ---------- */
+.ca-body {
+    padding: 20px 24px 0;
+}
+
+/* ---------- Form Grid ---------- */
+.ca-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 20px;
+}
+
+.ca-full-width {
+    grid-column: 1 / -1;
+}
+
+.ca-half-width {
+    grid-column: span 1;
+}
+
+/* ---------- Field Block ---------- */
+.ca-field-block {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.ca-field-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ca-slate);
+}
+
+.ca-required {
+    color: #C0392B;
+    margin-left: 2px;
+}
+
+/* ---------- Field Wrap ---------- */
+.ca-field-wrap {
+    position: relative;
+}
+
+/* Hide SLDS default label since we use our own */
+.ca-field-wrap .slds-form-element__label,
+.ca-field-wrap .slds-form-element__legend {
+    display: none !important;
+}
+
+/* Style SLDS inputs */
+.ca-field-wrap .slds-input,
+.ca-field-wrap input:not([type="checkbox"]):not([type="radio"]),
+.ca-field-wrap .slds-combobox__form-element input {
+    background: var(--ca-input-bg) !important;
+    border: 1.5px solid var(--ca-border) !important;
+    border-radius: 8px !important;
+    font-family: var(--ca-font) !important;
+    font-size: 13.5px !important;
+    color: var(--ca-body-text) !important;
+    transition: border-color var(--ca-transition), box-shadow var(--ca-transition);
+}
+
+.ca-field-wrap .slds-input:focus,
+.ca-field-wrap input:focus {
+    border-color: var(--ca-accent) !important;
+    box-shadow: 0 0 0 3px var(--ca-accent-light) !important;
+    outline: none !important;
+}
+
+/* ---------- Disabled field ---------- */
+.ca-field-wrap--disabled input,
+.ca-field-wrap--disabled .slds-input {
+    background: #F0F4FA !important;
+    color: var(--ca-muted) !important;
+    border-style: dashed !important;
+    cursor: not-allowed !important;
+}
+
+/* .ca-badge {
+    position: absolute;
+    top: 39%;
+    right: 30px;
+    transform: translateY(-50%);
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    color: #145524;
+    background: #80d0328a;
+    border-radius: 20px;
+    padding: 2px 8px;
+    pointer-events: none;
+} */
+
+/* ---------- Footer ---------- */
+.ca-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 0 20px;
+    margin-top: 20px;
+    border-top: 1px solid var(--ca-border);
+    flex-wrap: wrap;
+}
+
+/* .ca-footer-note {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 15.5px;
+    font-weight: 600;
+    color: #9c0000;
+    margin: 0;
+} */
+ .ca-footer-note {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #9c0000;
+    margin: 0;
+}
+
+.ca-btn-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+}
+
+/* Cancel button */
+.ca-btn-group lightning-button:first-child .slds-button {
+    font-family: var(--ca-font) !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    border-radius: 8px !important;
+    padding: 8px 18px !important;
+    border: 1.5px solid var(--ca-border) !important;
+    background: transparent !important;
+    color: var(--ca-slate) !important;
+    transition: background var(--ca-transition), border-color var(--ca-transition);
+}
+
+.ca-btn-group lightning-button:first-child .slds-button:hover {
+    background: var(--ca-border) !important;
+}
+
+/* Save button */
+.ca-btn-group lightning-button:last-child .slds-button,
+.ca-btn-group .slds-button_brand {
+    font-family: var(--ca-font) !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    padding: 8px 20px !important;
+    background: linear-gradient(135deg, var(--ca-navy), var(--ca-slate)) !important;
+    border: none !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(13, 27, 62, 0.25) !important;
+    transition: transform var(--ca-transition), box-shadow var(--ca-transition);
+}
+
+.ca-btn-group lightning-button:last-child .slds-button:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 7px 18px rgba(13, 27, 62, 0.35) !important;
+}
+
+/* .ca-badge {
+    position: absolute;
+    top: 50%;
+    right: 55px;  
+    transform: translateY(-50%);
+    font-size: 12px;
+    font-weight: 700;
+    color: #145524;
+    background: #80d0328a;
+    border-radius: 20px;
+    padding: 2px 8px;
+    pointer-events: none;
+} */
+
+.badge-container {
+    position: relative;
+}
+
+.ca-badge {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #145524;
+    background: #80d0328a;
+    border-radius: 20px;
+    padding: 2px 10px;
+
+    width: fit-content !important;   /* 🔥 IMPORTANT */
+    max-width: none !important;      /* 🔥 remove restriction */
+}
+
+
+.ca-spinner-overlay {
+    position: fixed !important;   /* 🔥 IMPORTANT */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 255, 255, 0.6); /* light overlay */
+    
+    z-index: 10002 !important; /* 🔥 MUST be higher than modal */
+}
+:host {
+    z-index: 10000;
+}
+
+.slds-modal {
+    z-index: 10001;
+}
+
+.child-backdrop {
+    z-index: 10000; /* just below modal */
+}
+
+.slds-modal {
+    z-index: 10001;
+}
+/* ============================================================
+   RESPONSIVE — Mobile
+   ============================================================ */
+@media (max-width: 600px) {
+    .ca-header {
+        padding: 16px 18px 14px;
+        gap: 10px;
+    }
+
+    .ca-header-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 8px;
+    }
+
+    .ca-title {
+        font-size: 18px;
+    }
+
+    .ca-divider {
+        margin: 0 18px;
+    }
+
+    .ca-body {
+        padding: 16px 18px 0;
+    }
+
+    /* Stack to single column on mobile */
+    .ca-form-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .ca-half-width {
+        grid-column: 1 / -1;
+    }
+
+    .ca-footer {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        padding: 14px 0 18px;
+    }
+
+    .ca-footer-note {
+        justify-content: center;
+         font-size: 11px !important;
+    }
+
+    .ca-btn-group {
+        flex-direction: column-reverse;
+        margin-left: 0;
+    }
+
+    .ca-btn-group lightning-button,
+    .ca-btn-group lightning-button .slds-button {
+        width: 100% !important;
+        justify-content: center !important;
+    }
+}
+/* Replace ca-close-btn with lightning-button-icon version */
+.ca-close-btn-icon .slds-button {
+    width: 34px !important;
+    height: 34px !important;
+    border-radius: 50% !important;
+    border: 1.5px solid var(--ca-border) !important;
+    background: transparent !important;
+    color: var(--ca-muted) !important;
+    transition: background var(--ca-transition), color var(--ca-transition),
+        border-color var(--ca-transition), transform var(--ca-transition) !important;
+}
+
+.ca-close-btn-icon .slds-button:hover {
+    background: #FEF3F3 !important;
+    border-color: #F4A5A5 !important;
+    color: #C0392B !important;
+    transform: rotate(90deg) !important;
+}
+
+/* ============================================================
+   SHORT SCREENS - keep the Save button in view (16-12-2026)
+   On some phones the popup gets less height than it needs
+   (smaller screen, larger font or display size, 3-button
+   navigation bar). .ca-modal-card hides overflow, so the bottom
+   of the card, where Save sits, was cut off and could not be
+   reached. The card now stays within the modal's height, the
+   fields scroll inside .ca-body, and the footer with Save stays
+   pinned at the bottom. When the popup fits, nothing changes.
+   ============================================================ */
+.ca-modal-card {
+    display: flex;
+    flex-direction: column;
+    max-height: 100%;
+}
+
+.ca-accent-bar,
+.ca-header,
+.ca-divider {
+    flex-shrink: 0;
+}
+
+.ca-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.ca-footer {
+    position: sticky;
+    bottom: 0;
+    z-index: 1;
+    background: #f2f2f2; /* same as .ca-modal-card, so fields scroll under it */
+}

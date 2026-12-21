@@ -1,0 +1,176 @@
+<template>
+    <!-- Error / Blocked Visit State -->
+    <template if:false={showForm}>
+        <div class="slds-box error-container slds-theme_alert-texture slds-theme_error">
+            <div class="error-content">
+                <lightning-icon icon-name="utility:error" size="medium" variant="error"
+                    alternative-text="Error"></lightning-icon>
+                <p class="slds-text-heading_small error-message">
+                    {validationMessage}
+                </p>
+                <template if:true={blockedVisitId}>
+                    <lightning-button label="Go to Previous Visit" variant="brand" onclick={navigateToVisit}
+                        class="slds-m-top_medium">
+                    </lightning-button>
+                </template>
+            </div>
+        </div>
+    </template>
+
+    <!-- Main Check-In Form -->
+    <template if:true={showForm}>
+        <lightning-card title="" icon-name="standard:visit" class="checkin-card">
+            <template if:true={isLoading}>
+                <div class="spinner-overlay">
+                    <lightning-spinner alternative-text="Loading" size="large"></lightning-spinner>
+                </div>
+            </template>
+            <div class="bottom-section">
+                <h3
+                    style="text-align: center; font-weight: bold; font-size: 1.25rem; color: #0c0c0c8d; font-family: 'Salesforce Sans', Arial, sans-serif;">
+                    CHECK-IN DETAILS </h3>
+                <div class="slds-p-around_medium form-container">
+                    <!-- Location Section -->
+                    <!-- <div class="location-section">
+                        <div class="section-header">
+                            <h3>📍 Location Details</h3>
+                        </div>
+                        <div class="location-grid">
+                            <div class="location-field">
+                                <lightning-input label="Latitude" value={latitude} disabled required>
+                                </lightning-input>
+                            </div>
+                            <div class="location-field">
+                                <lightning-input label="Longitude" value={longitude} disabled required>
+                                </lightning-input>
+                            </div>
+                            <div class="location-button">
+                                <lightning-button label="Locate" icon-name="utility:location"
+                                    onclick={handleGetLocation} variant="brand" class="slds-size_full locate-btn">
+                                </lightning-button>
+                            </div>
+                        </div>
+                        <div class="slds-text-color_error error-message" if:true={errors.location}>
+                            {errors.location}
+                        </div>
+                    </div> -->
+
+                    <div class="location-section">
+                        <div class="section-header">
+                            <h3>Visit Details</h3>
+                        </div>
+                        <!-- Visit Date -->
+                        <div class="form-field date-field">
+                            <lightning-input type="date" label="Visit Date" value={todayDate} disabled>
+                            </lightning-input>
+                        </div>
+
+                        <!-- Dynamic Fields Grid -->
+                        <div class="dynamic-fields-grid">
+                            <!-- Type Field -->
+                            <div class="form-field">
+                                <lightning-combobox name="type" label="Type" value={typeValue} options={typeOptions}
+                                    onchange={handleTypeChange}>
+                                </lightning-combobox>
+                                <div class="slds-text-color_error error-message" if:true={errors.type}>
+                                    {errors.type}
+                                </div>
+                            </div>
+
+                            <!-- Customer Status (only for Customer Visit / Dealer) -->
+                            <template if:true={showCustomerStatus}>
+                                <div class="form-field">
+                                    <lightning-combobox name="status" label="Customer Status" value={statusValue}
+                                        options={statusOptions} onchange={handleStatusChange}>
+                                    </lightning-combobox>
+                                    <div class="slds-text-color_error error-message" if:true={errors.status}>
+                                        {errors.status}
+                                    </div>
+                                </div>
+                            </template>
+
+                            <!-- Existing Customer -->
+                            <!-- <template if:true={showAccountLookup}>
+                                <div class="form-field">
+                                    <lightning-combobox name="account" label="Choose Customer" value={selectedAccount}
+                                        options={accountOptions} onchange={handleAccountChange}>
+                                    </lightning-combobox>
+                                    <div class="slds-text-color_error error-message" if:true={errors.account}>
+                                        {errors.account}
+                                    </div>
+                                </div>
+                            </template> -->
+
+                            <template if:true={showAccountLookup}>
+    <div class="form-field" style="position: relative;">
+        <lightning-input 
+            type="search" 
+            label="Choose Customer" 
+            value={searchKey} 
+            onchange={handleSearchChange}
+            onfocus={showOptions}
+            onblur={hideOptions}
+            placeholder="Search Customers...">
+        </lightning-input>
+
+        <template if:true={showDropdown}>
+            <div class="dropdown">
+                <template if:true={filteredAccounts.length}>
+                    <template for:each={filteredAccounts} for:item="acc">
+                        <div key={acc.value} 
+                             class="dropdown-item" 
+                             data-id={acc.value} 
+                             data-name={acc.label} 
+                             onmousedown={handleSelectAccount}>
+                            {acc.label}
+                        </div>
+                    </template>
+                </template>
+                <template if:false={filteredAccounts.length}>
+                    <div class="dropdown-item" style="color: #666; cursor: default;">
+                        No customer found.
+                    </div>
+                </template>
+            </div>
+        </template>
+
+        <div class="slds-text-color_error error-message" if:true={errors.account}>
+            {errors.account}
+        </div>
+    </div>
+</template>
+
+                            <!-- Remarks -->
+                            <template if:true={showRemarks}>
+                                <div class="form-field full-width">
+                                    <lightning-textarea label="Remarks" value={remarks} onchange={handleRemarksChange}>
+                                    </lightning-textarea>
+                                </div>
+                            </template>
+                            <!-- Description (Only when Type = Other) -->
+                            <template if:true={showDescription}>
+                                <div class="form-field full-width">
+                                    <lightning-textarea label="Description" value={description}
+                                        onchange={handleDescriptionChange} required>
+                                    </lightning-textarea>
+
+                                    <div class="slds-text-color_error error-message" if:true={errors.description}>
+                                        {errors.description}
+                                    </div>
+                                </div>
+                            </template>
+                        </div>
+                    </div>
+                    <!-- Check-In Button -->
+
+                    <div class="button-container">
+                        <lightning-button label="Check IN" icon-name="utility:checkin" icon-position="left"
+                            variant="brand" onclick={handleCheckIn} class="checkin-btn">
+                        </lightning-button>
+                    </div>
+
+                </div>
+            </div>
+        </lightning-card>
+    </template>
+</template>

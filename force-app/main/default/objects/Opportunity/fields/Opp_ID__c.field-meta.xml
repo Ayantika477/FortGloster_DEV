@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opp_ID__c</fullName>
+    <externalId>false</externalId>
+    <formula>&quot;OPP-&quot; &amp;
+LPAD(TEXT(MONTH(TODAY())), 2, &quot;0&quot;) &amp;
+RIGHT(TEXT(YEAR(TODAY())), 2) &amp;
+&quot;-&quot; &amp;
+RIGHT(&quot;0000&quot; &amp; ID__c, 4)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Opp ID</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Tour Plans</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Tour Plans</value>
+    </caseValues>
+    <layouts>
+        <layout>Tour Plan Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- Approve/Reject --></label>
+        <name>Approve_Reject</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Freeze --></label>
+        <name>Freeze</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Send For Approval --></label>
+        <name>Send_For_Approval</name>
+    </quickActions>
+    <recordTypes>
+        <label><!-- Tour Plan Layout --></label>
+        <name>Tour_Plan_Layout</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <webLinks>
+        <label><!-- Tour_Plan --></label>
+        <name>Tour_Plan</name>
+    </webLinks>
+</CustomObjectTranslation>

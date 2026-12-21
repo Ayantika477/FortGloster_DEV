@@ -1,0 +1,13 @@
+Hi {!Opportunity.Costing_Member__c} ,
+
+Sumitted order request has been rejected by Technical member.
+Re-check all the details before submit it again.
+
+Rejected Order request Details - 
+
+Opportunity Id- {!Opportunity.Opportunity_Id__c}
+Opportunity Name - {!Opportunity.Name}
+Rejected By- {!Opportunity.Technical_Team_Member__c}
+
+Thank You
+Fort Gloster

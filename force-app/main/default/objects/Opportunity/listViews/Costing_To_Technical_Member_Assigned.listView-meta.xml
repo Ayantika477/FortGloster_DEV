@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Costing_To_Technical_Member_Assigned</fullName>
+    <columns>OPPORTUNITY.NAME</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>OPPORTUNITY.STAGE_NAME</columns>
+    <columns>OPPORTUNITY.CLOSE_DATE</columns>
+    <columns>OPPORTUNITY.AMOUNT</columns>
+    <columns>Costing_Member__c</columns>
+    <columns>Technical_Team_Member__c</columns>
+    <columns>OPPORTUNITY.CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Cost_Sent_to_Technical__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <label>Costing To Technical Member Assigned</label>
+    <sharedTo>
+        <group>FG_Costing_Team</group>
+    </sharedTo>
+</ListView>

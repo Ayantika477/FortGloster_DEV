@@ -1,0 +1,45 @@
+<template>
+    <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+        <div class="slds-modal__container">
+
+            <!-- HEADER -->
+            <header class="slds-modal__header">
+                <h2 class="slds-text-heading_medium">Select Product</h2>
+            </header>
+
+            <!-- BODY -->
+            <div class="slds-modal__content slds-p-around_medium">
+
+                <template for:each={products} for:item="prod">
+                    <div key={prod.productId} class="slds-grid slds-p-vertical_x-small slds-border_bottom">
+                
+                        <div class="slds-col slds-size_1-of-12">
+                            <lightning-input type="radio" name="product" value={prod.productId} onchange={handleSelect}>
+                            </lightning-input>
+                        </div>
+                
+                        <div class="slds-col slds-size_8-of-12">
+                            {prod.productName}
+                        </div>
+                
+                        <div class="slds-col slds-size_3-of-12 slds-text-align_right">
+                            ₹ {prod.unitPrice}
+                        </div>
+                
+                    </div>
+                </template>
+
+            </div>
+
+            <!-- FOOTER -->
+            <footer class="slds-modal__footer">
+                <lightning-button label="Cancel" onclick={handleClose}></lightning-button>
+                <lightning-button variant="brand" label="Save" onclick={handleSave}></lightning-button>
+            </footer>
+
+        </div>
+    </section>
+
+    <!-- BACKDROP -->
+    <div class="slds-backdrop slds-backdrop_open"></div>
+</template>

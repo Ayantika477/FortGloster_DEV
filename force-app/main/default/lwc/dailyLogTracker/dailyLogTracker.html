@@ -1,0 +1,192 @@
+<!--
+Usecase:
+This Lightning Web Component is used to manage daily attendance (Day In / Day Out)
+and display working duration and travel summary for a sales user.
+
+Functional Flow:
+
+1. On load:
+   - Fetch today's Daily Log record
+   - If Day In already done:
+        → Start live working timer
+   - If Day Out already done:
+        → Show total working duration and total distance
+
+2. Day In:
+   - User clicks "Day In"
+   - Captures current geo location
+   - Calls Apex to create Daily Log
+   - Starts live timer
+
+3. Day Out:
+   - User clicks "Day Out"
+   - Captures current geo location
+   - Calls Apex to:
+        → Calculate distance from last visit (or Day In)
+        → Save Day Out details
+   - Stops timer
+   - Displays:
+        → Total working duration
+        → Total travel distance
+
+4. UI Features:
+   - Live digital clock
+   - Real-time working duration timer
+   - Conditional button visibility:
+        → Show Day In if no log exists
+        → Show Day Out if status = Open
+   - Summary cards after Day Out
+
+5. Additional:
+   - Uses browser GPS for location capture
+   - Shows toast messages for success/error
+   - Handles loading states for better UX
+
+Key Benefits:
+- Real-time attendance tracking
+- Accurate work duration calculation
+- Integration with Visit journey tracking
+- Mobile-friendly field usage
+
+Created By - Ayantika Chakraborty
+Date - 19-03-2026
+-->
+<!--<template>
+    <div class="attendance-wrapper">
+
+        <div class="header">
+            <h1>Attendance System</h1>
+            <p class="welcome">Welcome Back!</p>
+        </div>
+
+        <div class="card time-card">
+            <p class="small-label">Current Time</p>
+            <h2 class="big-time">{currentTime}</h2>
+        </div>
+
+        <template if:true={isDayIn}>
+            <div class="card working-card">
+                <p class="small-label">Working Duration</p>
+                <h2 class="duration">{duration}</h2>
+            </div>
+        </template>
+
+        <template if:true={totalDuration}>
+            <div class="summary-container">
+                <div class="summary-card">
+                    <p>Total Working Time</p>
+                    <h3>{totalDuration}</h3>
+                </div>
+
+                <div class="summary-card">
+                    <p>Total Distance</p>
+                    <h3>{totalKm} KM</h3>
+                </div>
+            </div>
+        </template>
+
+        <div class="button-section">
+
+            <template if:true={showDayIn}>
+                <button class="checkin-btn" onclick={handleDayIn}>
+                    ✔ DAY IN
+                </button>
+            </template>
+
+            <template if:true={showDayOut}>
+                <button class="checkout-btn" onclick={handleDayOut} style="background-color: red;">
+                    ➜ DAY OUT
+                </button>
+            </template>
+
+        </div>
+
+    </div>
+</template>-->
+
+<template>
+    <template if:true={isLoading}>
+        <div class="spinner-overlay">
+            <lightning-spinner alternative-text="Processing..." size="large" variant="brand"></lightning-spinner>
+        </div>
+    </template>
+
+    <div class="attendance-container">
+
+        <header class="app-header">
+            <div class="profile-section">
+                <h1>Attendance System</h1>
+                <p class="welcome-text">{greeting}, let's track your day.</p>
+            </div>
+            <template if:true={isDayIn}>
+                <div class="status-badge">
+                    <span class="pulse-dot"></span> LIVE
+                </div>
+            </template>
+        </header>
+
+        <div class="main-display">
+            <div class="card time-card">
+                <p class="label text-uppercase">Current Time</p>
+                <h2 class="display-value">{currentTime}</h2>
+            </div>
+
+            <template if:true={isDayIn}>
+                <div class="card duration-card animate-slide-up">
+                    <p class="label">Working Duration</p>
+                    <h2 class="duration-value">{duration}</h2>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill"></div>
+                    </div>
+                </div>
+            </template>
+        </div>
+
+        <!-- <template if:true={totalDuration}> -->
+        <template if:true={logRecord}>
+            <div class="summary-grid animate-fade-in">
+                <div class="summary-item">
+                    <lightning-icon icon-name="utility:clock" size="small" variant="inverse"></lightning-icon>
+                    <div class="summary-details">
+                        <p>Total Hours</p>
+                        <h3>{totalDuration}</h3>
+                    </div>
+                </div>
+
+                <div class="summary-item">
+                    <lightning-icon icon-name="utility:routing_offline" size="small" variant="inverse"></lightning-icon>
+                    <div class="summary-details">
+                        <p>Distance</p>
+                        <h3>{logRecord.Total_KM__c}</h3>
+                    </div>
+                </div>
+            </div>
+        </template>
+
+        <footer class="action-footer">
+
+            <!-- 🔴 Show message during restricted time -->
+            <template if:true={showRestrictedMessage}>
+                <div class="info-message">
+                    ⚠️ You can mark Day In only after 5:00 AM
+                </div>
+            </template>
+
+            <template if:true={showDayIn}>
+                <button class="btn btn-dayin" onclick={handleDayIn}>
+                    <lightning-icon icon-name="utility:checkin" size="x-small" variant="inverse"
+                        class="slds-m-right_small"></lightning-icon>
+                    DAY IN
+                </button>
+            </template>
+
+            <template if:true={showDayOut}>
+                <button class="btn btn-dayout" onclick={handleDayOut}>
+                    <lightning-icon icon-name="utility:checkout" size="x-small" variant="inverse"
+                        class="slds-m-right_small"></lightning-icon>
+                    DAY OUT
+                </button>
+            </template>
+        </footer>
+    </div>
+</template>

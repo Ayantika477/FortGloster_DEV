@@ -1,0 +1,15 @@
+Hello {!Daily_Log__c.OwnerFullName},
+
+Your Attendance record has been approved successfully.
+
+Please find the details below:
+
+----------------------------------------
+Record Name : {!Daily_Log__c.Name}
+Status : {!Daily_Log__c.Approval_Status__c}
+Approved By : {!User.FullName}
+Approval Date : {!NOW()}
+----------------------------------------
+
+Thank You
+Fort Gloster

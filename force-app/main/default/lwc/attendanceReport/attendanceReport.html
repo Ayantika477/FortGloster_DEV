@@ -1,0 +1,157 @@
+<!-- 
+    Usecase :- Attendance Table on Attendance  Page ( Right Part )
+    1. Display the last 30 days of attendance logs for the current user. Give a table view 
+        with the following columns:
+        - Date
+        - Total KM
+        - Effective Hours
+        - Arrival Status
+        - Closed Status
+     -->
+
+<!-- 
+     Created By - Ayantika Chakraborty
+     Date - 19-03-2026
+       -->
+<!-- <template>
+    <lightning-card title="Attendance (Last 30 Days)" icon-name="standard:event">
+        <div class="slds-p-around_medium slds-border_bottom">
+            <div class="slds-grid slds-grid_align-spread slds-grid_vertical-align-center">
+
+                <div class="slds-col">.
+                    <lightning-button label="30 DAYS" variant="brand"></lightning-button>
+                </div>
+
+                <div class="slds-col">
+                    <img src={logoUrl} alt="Logo" class="company-logo" />
+                </div>
+
+            </div>
+        </div>
+
+        <div class="slds-grid slds-p-horizontal_small slds-p-vertical_x-small slds-text-title_caps slds-show_medium">
+            <div class="slds-col slds-size_2-of-12">DATE</div>
+            <div class="slds-col slds-size_2-of-12">TOTAL KM</div>
+            <div class="slds-col slds-size_2-of-12">EFFECTIVE HOURS</div>
+            <div class="slds-col slds-size_2-of-12">ARRIVAL</div>
+            <div class="slds-col slds-size_2-of-12">LOG</div>
+        </div>
+        <div class="scroll-container">
+            <template if:true={logs}>
+                <template for:each={logs} for:item="log">
+                    <div key={log.Id} class="slds-grid slds-wrap slds-p-around_small slds-border_bottom log-row">
+                        <div class="slds-col slds-size_12-of-12 slds-medium-size_2-of-12 slds-text-title_bold">
+                            {log.formattedDate}
+                        </div>
+
+                        <div class="slds-col slds-size_6-of-12 slds-medium-size_2-of-12">
+                            <span class="slds-hide_medium slds-text-color_weak">Effective: </span>
+                            {log.totalKM}
+                        </div>
+
+                        <div class="slds-col slds-size_6-of-12 slds-medium-size_2-of-12">
+                            <span class="slds-hide_medium slds-text-color_weak">Effective: </span>
+                            {log.effectiveHours}
+                        </div>
+
+                        <div class="slds-col slds-size_6-of-12 slds-medium-size_2-of-12">
+                            <span class={log.arrivalClass}>{log.arrivalStatus}</span>
+                        </div>
+
+                        <div class="slds-col slds-size_12-of-12 slds-medium-size_2-of-12 slds-text-align_right">
+                            <lightning-icon icon-name="utility:check" size="x-small" variant="success"
+                                if:true={log.isClosed}></lightning-icon>
+                            <lightning-icon icon-name="utility:warning" size="x-small" variant="warning"
+                                if:false={log.isClosed}></lightning-icon>
+                        </div>
+                    </div>
+                </template>
+            </template>
+        </div>
+    </lightning-card>
+</template> -->
+<template>
+    <lightning-card title="Attendance History" icon-name="standard:event">
+
+        <div slot="actions">
+            <div class="header-content">
+                <lightning-button label="Last 30 Days" variant="brand-outline"
+                    class="slds-m-right_small"></lightning-button>
+                <img src={logoUrl} alt="Company Logo" class="header-logo" />
+            </div>
+        </div>
+
+        <div class="table-container">
+            <div class="slds-grid table-header slds-p-horizontal_medium slds-p-vertical_small slds-show_medium">
+                <div class="slds-col slds-size_2-of-12">DATE</div>
+                <div class="slds-col slds-size_2-of-12">TOTAL KM</div>
+                <div class="slds-col slds-size_3-of-12">WORKING HOURS</div>
+                <div class="slds-col slds-size_3-of-12">ARRIVAL STATUS</div>
+                <div class="slds-col slds-size_2-of-12 slds-text-align_right">LOG STATUS</div>
+            </div>
+
+            <div class="scroll-area">
+                <!-- <template if:true={logs}> -->
+                <template if:true={hasLogs}>
+                    <template for:each={logs} for:item="log">
+                        <div key={log.Id} class="log-row animate-fade-in">
+                            <div class="slds-grid slds-wrap slds-p-around_medium slds-grid_vertical-align-center">
+
+                                <div class="slds-col slds-size_12-of-12 slds-medium-size_2-of-12 date-cell">
+                                    <span class="slds-text-title_bold">{log.formattedDate}</span>
+                                </div>
+
+                                <div
+                                    class="slds-col slds-size_6-of-12 slds-medium-size_2-of-12 slds-m-top_x-small slds-medium-m-top_none">
+                                    <p class="mobile-label slds-hide_medium">Distance</p>
+                                    <span class="data-value" style="color: rgb(84, 181, 84);">{log.totalKM}</span>
+                                </div>
+
+                                <div
+                                    class="slds-col slds-size_6-of-12 slds-medium-size_3-of-12 slds-m-top_x-small slds-medium-m-top_none">
+                                    <p class="mobile-label slds-hide_medium">Effective</p>
+                                    <span class="data-value"
+                                        style="color: rgb(84, 181, 84);">{log.effectiveHours}</span>
+                                </div>
+
+                                <div
+                                    class="slds-col slds-size_6-of-12 slds-medium-size_3-of-12 slds-m-top_small slds-medium-m-top_none">
+                                    <p class="mobile-label slds-hide_medium">Arrival</p>
+                                    <span class={log.arrivalClass}>{log.arrivalStatus}</span>
+                                </div>
+
+                                <div
+                                    class="slds-col slds-size_6-of-12 slds-medium-size_2-of-12 slds-text-align_right slds-m-top_small slds-medium-m-top_none">
+                                    <div class="status-pill-container">
+                                        <template if:true={log.isClosed}>
+                                            <span class="badge badge-success">
+                                                <lightning-icon icon-name="utility:check" size="xx-small"
+                                                    variant="inverse" class="slds-m-right_xx-small"></lightning-icon>
+                                                CLOSED
+                                            </span>
+                                        </template>
+                                        <template if:false={log.isClosed}>
+                                            <span class="badge badge-warning">
+                                                <lightning-icon icon-name="utility:spinner" size="xx-small"
+                                                    class="slds-m-right_xx-small"></lightning-icon>
+                                                OPEN
+                                            </span>
+                                        </template>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </template>
+                </template>
+                <template if:false={hasLogs}>
+                    <div class="slds-align_absolute-center slds-p-around_large">
+                        <lightning-icon icon-name="utility:info" size="small"
+                            class="slds-m-right_small"></lightning-icon>
+                        <p>No attendance data found</p>
+                    </div>
+                </template>
+            </div>
+        </div>
+    </lightning-card>
+</template>

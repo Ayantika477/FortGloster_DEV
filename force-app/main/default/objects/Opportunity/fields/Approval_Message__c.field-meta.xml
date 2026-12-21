@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Approval_Message__c</fullName>
+    <description>This will help users understand what that approval request is for</description>
+    <label>Approval Message</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Pending Order Approval – Order request created by Sales User, submitted to Costing Team for approval.</fullName>
+                <default>false</default>
+                <label>Pending Order Approval – Order request created by Sales User, submitted to Costing Team for approval.</label>
+            </value>
+            <value>
+                <fullName>Pending Technical Approval – Order request approved by Costing Team, forwarded to Technical Team for approval.</fullName>
+                <default>false</default>
+                <label>Pending Technical Approval – Order request approved by Costing Team, forwarded to Technical Team for approval.</label>
+            </value>
+            <value>
+                <fullName>Pending Costing Review – Order request approved by Technical Team, returned to Costing Team for review.</fullName>
+                <default>false</default>
+                <label>Pending Costing Review – Order request approved by Technical Team, returned to Costing Team for review.</label>
+            </value>
+            <value>
+                <fullName>Pending Final Check – Order request approved by Costing Team, sent to Sales User for final confirmation.</fullName>
+                <default>false</default>
+                <label>Pending Final Check – Order request approved by Costing Team, sent to Sales User for final confirmation.</label>
+            </value>
+            <value>
+                <fullName>Pending Quote Revision Approval – Quote initiated by Costing Team, submitted by Sales User for revision approval.</fullName>
+                <default>false</default>
+                <label>Pending Quote Revision Approval – Quote initiated by Costing Team, submitted by Sales User for revision approval.</label>
+            </value>
+            <value>
+                <fullName>Pending Quote Approval – Quote created by Costing Team, submitted for final Quote Approval.</fullName>
+                <default>false</default>
+                <label>Pending Quote Approval – Quote created by Costing Team, submitted for final Quote Approval.</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

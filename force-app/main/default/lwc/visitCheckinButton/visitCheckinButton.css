@@ -1,0 +1,16 @@
+.checkin-container{
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.checkin-btn{
+
+    --slds-c-button-brand-color-background:#1589ee;
+    --slds-c-button-brand-color-border:#1589ee;
+
+    font-size:16px;
+    padding:10px 25px;
+    border-radius:8px;
+
+}

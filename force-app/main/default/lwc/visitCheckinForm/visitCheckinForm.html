@@ -1,0 +1,76 @@
+<!-- 
+ Usecase :- Visit Checkin Form & It's a child component of Visit Page & parent component is 'visitCheckinCheckoutButton' LWC . 
+  1. Display a form to check-in to a visit.
+  2. The form should have the following fields:
+
+      - Location
+      - Check-in Date and Time
+      - Comments
+  3. The form should have a submit button.
+  4. When the submit button is clicked, the form should be submitted to the server.
+  5. The form should be reset after submission.
+  -->
+<template>
+    <template if:true={isLoading}>
+        <div class="spinner-overlay">
+            <lightning-spinner alternative-text="Loading" size="large"></lightning-spinner>
+        </div>
+    </template>
+    <section class="slds-modal slds-fade-in-open slds-modal_medium">
+        <div class="slds-modal__container">
+
+            <!-- Header -->
+            <header class="slds-modal__header">
+                <h2 class="slds-text-heading_medium">Visit Check-In</h2>
+            </header>
+
+            <!-- Body -->
+            <div class="slds-modal__content slds-p-around_medium">
+                <div class="slds-grid slds-wrap slds-gutters slds-grid_vertical-align-end">
+
+                    <!-- Latitude -->
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_5-of-12">
+                        <lightning-input label="Latitude" value={latitude} disabled required>
+                        </lightning-input>
+                    </div>
+
+                    <!-- Longitude -->
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_5-of-12">
+                        <lightning-input label="Longitude" value={longitude} disabled required>
+                        </lightning-input>
+                    </div>
+
+                    <!-- Locate Button -->
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_2-of-12 slds-m-top_small">
+                        <lightning-button label="Locate" icon-name="utility:location" onclick={handleGetLocation}
+                            title="Collect Geo Location" variant="brand" class="slds-size_full">
+                        </lightning-button>
+                    </div>
+
+                </div>
+
+                <div class="slds-col slds-size_1-of-1">
+                    <lightning-input type="datetime-local" label="Check-in Date and Time" value={checkInDateTime}
+                        disabled>
+                    </lightning-input>
+                </div>
+
+                <lightning-input type="textarea" label="Comments" value={comments} onchange={handleCommentsChange}>
+                </lightning-input>
+
+            </div>
+
+            <!-- Footer -->
+            <footer class="slds-modal__footer">
+                <lightning-button label="Cancel" onclick={handleCancel}>
+                </lightning-button>
+
+                <lightning-button variant="brand" label="Save" onclick={handleCheckIn} class="slds-m-left_small">
+                </lightning-button>
+            </footer>
+
+        </div>
+    </section>
+
+    <div class="slds-backdrop slds-backdrop_open"></div>
+</template>

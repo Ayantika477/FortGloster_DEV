@@ -1,0 +1,22 @@
+<template>
+
+    <template if:true={showButton}>
+
+        <div class="checkin-container">
+
+            <lightning-button
+                label="Check In"
+                variant="brand"
+                onclick={openModal}
+                class="checkin-btn">
+            </lightning-button>
+
+        </div>
+
+    </template>
+
+    <template if:true={showModal}>
+        <c-visit-checkin-form record-id={recordId}></c-visit-checkin-form>
+    </template>
+
+</template>

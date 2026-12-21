@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tape_Material__c</fullName>
+    <label>Tape Material</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Product_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>COPPER TAPE</fullName>
+                <default>false</default>
+                <label>COPPER TAPE</label>
+            </value>
+            <value>
+                <fullName>POLYESTER TAPE</fullName>
+                <default>false</default>
+                <label>POLYESTER TAPE</label>
+            </value>
+            <value>
+                <fullName>SEMICON TAPE</fullName>
+                <default>false</default>
+                <label>SEMICON TAPE</label>
+            </value>
+            <value>
+                <fullName>SEMICONDUCTIVE WATER SWELLABLE TAPE</fullName>
+                <default>false</default>
+                <label>SEMICONDUCTIVE WATER SWELLABLE TAPE</label>
+            </value>
+            <value>
+                <fullName>NONCONDUCTIVE WATER SWELLABLE TAPE</fullName>
+                <default>false</default>
+                <label>NONCONDUCTIVE WATER SWELLABLE TAPE</label>
+            </value>
+            <value>
+                <fullName>GLASS MICA TAPE</fullName>
+                <default>false</default>
+                <label>GLASS MICA TAPE</label>
+            </value>
+            <value>
+                <fullName>FIBER GLASS TAPE</fullName>
+                <default>false</default>
+                <label>FIBER GLASS TAPE</label>
+            </value>
+            <value>
+                <fullName>RC TAPE</fullName>
+                <default>false</default>
+                <label>RC TAPE</label>
+            </value>
+            <value>
+                <fullName>Not Applicable</fullName>
+                <default>false</default>
+                <label>Not Applicable</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>COPPER TAPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>POLYESTER TAPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>SEMICON TAPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>SEMICONDUCTIVE WATER SWELLABLE TAPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>NONCONDUCTIVE WATER SWELLABLE TAPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>GLASS MICA TAPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>FIBER GLASS TAPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>RC TAPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>Not Applicable</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

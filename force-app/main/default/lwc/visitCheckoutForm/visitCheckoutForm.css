@@ -1,0 +1,485 @@
+.spinner-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.6);
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ============================================================
+   VISIT CHECK OUT — Refined Slate & Gold Theme
+   Matches createAccount / createContact component styling
+   LWC-SAFE: No @import, no position:fixed on modal elements
+   ============================================================ */
+
+:host {
+    --co-accent: #B8922A;
+    --co-accent-light: #F5E6C3;
+    --co-navy: #0D1B3E;
+    --co-slate: #3A4A6B;
+    --co-body-text: #2C3A52;
+    --co-muted: #7A8BA8;
+    --co-border: #E2E8F4;
+    --co-input-bg: #F7F9FD;
+    --co-section-bg: #F0F4FA;
+    --co-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    --co-font-serif: Georgia, 'Times New Roman', serif;
+    --co-radius: 14px;
+    --co-transition: 0.2s ease;
+    z-index: 10000;
+}
+
+.slds-modal {
+    z-index: 10001;
+}
+
+/* ---------- Container ---------- */
+.co-container {
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border-radius: var(--co-radius) !important;
+    overflow: hidden;
+    z-index: 10000;
+}
+
+/* ---------- Card ---------- */
+.co-modal-card {
+    background: #f2f2f2;
+    border-radius: var(--co-radius);
+    overflow: hidden;
+    font-family: var(--co-font);
+    display: flex;
+    flex-direction: column;
+    max-height: 90vh;
+}
+
+/* ---------- Accent Bar ---------- */
+.co-accent-bar {
+    height: 5px;
+    flex-shrink: 0;
+    background: linear-gradient(90deg, #9a83ff 0%, #ffdd81 55%, #f2c150 100%);
+}
+
+/* ---------- Header ---------- */
+.co-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 24px 16px;
+    background: #ffffff;
+    flex-shrink: 0;
+}
+
+.co-header-icon {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--co-navy), var(--co-slate));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--co-accent);
+}
+
+.co-header-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.co-eyebrow {
+    display: block;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--co-accent);
+    margin-bottom: 2px;
+}
+
+.co-title {
+    margin: 0;
+    font-family: var(--co-font-serif);
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--co-navy);
+    line-height: 1.2;
+}
+
+/* ---------- Close Button (lightning-button-icon) ---------- */
+.co-close-btn .slds-button {
+    width: 34px !important;
+    height: 34px !important;
+    border-radius: 50% !important;
+    border: 1.5px solid var(--co-border) !important;
+    background: transparent !important;
+    color: var(--co-muted) !important;
+    transition: background var(--co-transition), color var(--co-transition),
+        border-color var(--co-transition), transform var(--co-transition) !important;
+}
+
+.co-close-btn .slds-button:hover {
+    background: #FEF3F3 !important;
+    border-color: #F4A5A5 !important;
+    color: #C0392B !important;
+    transform: rotate(90deg) !important;
+}
+
+/* ---------- Divider ---------- */
+.co-divider {
+    height: 1px;
+    background: var(--co-border);
+    flex-shrink: 0;
+}
+
+/* ---------- Body (Scrollable) ---------- */
+.co-body {
+    padding: 16px 24px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+/* ---------- Sections ---------- */
+.co-section {
+    background: #ffffff;
+    border: 1px solid var(--co-border);
+    border-radius: 10px;
+    overflow: visible;
+    margin-bottom: 12px;
+}
+
+.co-section:last-child {
+    margin-bottom: 0;
+}
+
+.co-section-header {
+
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+    
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    background: var(--co-section-bg);
+    border-bottom: 1px solid var(--co-border);
+}
+
+.co-section-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--co-slate);
+}
+
+/* Tint the lightning-icon inside section header */
+.co-section-icon .slds-icon {
+    fill: var(--co-slate) !important;
+}
+
+.co-section-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--co-slate);
+}
+
+.co-section-body {
+    padding: 14px 16px;
+}
+
+/* ---------- Field Block ---------- */
+.co-field-block {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 8px;
+}
+
+.co-field-block:last-child {
+    margin-bottom: 0;
+}
+
+.co-field-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--co-slate);
+}
+
+/* ---------- Field Wrap ---------- */
+.co-field-wrap {
+    position: relative;
+}
+
+.co-field-wrap .slds-form-element__label,
+.co-field-wrap .slds-form-element__legend {
+    display: none !important;
+}
+
+.co-field-wrap .slds-input,
+.co-field-wrap input:not([type="checkbox"]):not([type="radio"]),
+.co-field-wrap .slds-combobox__form-element input,
+.co-field-wrap textarea {
+    background: var(--co-input-bg) !important;
+    border: 1.5px solid var(--co-border) !important;
+    border-radius: 8px !important;
+    font-family: var(--co-font) !important;
+    font-size: 13.5px !important;
+    color: var(--co-body-text) !important;
+    transition: border-color var(--co-transition), box-shadow var(--co-transition);
+}
+
+.co-field-wrap .slds-input:focus,
+.co-field-wrap input:focus,
+.co-field-wrap textarea:focus {
+    border-color: var(--co-accent) !important;
+    box-shadow: 0 0 0 3px var(--co-accent-light) !important;
+    outline: none !important;
+}
+
+/* ---------- Disabled Fields ---------- */
+.co-field-wrap--disabled input,
+.co-field-wrap--disabled .slds-input,
+.co-field-wrap--disabled textarea {
+    background: #F0F4FA !important;
+    color: var(--co-muted) !important;
+    border-style: dashed !important;
+    cursor: not-allowed !important;
+}
+
+/* ---------- Locate Button ---------- */
+.co-locate-btn .slds-button {
+    border-radius: 8px !important;
+    font-family: var(--co-font) !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    border: 1.5px solid var(--co-border) !important;
+    color: var(--co-slate) !important;
+    background: var(--co-input-bg) !important;
+    transition: background var(--co-transition), border-color var(--co-transition) !important;
+}
+
+.co-locate-btn .slds-button:hover {
+    background: var(--co-border) !important;
+    border-color: var(--co-accent) !important;
+}
+
+/* ---------- Footer ---------- */
+.co-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 24px 18px;
+    border-top: 1px solid var(--co-border);
+    background: #ffffff;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+
+.co-footer-note {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #d20000;
+    margin: 0;
+}
+
+.co-btn-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+}
+
+/* Cancel button */
+.co-btn-group lightning-button:first-child .slds-button {
+    font-family: var(--co-font) !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    border-radius: 8px !important;
+    padding: 8px 18px !important;
+    border: 1.5px solid var(--co-border) !important;
+    background: transparent !important;
+    color: var(--co-slate) !important;
+    transition: background var(--co-transition), border-color var(--co-transition);
+}
+
+.co-btn-group lightning-button:first-child .slds-button:hover {
+    background: var(--co-border) !important;
+}
+
+/* Save button */
+.co-btn-group lightning-button:last-child .slds-button,
+.co-btn-group .slds-button_brand {
+    font-family: var(--co-font) !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    padding: 8px 20px !important;
+    background: linear-gradient(135deg, var(--co-navy), var(--co-slate)) !important;
+    border: none !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(13, 27, 62, 0.25) !important;
+    transition: transform var(--co-transition), box-shadow var(--co-transition);
+}
+
+.co-btn-group lightning-button:last-child .slds-button:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 7px 18px rgba(13, 27, 62, 0.35) !important;
+}
+
+/* ---------- Spinner Overlay ---------- */
+.co-spinner-overlay {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.65);
+    z-index: 10002 !important;
+}
+
+.co-backdrop {
+    z-index: 10000;
+}
+
+/* Parent modal */
+.slds-modal {
+    z-index: 1000;
+}
+
+/* Parent backdrop */
+.slds-backdrop {
+    z-index: 900;
+}
+
+/* Child modal should be ABOVE parent */
+c-contact-create-modal-for-check-out,
+c-account-create-modal-for-check-out {
+    position: relative;
+    z-index: 2000;
+}
+
+/* Child backdrop (optional layer) */
+.child-layer {
+    z-index: 1500;
+}
+
+/* ============================================================
+   RESPONSIVE — Mobile
+   ============================================================ */
+@media (max-width: 600px) {
+    .co-header {
+        padding: 14px 18px 12px;
+        gap: 10px;
+    }
+
+    .co-header-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 8px;
+    }
+
+    .co-title {
+        font-size: 18px;
+    }
+
+    .co-body {
+        padding: 12px 16px;
+    }
+
+    .co-section-body {
+        padding: 12px;
+    }
+
+    .co-footer {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 12px 16px 16px;
+    }
+
+    .co-footer-note {
+        justify-content: center;
+    }
+
+    .co-btn-group {
+        flex-direction: column-reverse;
+        margin-left: 0;
+    }
+
+    .co-btn-group lightning-button,
+    .co-btn-group lightning-button .slds-button {
+        width: 100% !important;
+        justify-content: center !important;
+    }
+
+    /* Fix: Account & Contact action buttons hidden on mobile */
+    .co-section-body .slds-grid.slds-wrap > .slds-col {
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+        width: 100% !important;
+    }
+
+    .co-section-body lightning-button.slds-size_full {
+        display: block !important;
+        width: 100% !important;
+        margin-top: 8px;
+    }
+
+    .co-section-body .slds-m-top_small {
+        margin-top: 8px !important;
+    }
+}
+
+
+/* ============================================================
+   CUSTOM SEARCH DROPDOWN STYLING
+   ============================================================ */
+.dropdown {
+    position: absolute;
+    top: 100%; /* Forces the dropdown to sit exactly below the input */
+    left: 0;
+    width: 100%;
+    max-height: 200px;
+    overflow-y: auto;
+    background-color: #ffffff;
+    border: 1px solid var(--co-border);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(13, 27, 62, 0.15); /* Matches your theme */
+    z-index: 9999; /* Ensures it floats above the fields below it */
+    margin-top: 4px;
+}
+
+.dropdown-item {
+    padding: 10px 12px;
+    cursor: pointer;
+    font-size: 13.5px;
+    font-family: var(--co-font);
+    color: var(--co-body-text);
+    border-bottom: 1px solid #f0f4fa;
+    transition: background-color var(--co-transition);
+}
+
+.dropdown-item:last-child {
+    border-bottom: none;
+}
+
+.dropdown-item:hover {
+    background-color: #f3f7fd; /* Soft blue hover matching your input bg */
+    color: var(--co-navy);
+}

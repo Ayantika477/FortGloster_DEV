@@ -1,0 +1,90 @@
+<template>
+    <!-- Loading Spinner -->
+    <template if:true={isLoading}>
+        <div class="ca-spinner-overlay">
+            <lightning-spinner size="medium" alternative-text="Loading"></lightning-spinner>
+        </div>
+    </template>
+
+    <section role="dialog" aria-modal="true" class="slds-modal slds-fade-in-open slds-modal_x-small">
+        <div class="slds-modal__container ca-container">
+
+            <div class="ca-modal-card">
+
+                <!-- Gold Accent Bar -->
+                <div class="ca-accent-bar"></div>
+
+                <!-- Header -->
+                <header class="ca-header">
+                    <div class="ca-header-text">
+                        <span class="ca-eyebrow">New Record</span>
+                        <h2 class="ca-title">Create Contact</h2>
+                    </div>
+                    <button class="ca-close-btn" onclick={handleClose} aria-label="Close dialog"> X
+                    </button>
+                </header>
+
+                <div class="ca-divider"></div>
+
+                <!-- Form Body -->
+                <div class="ca-body">
+                    <div class="ca-form-grid">
+
+                        <!-- Full Name -->
+                        <div class="ca-field-block ca-full-width">
+                            <!-- <div class="ca-field-label">Full Name <span class="ca-required">*</span></div> -->
+                            <div class="ca-field-wrap">
+                                <lightning-input label="Full Name" name="contactName" onchange={handleChange} required
+                                     placeholder="Enter full name">
+                                </lightning-input>
+                            </div>
+                        </div>
+
+                        <!-- Department -->
+                        <div class="ca-field-block ca-half-width">
+                            <!-- <div class="ca-field-label">Department</div> -->
+                            <div class="ca-field-wrap">
+                                <lightning-input label="Department" name="department" onchange={handleChange}
+                                     placeholder="Enter department (e.g. Sales, Marketing)">
+                                </lightning-input>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <!-- <div class="ca-field-block ca-half-width">
+                            <div class="ca-field-wrap">
+                                <lightning-input
+                                    label="Phone"
+                                    name="phone"
+                                    onchange={handleChange}
+                                    required>
+                                </lightning-input>
+                            </div>
+                        </div> -->
+                        <lightning-input label="Phone" name="phone" type="tel" pattern="[0-9]{10}" maxlength="10"
+                            message-when-pattern-mismatch="Please enter a valid 10-digit phone number"
+                                placeholder="Enter 10-digit number (e.g. 9876543210)"
+                            onchange={handleChange} required>
+                        </lightning-input>
+
+                    </div>
+
+                    <!-- Footer Actions -->
+                    <div class="ca-footer">
+                        <p class="ca-footer-note">
+                            Fields marked <span class="ca-required">*</span> are required
+                        </p>
+                        <div class="ca-btn-group">
+                            <lightning-button label="Back" onclick={handleClose}></lightning-button>
+                            <lightning-button variant="brand" label="Create Contact"
+                                onclick={handleSave}></lightning-button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- <div class="slds-backdrop slds-backdrop_open child-backdrop"></div> -->
+</template>

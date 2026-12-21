@@ -1,0 +1,380 @@
+/* visitCheckIn.css */
+
+/* Base card styling */
+.checkin-card {
+    border-radius: 1rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.checkin-card:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* Form container spacing */
+.form-container {
+    background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+}
+
+/* Section styling */
+.location-section {
+    background: #f1f5f9;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #e2e8f0;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #cbd5e1;
+}
+
+.section-header h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0;
+}
+
+.section-icon {
+    --sds-c-icon-color-foreground-default: #2c7da0;
+}
+
+/* Location grid - responsive */
+.location-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 1rem;
+    align-items: end;
+}
+
+.location-field {
+    width: 100%;
+}
+
+.location-button {
+    min-width: 100px;
+}
+
+.locate-btn {
+    --slds-c-button-brand-color-background: #2c7da0;
+    --slds-c-button-brand-color-border: #2c7da0;
+    border-radius: 2rem;
+    transition: all 0.2s ease;
+}
+
+.locate-btn:hover {
+    --slds-c-button-brand-color-background: #1f5e7a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Form fields grid - responsive */
+.dynamic-fields-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-field {
+    width: 100%;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+.date-field {
+    margin-bottom: 1rem;
+}
+
+/* Error message styling */
+.error-message {
+    font-size: 0.75rem;
+    margin-top: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+/* Button container */
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1rem;
+}
+
+.checkin-btn {
+    --slds-c-button-brand-color-background: #0f7b6e;
+    --slds-c-button-brand-color-border: #0f7b6e;
+    border-radius: 2rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.checkin-btn:hover {
+    --slds-c-button-brand-color-background: #0a5e54;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(15, 123, 110, 0.3);
+}
+
+/* Spinner overlay */
+.spinner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    border-radius: 1rem;
+}
+
+/* Error container styling */
+.error-container {
+    border-radius: 1rem;
+    padding: 2rem;
+    text-align: center;
+    background: #fee2e2;
+    border-left: 4px solid #f73c3c;
+}
+
+.error-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.error-message {
+    color: #e72f2f;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+/* Lightning input/combobox/textarea enhancements */
+lightning-input,
+lightning-combobox,
+lightning-textarea {
+    --lwc-formLabelFontSize: 0.85rem;
+    --lwc-formLabelFontWeight: 500;
+    --lwc-colorBackgroundInput: #ffffff;
+}
+
+lightning-input[disabled] {
+    opacity: 0.7;
+}
+
+/* Mobile responsive styles */
+@media (max-width: 48rem) {
+    .location-grid {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    .location-button {
+        width: 100%;
+    }
+
+    .dynamic-fields-grid {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    .full-width {
+        grid-column: span 1;
+    }
+
+    .button-container {
+        justify-content: stretch;
+    }
+
+    .checkin-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .location-section {
+        padding: 0.75rem;
+    }
+
+    .form-container {
+        padding: 0.75rem;
+    }
+
+    .error-container {
+        padding: 1.5rem;
+        margin: 1rem;
+    }
+}
+
+/* Tablet and small desktop adjustments */
+@media (min-width: 48rem) and (max-width: 64rem) {
+    .dynamic-fields-grid {
+        gap: 1rem;
+    }
+
+    .location-grid {
+        gap: 0.75rem;
+    }
+}
+
+.bottom-section {
+    background: #f1f5f9;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #d0ecce;
+}
+
+.bottom-section {
+    padding: 0.75rem;
+}
+
+/* Dark mode support (optional) */
+@media (prefers-color-scheme: dark) {
+    .form-container {
+        background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    }
+
+    .location-section {
+        background: #334155;
+        border-color: #475569;
+    }
+    .bottom-section {
+        background: #365533;
+        border-color: #486947;
+    }
+
+    .section-header h3 {
+        color: #f1f5f9;
+    }
+
+    .section-header {
+        border-bottom-color: #475569;
+    }
+
+    lightning-input,
+    lightning-combobox,
+    lightning-textarea {
+        --lwc-colorBackgroundInput: #334155;
+        --lwc-colorTextLabel: #e2e8f0;
+    }
+}
+
+/* Focus and accessibility improvements */
+lightning-input:focus,
+lightning-combobox:focus,
+lightning-textarea:focus,
+lightning-button:focus {
+    outline: 2px solid #0f7b6e;
+    outline-offset: 2px;
+    border-radius: 0.25rem;
+}
+
+/* Smooth transitions for all interactive elements */
+lightning-button,
+.location-field,
+.form-field {
+    transition: all 0.2s ease;
+}
+
+/* Enhanced Check-In Button */
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1.5rem;
+}
+
+.checkin-btn {
+    --slds-c-button-brand-color-background: linear-gradient(135deg, #0f7b6e, #0a5e54);
+    --slds-c-button-brand-color-border: transparent;
+    background: linear-gradient(135deg, #0f7b6e, #0a5e54);
+    border-radius: 2.5rem;
+    padding: 0.5rem 2rem;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    box-shadow: 0 4px 12px rgba(15, 123, 110, 0.3);
+    border: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.checkin-btn:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.checkin-btn:hover:before {
+    left: 100%;
+}
+
+.checkin-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(15, 123, 110, 0.4);
+    --slds-c-button-brand-color-background: linear-gradient(135deg, #129f8e, #0c6b5f);
+}
+
+.checkin-btn:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 8px rgba(15, 123, 110, 0.4);
+}
+
+/* Optional: subtle pulse animation on load */
+@keyframes gentlePulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(15, 123, 110, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 10px rgba(15, 123, 110, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(15, 123, 110, 0);
+    }
+}
+
+.checkin-btn {
+    animation: gentlePulse 1.5s ease-out 1;
+}
+
+.dropdown {
+    border: 1px solid #d8dde6;
+    background: white;
+    max-height: 200px;
+    overflow-y: auto;
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+}
+
+.dropdown-item {
+    padding: 8px;
+    cursor: pointer;
+}
+
+.dropdown-item:hover {
+    background-color: #f3f3f3;
+}

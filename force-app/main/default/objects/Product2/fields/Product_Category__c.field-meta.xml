@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Category__c</fullName>
+    <label>Product Category</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Business_Unit__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>HT-POWER CABLE</fullName>
+                <default>false</default>
+                <label>HT-POWER CABLE</label>
+            </value>
+            <value>
+                <fullName>HT-AB CABLE</fullName>
+                <default>false</default>
+                <label>HT-AB CABLE</label>
+            </value>
+            <value>
+                <fullName>LT-POWER CABLE</fullName>
+                <default>false</default>
+                <label>LT-POWER CABLE</label>
+            </value>
+            <value>
+                <fullName>LT-CONTROL CABLE</fullName>
+                <default>false</default>
+                <label>LT-CONTROL CABLE</label>
+            </value>
+            <value>
+                <fullName>LT-AB CABLE</fullName>
+                <default>false</default>
+                <label>LT-AB CABLE</label>
+            </value>
+            <value>
+                <fullName>SINGLE CORE FLEXIBLE</fullName>
+                <default>false</default>
+                <label>SINGLE CORE FLEXIBLE</label>
+            </value>
+            <value>
+                <fullName>MULTI CORE FLEXIBLE</fullName>
+                <default>false</default>
+                <label>MULTI CORE FLEXIBLE</label>
+            </value>
+            <value>
+                <fullName>PROJECT WIRE</fullName>
+                <default>false</default>
+                <label>PROJECT WIRE</label>
+            </value>
+            <value>
+                <fullName>SOLAR WIRE</fullName>
+                <default>false</default>
+                <label>SOLAR WIRE</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>HT</controllingFieldValue>
+            <valueName>HT-POWER CABLE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT</controllingFieldValue>
+            <valueName>HT-AB CABLE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT</controllingFieldValue>
+            <valueName>LT-POWER CABLE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT</controllingFieldValue>
+            <valueName>LT-CONTROL CABLE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT</controllingFieldValue>
+            <valueName>LT-AB CABLE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>FLEXIBLE</controllingFieldValue>
+            <valueName>SINGLE CORE FLEXIBLE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>FLEXIBLE</controllingFieldValue>
+            <valueName>MULTI CORE FLEXIBLE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PP</controllingFieldValue>
+            <valueName>PROJECT WIRE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SOLAR</controllingFieldValue>
+            <valueName>SOLAR WIRE</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

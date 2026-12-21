@@ -1,0 +1,256 @@
+<template>
+    <lightning-card title={oppNameFind} class="config-card">
+        <!-- Zoom Controls — top e add koro container er age -->
+        <!-- <div class="zoom-controls">
+            <button class="zoom-btn" onclick={handleZoomOut}>−</button>
+            <span class="zoom-label">{zoomLabel}</span>
+            <button class="zoom-btn" onclick={handleZoomIn}>+</button>
+            <button class="zoom-btn-reset" onclick={handleZoomReset}>Reset</button>
+        </div> -->
+        <div class="container">
+            <!-- ───────────────────────────────────────────────────────────────── -->
+            <!-- SECTION 1 — Description Fields                                    -->
+            <!-- ───────────────────────────────────────────────────────────────── -->
+            <div class="section-block">
+                <h3 class="section-title">Description Fields</h3>
+                <div class="fields-grid">
+                    <template for:each={sectionOneFields} for:item="field">
+                        <div key={field.api} class="field">
+                            <lightning-combobox label={field.label} name={field.api} required value={field.value}
+                                disabled={field.isDisabled} options={field.options} onchange={handleChange}>
+                            </lightning-combobox>
+                        </div>
+                    </template>
+                </div>
+            </div>
+            <!-- ───────────────────────────────────────────────────────────────── -->
+            <!-- SECTION 3 — Other Specification (visible after dynamic load)      -->
+            <!-- ───────────────────────────────────────────────────────────────── -->
+            <template if:true={dynamicFieldsLoaded}>
+                <div class="section-block">
+
+                    <!-- ROW 1 : Hidden Fields (6) + Other Specification (6) -->
+                    <div class="half-row">
+
+                        <!-- Left 6 — Hidden Fields -->
+                        <template if:true={showHiddenSection}>
+                            <div class="half-col">
+                                <h3 class="section-title">Extra Details</h3>
+                                <div class="fields-grid">
+                                    <template for:each={sectionTwoFields} for:item="field">
+                                        <div key={field.api} class="field">
+                                            <!-- <lightning-combobox label={field.label} required name={field.api} -->
+                                             <lightning-combobox label={field.label} name={field.api}
+                                                value={field.value} disabled={field.isDisabled} options={field.options}
+                                                onchange={handleChange}>
+                                            </lightning-combobox>
+                                        </div>
+                                    </template>
+                                </div>
+                            </div>
+                        </template>
+
+                        <!-- Right 6 — Other Specification input -->
+                        <div class="half-col">
+                            <h3 class="section-title">Others</h3>
+                            <lightning-input type="text" label="Other Specification" value={otherSpec}
+                                onchange={handleOtherSpec}>
+                            </lightning-input>
+                        </div>
+
+                    </div>
+
+                    <!-- ROW 2 : Preview Description (editable) + Add Product -->
+                    <div class="desc-action-row">
+                        <div class="desc-col">
+                            <lightning-textarea label="Preview Description" value={previewDescription}
+                                onchange={handlePreviewDescChange}>
+                            </lightning-textarea>
+                        </div>
+                        <div class="btn-col">
+                            <lightning-button label="Add Product" variant="brand" onclick={handleAddProduct}>
+                            </lightning-button>
+                        </div>
+                    </div>
+
+                </div>
+            </template>
+            <!-- Table wrapper (UNCHANGED) -->
+            <div class="table-wrapper">
+                <table class="custom-table">
+                    <thead>
+                        <tr>
+                            <th>Sr. No</th>
+                            <th>Core</th>
+                            <th></th>
+                            <th></th>
+                            <th>SQ.MM</th>
+                            <th></th>
+                            <th>Qty Mtrs</th>
+                            <th>LP Rs/Mtrs</th>
+                            <th>Discount %</th>
+                            <th>Unit Rate Rs/Mtrs</th>
+                            <th>Total Amount (Rs.)</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                        <!-- EMPTY STATE -->
+                        <template if:true={isTableEmpty}>
+                            <tr>
+                                <td colspan="12" class="empty-msg">
+                                    No products added yet.<br />
+                                    Click "Add Product" to start.
+                                </td>
+                            </tr>
+                        </template>
+
+                        <!-- DATA -->
+                        <template if:false={isTableEmpty}>
+                            <template for:each={productsWithOptions} for:item="prod">
+                                <tr key={prod.id} class="desc-row">
+                                    <!-- <td class="product-id">{prod.id}</td> -->
+                                    <td class="product-id">{prod.displayNum}</td>
+                                    <td colspan="9" class="desc-text">{prod.description}</td>
+                                    <td class="action-cell">
+                                        <template if:false={prod.isTechnical}>
+                                            <button class="add-btn" data-id={prod.id} onclick={handleAddRow}>
+                                                ADD
+                                            </button>
+                                        </template>
+                                    </td>
+                                </tr>
+
+                                <template for:each={prod.rows} for:item="row" for:index="index">
+                                    <tr key={row.key}>
+                                        <td class="sr-number">{row.srNo}</td>
+
+                                        <td>
+                                            <div class="combobox-container">
+                                                <!-- <lightning-combobox
+                                                    variant="label-hidden"
+                                                    value={row.numberOfCore}
+                                                    options={prod.coreOptions}
+                                                    data-field="numberOfCore"
+                                                    data-key={row.key}
+                                                    data-productid={prod.id}
+                                                    onchange={handleInputChange}
+                                                    disabled={row.isFieldDisabled}
+                                                    >
+                                                </lightning-combobox> -->
+                                                <lightning-combobox variant="label-hidden" value={row.numberOfCore}
+                                                    options={prod.coreOptions} data-field="numberOfCore"
+                                                    data-key={row.key} data-productid={prod.id} required
+                                                    onchange={handleInputChange}>
+                                                </lightning-combobox>
+                                            </div>
+                                        </td>
+                                        <td class="static-label">Core</td>
+                                        <td class="static-label">X</td>
+
+                                        <td>
+                                            <div class="combobox-container">
+                                                <!-- <lightning-combobox
+                                                    variant="label-hidden"
+                                                    value={row.sizeOfConductor}
+                                                    options={prod.sizeOptions}
+                                                    data-field="sizeOfConductor"
+                                                    data-key={row.key}
+                                                    data-productid={prod.id}
+                                                    onchange={handleInputChange}
+                                                    disabled={row.isFieldDisabled}>
+                                                </lightning-combobox> -->
+                                                <lightning-combobox variant="label-hidden" value={row.sizeOfConductor}
+                                                    options={prod.sizeOptions} data-field="sizeOfConductor"
+                                                    data-key={row.key} data-productid={prod.id} required
+                                                    onchange={handleInputChange}>
+                                                </lightning-combobox>
+                                            </div>
+                                        </td>
+                                        <td class="static-label">Sq.mm</td>
+
+                                        <!-- CHANGE 4: Qty disabled when no matching product found -->
+                                        <td>
+                                            <lightning-input variant="label-hidden" type="number" step="any"
+                                                value={row.qty} data-field="qty" data-key={row.key}
+                                                data-productid={prod.id} disabled={row.noProductFound}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </td>
+
+                                        <!-- CHANGE 2: LP Rs/Mtrs is always editable — no disabled attribute -->
+                                        <td>
+                                            <lightning-input variant="label-hidden" type="number" step="any"
+                                                value={row.lp} data-field="lp" data-key={row.key}
+                                                data-productid={prod.id} onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </td>
+
+                                        <!-- CHANGE 4: Discount disabled when no matching product found -->
+                                        <td>
+                                            <lightning-input variant="label-hidden" type="number" step="any"
+                                                value={row.discount} data-field="discount" data-key={row.key}
+                                                data-productid={prod.id} disabled={row.noProductFound}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </td>
+
+                                        <!-- Unit Rate (always disabled) -->
+                                        <!-- <td>
+                                            <lightning-input variant="label-hidden" value={row.unitRate} disabled>
+                                            </lightning-input>
+                                        </td> -->
+                                        <td>
+                                            <lightning-input variant="label-hidden" type="number" step="any"
+                                                value={row.unitRate} data-field="unitRate" data-key={row.key}
+                                                data-productid={prod.id} onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </td>
+
+                                        <!-- Total (always disabled) -->
+                                        <!-- <td>
+                                            <lightning-input variant="label-hidden" value={row.total} disabled>
+                                            </lightning-input>
+                                        </td> -->
+                                        <td>
+                                            <lightning-input variant="label-hidden" type="number" step="any"
+                                                value={row.total} data-field="total" data-key={row.key}
+                                                data-productid={prod.id} onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </td>
+
+                                        <!-- <td>
+                                            <template if:false={row.isExisting}>
+                                                <button class="delete-btn" data-key={row.key} data-productid={prod.id}
+                                                    onclick={handleDeleteRow}>
+                                                    Delete
+                                                </button>
+                                            </template>
+                                        </td> -->
+
+                                        <td>
+                                            <button class="delete-btn" data-key={row.key} data-productid={prod.id}
+                                                onclick={handleDeleteRow}>
+                                                Delete
+                                            </button>
+                                        </td>
+                                    </tr>
+                                </template>
+                            </template>
+                        </template>
+
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Save button -->
+            <template if:true={showSaveButton}>
+                <div class="save-section">
+                    <lightning-button label="Save" onclick={handleSave}></lightning-button>
+                </div>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

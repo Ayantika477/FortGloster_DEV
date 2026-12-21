@@ -1,0 +1,41 @@
+Hello {!User.FirstName},
+
+An Account record has been submitted for your approval.
+
+Please find the details below:
+
+----------------------------------------
+Account Name   : {!Account.Name}
+Account Number : {!Account.AccountNumber}
+Owner          : {!Account.OwnerFullName}
+Status         : {!Account.Customer_Status__c}
+Created Date   : {!Account.CreatedDate}
+----------------------------------------
+
+You can review and take action using the link below:
+{!ApprovalRequest.External_URL}
+
+Please approve or reject the request at your earliest convenience.
+
+Thank you,  
+Salesforce SystemHello {!User.FirstName},
+
+An Account record has been submitted for your approval.
+
+Please find the details below:
+
+----------------------------------------
+Account Name   : {!Account.Name}
+Account Number : {!Account.AccountNumber}
+Owner          : {!Account.OwnerFullName}
+Status         : {!Account.Customer_Status__c}
+Created Date   : {!Account.CreatedDate}
+----------------------------------------
+
+You can review and take action using the link below:
+{!ApprovalRequest.External_URL}
+
+Please approve or reject the request at your earliest convenience.
+
+Thank you,  
+Salesforce System

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Check_User_And_Manager_ID__c</fullName>
+    <description>This field is used for Conditional visibilty of the Lightning Buttons in the Tour Plan record page. This is an internal field.</description>
+    <formula>IF( $User.Id =  UserSH__r.Id   , True, False)</formula>
+    <label>Check User And Manager ID</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

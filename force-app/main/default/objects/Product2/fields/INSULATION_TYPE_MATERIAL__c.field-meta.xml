@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>INSULATION_TYPE_MATERIAL__c</fullName>
+    <label>INSULATION TYPE / MATERIAL</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Product_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>XLPE Insulation Without Semicon</fullName>
+                <default>false</default>
+                <label>XLPE Insulation Without Semicon</label>
+            </value>
+            <value>
+                <fullName>XLPE Insulation with Bonded Semicon</fullName>
+                <default>false</default>
+                <label>XLPE Insulation with Bonded Semicon</label>
+            </value>
+            <value>
+                <fullName>XLPE Insulation with Strippable Semicon</fullName>
+                <default>false</default>
+                <label>XLPE Insulation with Strippable Semicon</label>
+            </value>
+            <value>
+                <fullName>TR-XLPE Insulation Without Semicon</fullName>
+                <default>false</default>
+                <label>TR-XLPE Insulation Without Semicon</label>
+            </value>
+            <value>
+                <fullName>TR-XLPE Insulation With Bonded Semicon</fullName>
+                <default>false</default>
+                <label>TR-XLPE Insulation With Bonded Semicon</label>
+            </value>
+            <value>
+                <fullName>TR-XLPE Insulation With Strippable Semicon</fullName>
+                <default>false</default>
+                <label>TR-XLPE Insulation With Strippable Semicon</label>
+            </value>
+            <value>
+                <fullName>XLPE Insulation</fullName>
+                <default>false</default>
+                <label>XLPE Insulation</label>
+            </value>
+            <value>
+                <fullName>TR XLPE Insulation</fullName>
+                <default>false</default>
+                <label>TR XLPE Insulation</label>
+            </value>
+            <value>
+                <fullName>PVC Type &apos;A&apos; Insulation</fullName>
+                <default>false</default>
+                <label>PVC Type &apos;A&apos; Insulation</label>
+            </value>
+            <value>
+                <fullName>PVC Type &apos;A&apos; Insulation (FR)</fullName>
+                <default>false</default>
+                <label>PVC Type &apos;A&apos; Insulation (FR)</label>
+            </value>
+            <value>
+                <fullName>PVC Type &apos;A&apos; Insulation (FRLSH)</fullName>
+                <default>false</default>
+                <label>PVC Type &apos;A&apos; Insulation (FRLSH)</label>
+            </value>
+            <value>
+                <fullName>PVC Type &apos;C&apos; Insulation</fullName>
+                <default>false</default>
+                <label>PVC Type &apos;C&apos; Insulation</label>
+            </value>
+            <value>
+                <fullName>PVC Type &apos;C&apos; Insulation (FR)</fullName>
+                <default>false</default>
+                <label>PVC Type &apos;C&apos; Insulation (FR)</label>
+            </value>
+            <value>
+                <fullName>PVC Type &apos;C&apos; Insulation (FRLSH)</fullName>
+                <default>false</default>
+                <label>PVC Type &apos;C&apos; Insulation (FRLSH)</label>
+            </value>
+            <value>
+                <fullName>LSZH Insulation</fullName>
+                <default>false</default>
+                <label>LSZH Insulation</label>
+            </value>
+            <value>
+                <fullName>PVC Type &apos;D&apos; Insulation</fullName>
+                <default>false</default>
+                <label>PVC Type &apos;D&apos; Insulation</label>
+            </value>
+            <value>
+                <fullName>PVC Type &apos;D&apos; Insulation (FR)</fullName>
+                <default>false</default>
+                <label>PVC Type &apos;D&apos; Insulation (FR)</label>
+            </value>
+            <value>
+                <fullName>PVC Type &apos;D&apos; Insulation (FRLSH)</fullName>
+                <default>false</default>
+                <label>PVC Type &apos;D&apos; Insulation (FRLSH)</label>
+            </value>
+            <value>
+                <fullName>HR PVC Type &apos;C&apos; Insulation</fullName>
+                <default>false</default>
+                <label>HR PVC Type &apos;C&apos; Insulation</label>
+            </value>
+            <value>
+                <fullName>HR PVC Type &apos;C&apos; Insulation (FR)</fullName>
+                <default>false</default>
+                <label>HR PVC Type &apos;C&apos; Insulation (FR)</label>
+            </value>
+            <value>
+                <fullName>HR PVC Type &apos;C&apos; Insulation (FRLSH)</fullName>
+                <default>false</default>
+                <label>HR PVC Type &apos;C&apos; Insulation (FRLSH)</label>
+            </value>
+            <value>
+                <fullName>LV XLPE</fullName>
+                <default>false</default>
+                <label>LV XLPE</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE A</fullName>
+                <default>false</default>
+                <label>PVC TYPE A</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE A FR</fullName>
+                <default>false</default>
+                <label>PVC TYPE A FR</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE A FR-LSH</fullName>
+                <default>false</default>
+                <label>PVC TYPE A FR-LSH</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE B</fullName>
+                <default>false</default>
+                <label>PVC TYPE B</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE C</fullName>
+                <default>false</default>
+                <label>PVC TYPE C</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE C FR</fullName>
+                <default>false</default>
+                <label>PVC TYPE C FR</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE C FR-LSH</fullName>
+                <default>false</default>
+                <label>PVC TYPE C FR-LSH</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE D</fullName>
+                <default>false</default>
+                <label>PVC TYPE D</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE D FR</fullName>
+                <default>false</default>
+                <label>PVC TYPE D FR</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE D FR-LSH</fullName>
+                <default>false</default>
+                <label>PVC TYPE D FR-LSH</label>
+            </value>
+            <value>
+                <fullName>LDPE</fullName>
+                <default>false</default>
+                <label>LDPE</label>
+            </value>
+            <value>
+                <fullName>LSZH</fullName>
+                <default>false</default>
+                <label>LSZH</label>
+            </value>
+            <value>
+                <fullName>ZHFR</fullName>
+                <default>false</default>
+                <label>ZHFR</label>
+            </value>
+            <value>
+                <fullName>MV XLPE WITHOUT SEMICON</fullName>
+                <default>false</default>
+                <label>MV XLPE WITHOUT SEMICON</label>
+            </value>
+            <value>
+                <fullName>MV XLPE WITH BONDED SEMICON</fullName>
+                <default>false</default>
+                <label>MV XLPE WITH BONDED SEMICON</label>
+            </value>
+            <value>
+                <fullName>MV XLPE WITH STRIPPABLE SEMICON</fullName>
+                <default>false</default>
+                <label>MV XLPE WITH STRIPPABLE SEMICON</label>
+            </value>
+            <value>
+                <fullName>Not Applicable</fullName>
+                <default>false</default>
+                <label>Not Applicable</label>
+            </value>
+            <value>
+                <fullName>HV TR-XLPE WITH BONDED SEMICON</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HV TR-XLPE WITH BONDED SEMICON</label>
+            </value>
+            <value>
+                <fullName>HV TR-XLPE WITH STRIPPABLE SEMICON</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HV TR-XLPE WITH STRIPPABLE SEMICON</label>
+            </value>
+            <value>
+                <fullName>HV TR-XLPE WITHOUT SEMICON</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HV TR-XLPE WITHOUT SEMICON</label>
+            </value>
+            <value>
+                <fullName>HV XLPE WITH BONDED SEMICON</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HV XLPE WITH BONDED SEMICON</label>
+            </value>
+            <value>
+                <fullName>HV XLPE WITH STRIPPABLE SEMICON</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HV XLPE WITH STRIPPABLE SEMICON</label>
+            </value>
+            <value>
+                <fullName>HV XLPE WITHOUT SEMICON</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HV XLPE WITHOUT SEMICON</label>
+            </value>
+            <value>
+                <fullName>PE</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PE</label>
+            </value>
+            <value>
+                <fullName>TR XLPE</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>TR XLPE</label>
+            </value>
+            <value>
+                <fullName>TR-XLPE Without Semicon</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>TR-XLPE Without Semicon</label>
+            </value>
+            <value>
+                <fullName>XLPE Without Semicon</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>XLPE Without Semicon</label>
+            </value>
+            <value>
+                <fullName>XLPE with Bonded Semicon</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>XLPE with Bonded Semicon</label>
+            </value>
+            <value>
+                <fullName>XLPE with Strippable Semicon</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>XLPE with Strippable Semicon</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <valueName>XLPE Insulation Without Semicon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <valueName>XLPE Insulation with Bonded Semicon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <valueName>XLPE Insulation with Strippable Semicon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <valueName>TR-XLPE Insulation Without Semicon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <valueName>TR-XLPE Insulation With Bonded Semicon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <valueName>TR-XLPE Insulation With Strippable Semicon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>XLPE Insulation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <valueName>TR XLPE Insulation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>PVC Type &apos;A&apos; Insulation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>PVC Type &apos;A&apos; Insulation (FR)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>PVC Type &apos;A&apos; Insulation (FRLSH)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>PVC Type &apos;C&apos; Insulation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>PVC Type &apos;C&apos; Insulation (FR)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>PVC Type &apos;C&apos; Insulation (FRLSH)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>LSZH Insulation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>PVC Type &apos;D&apos; Insulation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>PVC Type &apos;D&apos; Insulation (FR)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>PVC Type &apos;D&apos; Insulation (FRLSH)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>HR PVC Type &apos;C&apos; Insulation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>HR PVC Type &apos;C&apos; Insulation (FR)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>HR PVC Type &apos;C&apos; Insulation (FRLSH)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>LV XLPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE A</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE A FR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE A FR-LSH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE B</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE C</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE C FR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE C FR-LSH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE D FR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE D FR-LSH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>LDPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>LSZH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>ZHFR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>MV XLPE WITHOUT SEMICON</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>MV XLPE WITH BONDED SEMICON</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>MV XLPE WITH STRIPPABLE SEMICON</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>Not Applicable</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

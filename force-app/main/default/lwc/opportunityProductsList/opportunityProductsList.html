@@ -1,0 +1,95 @@
+<template>
+    <lightning-card variant="base" class="products-card">
+        <div slot="title" class="slds-media slds-media_center">
+            <lightning-icon icon-name="standard:product" size="small"
+                            alternative-text="Products"></lightning-icon>
+            <span class="slds-m-left_small title-text">Products ({totalCount})</span>
+        </div>
+
+        <template if:true={hasRecords}>
+    <div class="products-scroll">
+        <ul>
+            <template for:each={rows} for:item="row">
+                <li key={row.id} class="slds-p-horizontal_medium slds-p-bottom_small">
+                    <a href={row.url} class="product-link" data-id={row.id}
+                       onclick={handleProductClick}
+                       onmouseenter={handleLinkEnter}
+                       onmouseleave={handleLinkLeave}>{row.productName}</a>
+
+                    <dl class="slds-list_horizontal slds-wrap slds-m-top_xx-small field-list">
+                        <dt class="slds-item_label slds-text-color_weak slds-truncate">Line Description:</dt>
+                        <dd class="slds-item_detail slds-truncate">{row.description}</dd>
+
+                        <dt class="slds-item_label slds-text-color_weak slds-truncate">Quantity:</dt>
+                        <dd class="slds-item_detail slds-truncate">
+                            <lightning-formatted-number value={row.quantity}
+                                minimum-fraction-digits="2" maximum-fraction-digits="2">
+                            </lightning-formatted-number>
+                        </dd>
+
+                        <dt class="slds-item_label slds-text-color_weak slds-truncate">Date:</dt>
+                        <dd class="slds-item_detail slds-truncate">
+                            <template if:true={row.serviceDate}>
+                                <lightning-formatted-date-time value={row.serviceDate}
+                                    year="numeric" month="2-digit" day="2-digit"
+                                    time-zone="UTC">
+                                </lightning-formatted-date-time>
+                            </template>
+                        </dd>
+                    </dl>
+                </li>
+            </template>
+        </ul>
+    </div>
+</template>
+
+        <template if:false={hasRecords}>
+            <p class="slds-p-horizontal_medium slds-text-color_weak">No products to display.</p>
+        </template>
+    </lightning-card>
+
+    <!-- Hover popover -->
+    <template if:true={showPopover}>
+        <section class="hover-card" style={popoverStyle}
+                 onmouseenter={handlePopoverEnter}
+                 onmouseleave={handlePopoverLeave}>
+            <button class="hover-close" title="Close" onclick={closePopover}>&times;</button>
+
+            <div class="hover-header">
+                <lightning-icon icon-name="standard:product" size="large"
+                                alternative-text="Product"></lightning-icon>
+                <div class="hover-titles">
+                    <div class="hover-opp">{activeRow.opportunityName}</div>
+                    <div class="hover-prod">{activeRow.productName}</div>
+                </div>
+            </div>
+
+            <div class="hover-body">
+                <div class="hover-field">
+                    <div class="hover-label">Product</div>
+                    <a href={activeRow.productUrl} class="hover-link" onclick={handleHoverProductClick}>{activeRow.productName}</a>
+                </div>
+                <div class="hover-field">
+                    <div class="hover-label">Quantity</div>
+                    <div class="hover-value">
+                        <lightning-formatted-number value={activeRow.quantity}
+                            minimum-fraction-digits="2" maximum-fraction-digits="2">
+                        </lightning-formatted-number>
+                    </div>
+                </div>
+                <div class="hover-field">
+                    <div class="hover-label">Sales Price</div>
+                    <div class="hover-value">
+                        <lightning-formatted-number value={activeRow.salesPrice}
+                            format-style="currency" currency-code={currencyCode}>
+                        </lightning-formatted-number>
+                    </div>
+                </div>
+                <div class="hover-field">
+                    <div class="hover-label">Product Code</div>
+                    <div class="hover-value">{activeRow.productCode}</div>
+                </div>
+            </div>
+        </section>
+    </template>
+</template>

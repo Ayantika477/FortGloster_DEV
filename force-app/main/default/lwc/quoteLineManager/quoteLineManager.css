@@ -1,0 +1,38 @@
+.header,
+.row {
+    display: grid;
+    grid-template-columns:
+        0.4fr 3fr 1fr 1.2fr 1fr 1.2fr 0.4fr;
+    gap: 10px;
+    align-items: center;
+}
+
+.header {
+    font-weight: 600;
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.row {
+    padding: 6px 0;
+}
+
+.desc {
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.input-small {
+    width: 80px;
+}
+
+.price,
+.total {
+    font-weight: 600;
+    color: #1b5e20;
+}
+
+.body {
+    max-height: 220px;
+    overflow-y: auto;
+}

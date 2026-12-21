@@ -1,0 +1,26 @@
+<template>
+    <lightning-card title="Upload Document" icon-name="standard:lead">
+        <div class="container">
+
+            <template if:true={isLoading}>
+                <div class="spinner">
+                    <lightning-spinner alternative-text="Processing"></lightning-spinner>
+                    <p class="loadingText">Updating Lead & Linking Documents...</p>
+                </div>
+            </template>
+
+            <template if:false={isLoading}>
+                <div class="uploadBox">
+                    <lightning-file-upload label="Upload Documents" name="fileUploader" accept=".pdf, .xls, .xlsx, .csv"
+                        record-id={recordId} onuploadfinished={handleUploadFinished} multiple="true">
+                    </lightning-file-upload>
+
+                    <p class="helperText">
+                        Upload Documents to update this Lead
+                    </p>
+                </div>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,298 @@
+<template>
+    <template if:true={isLoading}>
+        <div class="co-spinner-overlay">
+            <lightning-spinner alternative-text="Loading" size="large"></lightning-spinner>
+        </div>
+    </template>
+
+    <section role="dialog" tabindex="-1" aria-modal="true" class="slds-modal slds-fade-in-open slds-modal_small">
+        <div class="slds-modal__container co-container">
+
+            <div class="co-modal-card">
+
+                <!-- Accent Bar -->
+                <div class="co-accent-bar"></div>
+
+                <!-- Header -->
+                <header class="co-header">
+                    <div class="co-header-text">
+                        <span class="co-eyebrow">Record Update</span>
+                        <h2 class="co-title">Visit Check Out</h2>
+                    </div>
+                    <lightning-button-icon icon-name="utility:close" alternative-text="Close" title="Close"
+                        variant="bare" class="co-close-btn" onclick={handleCancel}>
+                    </lightning-button-icon>
+                </header>
+
+                <div class="co-divider"></div>
+
+                <!-- Body -->
+                <div class="co-body">
+                    <lightning-record-edit-form object-api-name="CheckIn_CMV__Visit__c" record-id={recordId}
+                        onsuccess={handleSuccess}>
+
+                        <!-- Section: Location Verification -->
+                        <!-- <div class="co-section">
+                            <div class="co-section-header">
+                                <div class="co-section-icon">
+                                    <lightning-icon icon-name="utility:checkin" size="x-small"></lightning-icon>
+                                </div>
+                                <span class="co-section-title">Location Verification</span>
+                            </div>
+                            <div class="co-section-body">
+                                <div class="slds-grid slds-wrap slds-gutters slds-grid_vertical-align-end">
+                                    <div class="slds-col slds-size_1-of-1 slds-medium-size_5-of-12">
+                                        <div class="co-field-block">
+                                            <div class="co-field-label">Latitude</div>
+                                            <div class="co-field-wrap co-field-wrap--disabled">
+                                                <lightning-input value={latitude} disabled></lightning-input>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="slds-col slds-size_1-of-1 slds-medium-size_5-of-12">
+                                        <div class="co-field-block">
+                                            <div class="co-field-label">Longitude</div>
+                                            <div class="co-field-wrap co-field-wrap--disabled">
+                                                <lightning-input value={longitude} disabled></lightning-input>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="slds-col slds-size_1-of-1 slds-medium-size_2-of-12 slds-m-top_small">
+                                        <lightning-button label="Locate" icon-name="utility:location"
+                                            onclick={handleGetLocation} variant="neutral"
+                                            class="slds-size_full co-locate-btn">
+                                        </lightning-button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> -->
+
+                        <!-- Section: Visit Context -->
+                        <div class="co-section">
+                            <div class="co-section-header">
+                                <div class="co-section-icon">
+                                    <lightning-icon icon-name="utility:info" size="x-small"></lightning-icon>
+                                </div>
+                                <span class="co-section-title">Visit Context</span>
+                            </div>
+                            <div class="co-section-body">
+                                <div class="slds-grid slds-wrap slds-gutters">
+                                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                                        <div class="co-field-block">
+                                            <div class="co-field-wrap co-field-wrap--disabled">
+                                                <lightning-input-field field-name="Type__c"
+                                                    disabled></lightning-input-field>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <template if:true={isCustomerStatusPresent}>
+                                        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                                            <div class="co-field-block">
+                                                <div class="co-field-wrap co-field-wrap--disabled">
+                                                    <lightning-input-field field-name="Customer_Status__c"
+                                                        disabled></lightning-input-field>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </template>
+                                    <template if:false={isCustomerStatusPresent}>
+                                        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                                            <div class="co-field-block">
+                                                <div class="co-field-wrap co-field-wrap--disabled">
+                                                    <lightning-input-field field-name="Visit_Date__c"
+                                                        disabled></lightning-input-field>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </template>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Section: Account Information -->
+                        <template if:true={isCustomerOrDealer}>
+                            <div class="co-section">
+                                <div class="co-section-header">
+                                    <div class="co-section-icon">
+                                        <lightning-icon icon-name="utility:account" size="x-small"></lightning-icon>
+                                    </div>
+                                    <span class="co-section-title">Account Information</span>
+                                </div>
+                                <div class="co-section-body">
+                                    <div class="slds-grid slds-wrap slds-gutters slds-grid_vertical-align-end">
+                                        <template if:true={isNewCustomerStatus}>
+                                            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+
+                                                <div
+                                                    class="slds-grid slds-wrap slds-gutters slds-grid_vertical-align-end">
+
+                                                    <!-- Combobox
+                                                    <div class="slds-col slds-size_1-of-1 slds-medium-size_10-of-12">
+                                                        <template if:true={accountOptionsLength}>
+                                                            <lightning-combobox label="Select Account"
+                                                                value={selectedAccountId} options={accountOptions}
+                                                                onchange={handleAccountSelect}
+                                                                placeholder="Search Accounts...">
+                                                            </lightning-combobox>
+                                                        </template>
+                                                    </div> -->
+
+                                                    <div class="slds-col slds-size_1-of-1 slds-medium-size_10-of-12">
+                                                        <template if:true={accountOptionsLength}>
+                                                            <div style="position: relative;">
+                                                                <lightning-input type="search" label="Select Account"
+                                                                    value={accountSearchKey}
+                                                                    onchange={handleAccountSearchChange}
+                                                                    onfocus={showAccountOptions}
+                                                                    onblur={hideAccountOptions}
+                                                                    placeholder="Search Accounts...">
+                                                                </lightning-input>
+
+                                                                <template if:true={showAccountDropdown}>
+                                                                    <div class="dropdown">
+                                                                        <template if:true={filteredAccounts.length}>
+                                                                            <template for:each={filteredAccounts}
+                                                                                for:item="acc">
+                                                                                <div key={acc.value}
+                                                                                    class="dropdown-item"
+                                                                                    data-id={acc.value}
+                                                                                    data-name={acc.label}
+                                                                                    onmousedown={handleSelectAccountItem}>
+                                                                                    {acc.label}
+                                                                                </div>
+                                                                            </template>
+                                                                        </template>
+                                                                        <template if:false={filteredAccounts.length}>
+                                                                            <div class="dropdown-item"
+                                                                                style="color: #666; cursor: default;">
+                                                                                No account found.
+                                                                            </div>
+                                                                        </template>
+                                                                    </div>
+                                                                </template>
+                                                            </div>
+                                                        </template>
+                                                    </div>
+
+                                                    <!-- Button -->
+                                                    <!-- <div
+                                                        class="slds-col slds-size_1-of-1 slds-medium-size_2-of-12 slds-m-top_small">
+                                                        <lightning-button label="Account" icon-name="utility:add"
+                                                            onclick={openAccountModal} class="slds-size_full">
+                                                        </lightning-button>
+                                                    </div> -->
+                                                    <div
+                                                        class="slds-col slds-size_1-of-1 slds-small-size_1-of-1 slds-medium-size_2-of-12 slds-m-top_small">
+                                                        <lightning-button label="Account" icon-name="utility:add"
+                                                            onclick={openAccountModal} class="slds-size_full">
+                                                        </lightning-button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </template>
+                                        <template if:false={isNewCustomerStatus}>
+                                            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                                                <div class="co-field-block">
+                                                    <div class="co-field-wrap co-field-wrap--disabled">
+                                                        <lightning-input-field field-name="CheckIn_CMV__Account__c"
+                                                            disabled></lightning-input-field>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </template>
+                                    </div>
+                                </div>
+                            </div>
+                        </template>
+
+                        <!-- Section: Contact Information -->
+                        <template if:true={isCustomerOrDealer}>
+                            <div class="co-section">
+                                <div class="co-section-header">
+                                    <div class="co-section-icon">
+                                        <lightning-icon icon-name="utility:user" size="x-small"></lightning-icon>
+                                    </div>
+                                    <span class="co-section-title">Contact Information</span>
+                                </div>
+                                <div class="co-section-body">
+                                    <div class="slds-grid slds-wrap slds-gutters slds-grid_vertical-align-end">
+                                        <template if:true={contactOptionsLength}>
+                                            <div class="slds-col slds-size_1-of-1 slds-medium-size_8-of-12">
+                                                <lightning-combobox label="Select Contact" value={selectedContactId}
+                                                    options={contactOptions} onchange={handleContactSelect}
+                                                    placeholder="Search Contacts...">
+                                                </lightning-combobox>
+                                            </div>
+                                        </template>
+                                        <div
+                                            class="slds-col slds-size_1-of-1 slds-medium-size_4-of-12 slds-m-top_small">
+                                            <lightning-button label="New Contact" icon-name="utility:add"
+                                                onclick={openContactModal} class="slds-size_full">
+                                            </lightning-button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </template>
+
+                        <!-- Section: Outcomes & Summary -->
+                        <div class="co-section">
+                            <div class="co-section-header">
+                                <div class="co-section-icon">
+                                    <lightning-icon icon-name="utility:answer" size="x-small"></lightning-icon>
+                                </div>
+                                <span class="co-section-title">Outcomes &amp; Summary</span>
+                            </div>
+                            <div class="co-section-body">
+                                <div class="co-field-block">
+                                    <lightning-input-field field-name="Subject__c" required></lightning-input-field>
+                                </div>
+                                <div class="co-field-block">
+                                    <lightning-input-field field-name="Purpose_Of_Visit__c"></lightning-input-field>
+                                </div>
+                            </div>
+                        </div>
+
+                    </lightning-record-edit-form>
+                </div>
+
+                <!-- Footer -->
+                <footer class="co-footer">
+                    <p class="co-footer-note">
+                        Complete all required fields before saving
+                    </p>
+                    <div class="co-btn-group">
+                        <lightning-button label="Cancel" title="Cancel" onclick={handleCancel}></lightning-button>
+                        <lightning-button variant="brand" label="Save Check Out" title="Save" onclick={handleSave}
+                            disabled={isLoading}></lightning-button>
+                    </div>
+                </footer>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Parent backdrop -->
+    <div class="slds-backdrop slds-backdrop_open"></div>
+
+    <!-- Child backdrop (ONLY when child open) -->
+    <template if:true={showContactModal}>
+        <div class="slds-backdrop slds-backdrop_open child-layer"></div>
+    </template>
+
+    <template if:true={showAccountModal}>
+        <div class="slds-backdrop slds-backdrop_open child-layer"></div>
+    </template>
+
+    <template if:true={showContactModal}>
+        <c-contact-create-modal-for-check-out onsave={saveContact} onclose={closeContactModal}>
+        </c-contact-create-modal-for-check-out>
+    </template>
+
+    <template if:true={showAccountModal}>
+        <c-account-create-modal-for-check-out onclose={closeAccountModal} onaccountcreated={handleAccountCreated}
+            record-type-name={recordTypeName}>
+        </c-account-create-modal-for-check-out>
+    </template>
+
+</template>

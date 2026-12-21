@@ -1,0 +1,13 @@
+Hi {!Opportunity.Technical_Team_Member__c} ,
+
+An order request is came for your approval.
+Check and do the needful.
+
+Details-
+
+Opportunity Id- {!Opportunity.Opportunity_Id__c}
+Opportunity Name- {!Opportunity.Name}
+Sent By - {!Opportunity.Costing_Member__c}
+
+Thank You
+Fort Gloster

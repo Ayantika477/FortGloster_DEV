@@ -1,0 +1,127 @@
+<template>
+
+    <lightning-card title="BOQ & Technical Specification Upload" class="config-card">
+        <div class="container">
+            <div class="form-section">
+
+                <div class="slds-p-around_medium">
+
+                </div>
+                 <!-- ════════════════════════════════════════════════════════
+                        CHANGED: Two distinct file upload sections
+                    ════════════════════════════════════════════════════════ -->
+                    <div class="upload-sections-grid">
+
+                        <!-- ── Section 1: Description & Weight ─────────────── -->
+                        <div class="upload-box upload-box--section1">
+                            <div class="upload-header">
+                                <span class="upload-icon">📄</span>
+                                <div>
+                                    <div class="upload-title-row">
+                                        <p class="upload-title">
+                                            BOQ Document
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                    <lightning-file-upload
+                        label="Upload BOQ"
+                        record-id={recordId}
+                        accept={acceptedFormats}
+                        onuploadfinished={handleUploadSection1}>
+                    </lightning-file-upload>
+
+
+                            <!-- File Pill List — Section 1 -->
+                            <template if:true={hasFilesSection1}>
+                                <div class="file-list">
+                                    <template for:each={uploadedFilesSection1} for:item="file" for:index="index">
+                                        <div key={file.documentId} class="file-pill file-pill--section1">
+                                            <span class="file-type-badge file-type-badge--section1">{file.ext}</span>
+                                            <span class="file-name" title={file.name}>{file.name}</span>
+                                            <span class="file-size">{file.sizeLabel}</span>
+                                            <button
+                                                class="remove-file-btn"
+                                                data-index={index}
+                                                onclick={handleRemoveFileSection1}
+                                                title="Remove file">
+                                                ✕
+                                            </button>
+                                        </div>
+                                    </template>
+                                </div>
+                            </template>
+                        </div>
+
+                        <!-- ── Section 2: TDS & Others ──────────────────────── -->
+                        <div class="upload-box upload-box--section2">
+                            <div class="upload-header">
+                                <span class="upload-icon">📎</span>
+                                <div>
+                                    <div class="upload-title-row">
+                                        <p class="upload-title">Technical Specification Document</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        <lightning-file-upload
+                        label="Upload Technical Specification"
+                        record-id={recordId}
+                        accept={acceptedFormats}
+                        onuploadfinished={handleUploadSection2}>
+                        </lightning-file-upload>
+
+
+                            <!-- File Pill List — Section 2 -->
+                            <template if:true={hasFilesSection2}>
+                                <div class="file-list">
+                                    <template for:each={uploadedFilesSection2} for:item="file" for:index="index">
+                                        <div key={file.documentId} class="file-pill file-pill--section2">
+                                            <span class="file-type-badge file-type-badge--section2">{file.ext}</span>
+                                            <span class="file-name" title={file.name}>{file.name}</span>
+                                            <span class="file-size">{file.sizeLabel}</span>
+                                            <button
+                                                class="remove-file-btn remove-file-btn--section2"
+                                                data-index={index}
+                                                onclick={handleRemoveFileSection2}
+                                                title="Remove file">
+                                                ✕
+                                            </button>
+                                        </div>
+                                    </template>
+                                </div>
+                            </template>
+                        </div>
+
+                    </div>
+                    <!-- ── end upload-sections-grid ── -->
+
+                    <!-- No file warning (shown if neither section has files on save attempt) -->
+                    <template if:true={showFileError}>
+                        <p class="file-error">⚠ Please attach at least one file before saving.</p>
+                    </template>
+                    <!-- ════════════════════════════════════════════════════════ -->
+
+                    <div class="divider"></div>
+
+                   
+                </div>
+
+                <!-- ── Save Section ─────────────────────────────────────────── -->
+               
+                    <div class="save-section">
+                        <lightning-button
+                            label="Save"
+                            variant="brand"
+                            onclick={handleSave}>
+                        </lightning-button>
+                    </div>
+              
+
+            </div>
+         <!-- ── Save Section ─────────────────────────────────────────── -->
+               
+    </lightning-card>
+
+</template>

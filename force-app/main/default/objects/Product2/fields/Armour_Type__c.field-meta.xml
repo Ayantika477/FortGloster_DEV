@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Armour_Type__c</fullName>
+    <label>Armour Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Product_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>GALVANISED STEEL FLAT STRIP ARMOURED</fullName>
+                <default>false</default>
+                <label>GALVANISED STEEL FLAT STRIP ARMOURED</label>
+            </value>
+            <value>
+                <fullName>GALVANISED STEEL ROUND WIRE ARMOURED</fullName>
+                <default>false</default>
+                <label>GALVANISED STEEL ROUND WIRE ARMOURED</label>
+            </value>
+            <value>
+                <fullName>ALUMINIUM FLAT STRIP ARMOURED</fullName>
+                <default>false</default>
+                <label>ALUMINIUM FLAT STRIP ARMOURED</label>
+            </value>
+            <value>
+                <fullName>ALUMINIUM ROUND WIRE ARMOURED</fullName>
+                <default>false</default>
+                <label>ALUMINIUM ROUND WIRE ARMOURED</label>
+            </value>
+            <value>
+                <fullName>GALVANISED STEEL TAPE ARMOURED</fullName>
+                <default>false</default>
+                <label>GALVANISED STEEL TAPE ARMOURED</label>
+            </value>
+            <value>
+                <fullName>GALVANISED STEEL DOUBLE TAPE ARMOURED</fullName>
+                <default>false</default>
+                <label>GALVANISED STEEL DOUBLE TAPE ARMOURED</label>
+            </value>
+            <value>
+                <fullName>ALUMINIUM TAPE ARMOUR</fullName>
+                <default>false</default>
+                <label>ALUMINIUM TAPE ARMOURED</label>
+            </value>
+            <value>
+                <fullName>ALUMNIUM DOUBLE TAPE ARMOURED</fullName>
+                <default>false</default>
+                <label>ALUMNIUM DOUBLE TAPE ARMOURED</label>
+            </value>
+            <value>
+                <fullName>GALVANISED STEEL DOUBLE FLAT STRIP ARMOURED</fullName>
+                <default>false</default>
+                <label>GALVANISED STEEL DOUBLE FLAT STRIP ARMOURED</label>
+            </value>
+            <value>
+                <fullName>GALVANISED STEEL DOUBLE ROUND WIRE ARMOURED</fullName>
+                <default>false</default>
+                <label>GALVANISED STEEL DOUBLE ROUND WIRE ARMOURED</label>
+            </value>
+            <value>
+                <fullName>ALUMINIUM DOUBLE FLAT STRIP ARMOURED</fullName>
+                <default>false</default>
+                <label>ALUMINIUM DOUBLE FLAT STRIP ARMOURED</label>
+            </value>
+            <value>
+                <fullName>ALUMINIUM DOUBLE ROUND WIRE ARMOURED</fullName>
+                <default>false</default>
+                <label>ALUMINIUM DOUBLE ROUND WIRE ARMOURED</label>
+            </value>
+            <value>
+                <fullName>GALVANISED STEEL FLAT STRIP (TYPE-B) ARMOURED</fullName>
+                <default>false</default>
+                <label>GALVANISED STEEL FLAT STRIP (TYPE-B) ARMOURED</label>
+            </value>
+            <value>
+                <fullName>ALUMINIUM FLAT STRIP (TYPE-B) ARMOURED</fullName>
+                <default>false</default>
+                <label>ALUMINIUM FLAT STRIP (TYPE-B) ARMOURED</label>
+            </value>
+            <value>
+                <fullName>GALVANISED STEEL DOUBLE FLAT STRIP (TYPE-B) ARMOURED</fullName>
+                <default>false</default>
+                <label>GALVANISED STEEL DOUBLE FLAT STRIP (TYPE-B) ARMOURED</label>
+            </value>
+            <value>
+                <fullName>ALUMINIUM DOUBLE FLAT STRIP (TYPE-B) ARMOURED</fullName>
+                <default>false</default>
+                <label>ALUMINIUM DOUBLE FLAT STRIP (TYPE-B) ARMOURED</label>
+            </value>
+            <value>
+                <fullName>UNARMOURED</fullName>
+                <default>false</default>
+                <label>UNARMOURED</label>
+            </value>
+            <value>
+                <fullName>CORRUGATION</fullName>
+                <default>false</default>
+                <label>CORRUGATION</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>GALVANISED STEEL FLAT STRIP ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>GALVANISED STEEL ROUND WIRE ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>ALUMINIUM FLAT STRIP ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>ALUMINIUM ROUND WIRE ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>GALVANISED STEEL TAPE ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>GALVANISED STEEL DOUBLE TAPE ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>ALUMINIUM TAPE ARMOUR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>ALUMNIUM DOUBLE TAPE ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>GALVANISED STEEL DOUBLE FLAT STRIP ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>GALVANISED STEEL DOUBLE ROUND WIRE ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>ALUMINIUM DOUBLE FLAT STRIP ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>ALUMINIUM DOUBLE ROUND WIRE ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>GALVANISED STEEL FLAT STRIP (TYPE-B) ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>ALUMINIUM FLAT STRIP (TYPE-B) ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>GALVANISED STEEL DOUBLE FLAT STRIP (TYPE-B) ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>ALUMINIUM DOUBLE FLAT STRIP (TYPE-B) ARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>UNARMOURED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>CORRUGATION</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

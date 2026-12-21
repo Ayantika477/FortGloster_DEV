@@ -1,0 +1,139 @@
+<template>
+    <template if:true={isLoading}>
+        <div class="ca-spinner-overlay">
+            <lightning-spinner size="medium" alternative-text="Loading"></lightning-spinner>
+        </div>
+    </template>
+    <section role="dialog" aria-modal="true" class="slds-modal slds-fade-in-open slds-modal_medium">
+        <div class="slds-modal__container ca-container">
+
+            <div class="ca-modal-card">
+
+                <div class="ca-accent-bar"></div>
+
+                <!-- <header class="ca-header">
+                    <div class="ca-header-text">
+                        <span class="ca-eyebrow">New Record</span>
+                        <h2 class="ca-title">Create Account</h2>
+                    </div>
+                    <button class="ca-close-btn" onclick={handleClose} aria-label="Close dialog"> X
+                    </button>
+                </header> -->
+                <header class="ca-header">
+                    <div class="ca-header-icon">
+                        <lightning-icon icon-name="utility:account" size="small"
+                            style="--lwc-colorTextIconDefault:#B8922A;"></lightning-icon>
+                    </div>
+                    <div class="ca-header-text">
+                        <span class="ca-eyebrow">New Record</span>
+                        <h2 class="ca-title">Create Account</h2>
+                    </div>
+                    <lightning-button-icon icon-name="utility:close" alternative-text="Close" title="Close"
+                        variant="bare" class="ca-close-btn-icon" onclick={handleClose}>
+                    </lightning-button-icon>
+                </header>
+
+                <div class="ca-divider"></div>
+
+                <div class="ca-body">
+                    <lightning-record-edit-form object-api-name="Account" onsuccess={handleSuccess}
+                        onsubmit={handleSubmit} onload={handleFormLoad}>
+
+                        <div class="ca-form-grid">
+
+                            <div class="ca-field-block ca-full-width">
+                                <!-- <div class="ca-field-label">Account Name <span class="ca-required">*</span></div> -->
+                                <div class="ca-field-wrap">
+                                    <lightning-input-field field-name="Name"
+                                        placeholder="Enter account name"></lightning-input-field>
+                                </div>
+                            </div>
+
+                            <div class="ca-field-block ca-half-width">
+                                <!-- <div class="ca-field-label">Phone Number</div> -->
+                                <div class="ca-field-wrap">
+                                    <lightning-input-field type="number" field-name="Phone" label="Phone" name="phone"
+                                        pattern="[0-9]{10}" maxlength="10"
+                                        message-when-pattern-mismatch="Please enter a valid 10-digit phone number"
+                                        placeholder="Enter phone number (e.g. 9876543210)"></lightning-input-field>
+                                </div>
+                            </div>
+
+                            <div class="ca-field-block ca-half-width">
+                                <!-- <div class="ca-field-label">Customer Type</div> -->
+                                <div class="ca-field-wrap">
+                                    <lightning-input-field field-name="Type" label="Customer Type"
+                                        placeholder="Enter customer type (e.g. Retail, Wholesale)">
+                                    </lightning-input-field>
+                                </div>
+                            </div>
+
+                            <template if:true={isCustomerVisit}>
+                                <div class="ca-field-block ca-half-width">
+                                    <!-- <div class="ca-field-label">Customer Status</div> -->
+                                    <div class="ca-field-wrap ca-field-wrap--disabled badge-container">
+                                        <lightning-input-field field-name="Customer_Status__c" value="New" disabled>
+                                        </lightning-input-field>
+                                    </div>
+
+                                    <span class="ca-badge">Auto-set</span>
+                                </div>
+                            </template>
+
+                            <template if:true={isDealerVisit}>
+                                <div class="ca-field-block ca-half-width">
+                                    <!-- <div class="ca-field-label">Dealer DB Status</div> -->
+                                    <div class="ca-field-wrap ca-field-wrap--disabled badge-container">
+                                        <lightning-input-field field-name="Dealer_DB_Status__c" value="New" disabled>
+                                        </lightning-input-field>
+                                    </div>
+
+                                    <span class="ca-badge">Auto-set</span>
+                                </div>
+                            </template>
+
+                        </div>
+
+                        <div class="ca-footer">
+                            <p class="ca-footer-note">
+                                Fields marked <span class="ca-required">*</span> are required
+                            </p>
+                            <div class="ca-btn-group">
+                                <!-- <lightning-button label="Cancel" onclick={handleClose}></lightning-button> -->
+                                <lightning-button type="submit" variant="brand" label="Save"></lightning-button>
+                            </div>
+                        </div>
+
+                    </lightning-record-edit-form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <template if:true={showConfirmModal}>
+        <section role="dialog" class="slds-modal slds-fade-in-open slds-modal_small">
+            <div class="slds-modal__container">
+
+                <header class="slds-modal__header">
+                    <h2 class="slds-text-heading_medium">Confirmation</h2>
+                </header>
+
+                <div class="slds-modal__content slds-p-around_medium">
+                    <p>Similar account exists. Do you want to continue?</p>
+                </div>
+
+                <footer class="slds-modal__footer">
+                    <lightning-button label="Cancel" onclick={handleConfirmNo}>
+                    </lightning-button>
+
+                    <lightning-button variant="brand" label="OK" onclick={handleConfirmYes}>
+                    </lightning-button>
+                </footer>
+
+            </div>
+        </section>
+
+        <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+</template>

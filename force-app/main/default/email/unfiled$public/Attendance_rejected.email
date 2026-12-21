@@ -1,0 +1,15 @@
+Hello {!Daily_Log__c.OwnerFullName},
+
+Your Attendance has been rejected.
+
+Please find the details below:
+
+----------------------------------------
+Attendace Name : {!Daily_Log__c.Name}
+Status : {!Daily_Log__c.Approval_Status__c}
+Rejected By : {!User.FullName}
+Rejection Date : {!NOW()}
+----------------------------------------
+
+Thank You
+Fort Gloster

@@ -1,0 +1,590 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Industries_Key_Sectors__c</fullName>
+    <label>Sub-Industries / Key Sectors</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Industry__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Power Generation</fullName>
+                <default>false</default>
+                <label>Power Generation</label>
+            </value>
+            <value>
+                <fullName>Transmission &amp; Distribution</fullName>
+                <default>false</default>
+                <label>Transmission &amp; Distribution</label>
+            </value>
+            <value>
+                <fullName>Thermal</fullName>
+                <default>false</default>
+                <label>Thermal</label>
+            </value>
+            <value>
+                <fullName>Hydro</fullName>
+                <default>false</default>
+                <label>Hydro</label>
+            </value>
+            <value>
+                <fullName>Nuclear</fullName>
+                <default>false</default>
+                <label>Nuclear</label>
+            </value>
+            <value>
+                <fullName>Solar</fullName>
+                <default>false</default>
+                <label>Solar</label>
+            </value>
+            <value>
+                <fullName>Wind</fullName>
+                <default>false</default>
+                <label>Wind</label>
+            </value>
+            <value>
+                <fullName>Battery Energy Storage</fullName>
+                <default>false</default>
+                <label>Battery Energy Storage</label>
+            </value>
+            <value>
+                <fullName>Substations</fullName>
+                <default>false</default>
+                <label>Substations</label>
+            </value>
+            <value>
+                <fullName>Power Infrastructure</fullName>
+                <default>false</default>
+                <label>Power Infrastructure</label>
+            </value>
+            <value>
+                <fullName>EV Charging</fullName>
+                <default>false</default>
+                <label>EV Charging</label>
+            </value>
+            <value>
+                <fullName>Steel</fullName>
+                <default>false</default>
+                <label>Steel</label>
+            </value>
+            <value>
+                <fullName>Cement</fullName>
+                <default>false</default>
+                <label>Cement</label>
+            </value>
+            <value>
+                <fullName>Chemical</fullName>
+                <default>false</default>
+                <label>Chemical</label>
+            </value>
+            <value>
+                <fullName>Petrochemical</fullName>
+                <default>false</default>
+                <label>Petrochemical</label>
+            </value>
+            <value>
+                <fullName>Oil &amp; Gas</fullName>
+                <default>false</default>
+                <label>Oil &amp; Gas</label>
+            </value>
+            <value>
+                <fullName>Fertilizer</fullName>
+                <default>false</default>
+                <label>Fertilizer</label>
+            </value>
+            <value>
+                <fullName>Mining</fullName>
+                <default>false</default>
+                <label>Mining</label>
+            </value>
+            <value>
+                <fullName>Aluminium</fullName>
+                <default>false</default>
+                <label>Aluminium</label>
+            </value>
+            <value>
+                <fullName>Copper</fullName>
+                <default>false</default>
+                <label>Copper</label>
+            </value>
+            <value>
+                <fullName>Paper &amp; Pulp</fullName>
+                <default>false</default>
+                <label>Paper &amp; Pulp</label>
+            </value>
+            <value>
+                <fullName>Textile</fullName>
+                <default>false</default>
+                <label>Textile</label>
+            </value>
+            <value>
+                <fullName>Sugar</fullName>
+                <default>false</default>
+                <label>Sugar</label>
+            </value>
+            <value>
+                <fullName>Food &amp; Beverage</fullName>
+                <default>false</default>
+                <label>Food &amp; Beverage</label>
+            </value>
+            <value>
+                <fullName>Pharmaceutical</fullName>
+                <default>false</default>
+                <label>Pharmaceutical</label>
+            </value>
+            <value>
+                <fullName>Glass &amp; Ceramics</fullName>
+                <default>false</default>
+                <label>Glass &amp; Ceramics</label>
+            </value>
+            <value>
+                <fullName>Rubber &amp; Plastics</fullName>
+                <default>false</default>
+                <label>Rubber &amp; Plastics</label>
+            </value>
+            <value>
+                <fullName>Real Estate</fullName>
+                <default>false</default>
+                <label>Real Estate</label>
+            </value>
+            <value>
+                <fullName>Residential</fullName>
+                <default>false</default>
+                <label>Residential</label>
+            </value>
+            <value>
+                <fullName>Commercial Buildings</fullName>
+                <default>false</default>
+                <label>Commercial Buildings</label>
+            </value>
+            <value>
+                <fullName>IT Parks</fullName>
+                <default>false</default>
+                <label>IT Parks</label>
+            </value>
+            <value>
+                <fullName>Hospitals</fullName>
+                <default>false</default>
+                <label>Hospitals</label>
+            </value>
+            <value>
+                <fullName>Hotels</fullName>
+                <default>false</default>
+                <label>Hotels</label>
+            </value>
+            <value>
+                <fullName>Malls &amp; Retail</fullName>
+                <default>false</default>
+                <label>Malls &amp; Retail</label>
+            </value>
+            <value>
+                <fullName>Educational Institutions</fullName>
+                <default>false</default>
+                <label>Educational Institutions</label>
+            </value>
+            <value>
+                <fullName>Warehouses &amp; Logistics</fullName>
+                <default>false</default>
+                <label>Warehouses &amp; Logistics</label>
+            </value>
+            <value>
+                <fullName>Roads &amp; Highways</fullName>
+                <default>false</default>
+                <label>Roads &amp; Highways</label>
+            </value>
+            <value>
+                <fullName>Bridges &amp; Tunnels</fullName>
+                <default>false</default>
+                <label>Bridges &amp; Tunnels</label>
+            </value>
+            <value>
+                <fullName>Water &amp; Wastewater</fullName>
+                <default>false</default>
+                <label>Water &amp; Wastewater</label>
+            </value>
+            <value>
+                <fullName>Smart Cities</fullName>
+                <default>false</default>
+                <label>Smart Cities</label>
+            </value>
+            <value>
+                <fullName>Government Infrastructure</fullName>
+                <default>false</default>
+                <label>Government Infrastructure</label>
+            </value>
+            <value>
+                <fullName>Data Centres</fullName>
+                <default>false</default>
+                <label>Data Centres</label>
+            </value>
+            <value>
+                <fullName>Telecom</fullName>
+                <default>false</default>
+                <label>Telecom</label>
+            </value>
+            <value>
+                <fullName>IT Infrastructure</fullName>
+                <default>false</default>
+                <label>IT Infrastructure</label>
+            </value>
+            <value>
+                <fullName>Cloud Infrastructure</fullName>
+                <default>false</default>
+                <label>Cloud Infrastructure</label>
+            </value>
+            <value>
+                <fullName>Network Infrastructure</fullName>
+                <default>false</default>
+                <label>Network Infrastructure</label>
+            </value>
+            <value>
+                <fullName>Server &amp; Storage Infrastructure</fullName>
+                <default>false</default>
+                <label>Server &amp; Storage Infrastructure</label>
+            </value>
+            <value>
+                <fullName>Broadcasting</fullName>
+                <default>false</default>
+                <label>Broadcasting</label>
+            </value>
+            <value>
+                <fullName>Digital Infrastructure</fullName>
+                <default>false</default>
+                <label>Digital Infrastructure</label>
+            </value>
+            <value>
+                <fullName>Automotive</fullName>
+                <default>false</default>
+                <label>Automotive</label>
+            </value>
+            <value>
+                <fullName>EV</fullName>
+                <default>false</default>
+                <label>EV</label>
+            </value>
+            <value>
+                <fullName>Two-Wheelers</fullName>
+                <default>false</default>
+                <label>Two-Wheelers</label>
+            </value>
+            <value>
+                <fullName>Commercial Vehicles</fullName>
+                <default>false</default>
+                <label>Commercial Vehicles</label>
+            </value>
+            <value>
+                <fullName>Railways</fullName>
+                <default>false</default>
+                <label>Railways</label>
+            </value>
+            <value>
+                <fullName>Metro</fullName>
+                <default>false</default>
+                <label>Metro</label>
+            </value>
+            <value>
+                <fullName>Marine &amp; Shipbuilding</fullName>
+                <default>false</default>
+                <label>Marine &amp; Shipbuilding</label>
+            </value>
+            <value>
+                <fullName>Aviation &amp; Aerospace</fullName>
+                <default>false</default>
+                <label>Aviation &amp; Aerospace</label>
+            </value>
+            <value>
+                <fullName>Defence</fullName>
+                <default>false</default>
+                <label>Defence</label>
+            </value>
+            <value>
+                <fullName>Engineering &amp; OEM</fullName>
+                <default>false</default>
+                <label>Engineering &amp; OEM</label>
+            </value>
+            <value>
+                <fullName>Machinery</fullName>
+                <default>false</default>
+                <label>Machinery</label>
+            </value>
+            <value>
+                <fullName>Electrical &amp; Electronics</fullName>
+                <default>false</default>
+                <label>Electrical &amp; Electronics</label>
+            </value>
+            <value>
+                <fullName>Industrial Automation</fullName>
+                <default>false</default>
+                <label>Industrial Automation</label>
+            </value>
+            <value>
+                <fullName>Consumer Durables</fullName>
+                <default>false</default>
+                <label>Consumer Durables</label>
+            </value>
+            <value>
+                <fullName>HVAC</fullName>
+                <default>false</default>
+                <label>HVAC</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Power &amp; Energy</controllingFieldValue>
+            <valueName>Power Generation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Power &amp; Energy</controllingFieldValue>
+            <valueName>Transmission &amp; Distribution</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Power &amp; Energy</controllingFieldValue>
+            <valueName>Thermal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Power &amp; Energy</controllingFieldValue>
+            <valueName>Hydro</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Power &amp; Energy</controllingFieldValue>
+            <valueName>Nuclear</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Power &amp; Energy</controllingFieldValue>
+            <valueName>Solar</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Power &amp; Energy</controllingFieldValue>
+            <valueName>Wind</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Power &amp; Energy</controllingFieldValue>
+            <valueName>Battery Energy Storage</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Power &amp; Energy</controllingFieldValue>
+            <valueName>Substations</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Power &amp; Energy</controllingFieldValue>
+            <valueName>Power Infrastructure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Power &amp; Energy</controllingFieldValue>
+            <valueName>EV Charging</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Steel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Cement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Chemical</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Petrochemical</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Oil &amp; Gas</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Fertilizer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Mining</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Aluminium</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Copper</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Paper &amp; Pulp</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Textile</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Sugar</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Food &amp; Beverage</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Pharmaceutical</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Glass &amp; Ceramics</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industrial &amp; Process Industries</controllingFieldValue>
+            <valueName>Rubber &amp; Plastics</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Construction</controllingFieldValue>
+            <valueName>Real Estate</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Construction</controllingFieldValue>
+            <valueName>Residential</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Construction</controllingFieldValue>
+            <valueName>Commercial Buildings</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Construction</controllingFieldValue>
+            <valueName>IT Parks</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Construction</controllingFieldValue>
+            <valueName>Hospitals</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Construction</controllingFieldValue>
+            <valueName>Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Construction</controllingFieldValue>
+            <valueName>Malls &amp; Retail</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Construction</controllingFieldValue>
+            <valueName>Educational Institutions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Construction</controllingFieldValue>
+            <valueName>Warehouses &amp; Logistics</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Construction</controllingFieldValue>
+            <valueName>Roads &amp; Highways</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Construction</controllingFieldValue>
+            <valueName>Bridges &amp; Tunnels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Construction</controllingFieldValue>
+            <valueName>Water &amp; Wastewater</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Construction</controllingFieldValue>
+            <valueName>Smart Cities</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Infrastructure &amp; Construction</controllingFieldValue>
+            <valueName>Government Infrastructure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Data, Digital &amp; Communications</controllingFieldValue>
+            <valueName>Data Centres</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Data, Digital &amp; Communications</controllingFieldValue>
+            <valueName>Telecom</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Data, Digital &amp; Communications</controllingFieldValue>
+            <valueName>IT Infrastructure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Data, Digital &amp; Communications</controllingFieldValue>
+            <valueName>Cloud Infrastructure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Data, Digital &amp; Communications</controllingFieldValue>
+            <valueName>Network Infrastructure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Data, Digital &amp; Communications</controllingFieldValue>
+            <valueName>Server &amp; Storage Infrastructure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Data, Digital &amp; Communications</controllingFieldValue>
+            <valueName>Broadcasting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Data, Digital &amp; Communications</controllingFieldValue>
+            <valueName>Digital Infrastructure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>Automotive</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>EV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>Two-Wheelers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>Commercial Vehicles</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>Railways</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>Metro</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>Marine &amp; Shipbuilding</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>Aviation &amp; Aerospace</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>Defence</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>Engineering &amp; OEM</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>Machinery</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>Electrical &amp; Electronics</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>Industrial Automation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>Consumer Durables</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mobility, Manufacturing &amp; Specialized Industries</controllingFieldValue>
+            <valueName>HVAC</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

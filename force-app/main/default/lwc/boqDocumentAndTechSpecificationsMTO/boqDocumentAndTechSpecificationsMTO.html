@@ -1,0 +1,141 @@
+<template>
+        <lightning-card title={oppNameFind} class="config-card">
+            <div class="container">
+
+                <!-- ── Loading Overlay ──────────────────────────────────────── -->
+                <template if:true={isSaving}>
+                    <div class="loading-overlay">
+                        <div class="loading-box">
+                            <lightning-spinner alternative-text="Saving..." size="medium" variant="brand">
+                            </lightning-spinner>
+                            <p class="loading-text">Uploading files &amp; saving products…</p>
+                        </div>
+                    </div>
+                </template>
+
+                <!-- ── Top Form Section ─────────────────────────────────────── -->
+                <div class="form-section">
+
+                    <!-- ════════════════════════════════════════════════════════
+                        CHANGED: Two distinct file upload sections
+                    ════════════════════════════════════════════════════════ -->
+                    <div class="upload-sections-grid">
+
+                        <!-- ── Section 1: Description & Weight ─────────────── -->
+                        <div class="upload-box upload-box--section1">
+                            <div class="upload-header">
+                                <span class="upload-icon">📄</span>
+                                <div>
+                                    <div class="upload-title-row">
+                                        <p class="upload-title">
+                                            Document 1
+                                            <span class="required-star">*</span>
+                                        </p>
+                                        <span class="section-badge section-badge--internal">
+                                            🔒 Costing Team Only
+                                        </span>
+                                    </div>
+                                    <p class="upload-subtitle">
+                                        Product drawings, weight charts, and BOQ documents.
+                                        Visible to the Costing Team (internal users) only.
+                                    </p>
+                                </div>
+                            </div>
+
+                    <lightning-file-upload record-id={mtoUploadSessionId} multiple onuploadfinished={handleUploadSection1}>
+                    </lightning-file-upload>
+
+
+                            <!-- File Pill List — Section 1 -->
+                            <template if:true={hasFilesSection1}>
+                                <div class="file-list">
+                                    <template for:each={uploadedFilesSection1} for:item="file" for:index="index">
+                                        <div key={file.documentId} class="file-pill file-pill--section1">
+                                            <span class="file-type-badge file-type-badge--section1">{file.ext}</span>
+                                            <span class="file-name" title={file.name}>{file.name}</span>
+                                            <span class="file-size">{file.sizeLabel}</span>
+                                            <button
+                                                class="remove-file-btn"
+                                                data-index={index}
+                                                onclick={handleRemoveFileSection1}
+                                                title="Remove file">
+                                                ✕
+                                            </button>
+                                        </div>
+                                    </template>
+                                </div>
+                            </template>
+                        </div>
+
+                        <!-- ── Section 2: TDS & Others ──────────────────────── -->
+                        <div class="upload-box upload-box--section2">
+                            <div class="upload-header">
+                                <span class="upload-icon">📎</span>
+                                <div>
+                                    <div class="upload-title-row">
+                                        <p class="upload-title">Document 2 </p>
+                                        <span class="section-badge section-badge--public">
+                                            🌐 All Users
+                                        </span>
+                                    </div>
+                                    <p class="upload-subtitle">
+                                        Technical data sheets and supporting documents.
+                                        Shared with all users within this opportunity.
+                                    </p>
+                                </div>
+                            </div>
+
+                        <lightning-file-upload record-id={oppId} multiple onuploadfinished={handleUploadSection2}>
+                        </lightning-file-upload>
+
+
+                            <!-- File Pill List — Section 2 -->
+                            <template if:true={hasFilesSection2}>
+                                <div class="file-list">
+                                    <template for:each={uploadedFilesSection2} for:item="file" for:index="index">
+                                        <div key={file.documentId} class="file-pill file-pill--section2">
+                                            <span class="file-type-badge file-type-badge--section2">{file.ext}</span>
+                                            <span class="file-name" title={file.name}>{file.name}</span>
+                                            <span class="file-size">{file.sizeLabel}</span>
+                                            <button
+                                                class="remove-file-btn remove-file-btn--section2"
+                                                data-index={index}
+                                                onclick={handleRemoveFileSection2}
+                                                title="Remove file">
+                                                ✕
+                                            </button>
+                                        </div>
+                                    </template>
+                                </div>
+                            </template>
+                        </div>
+
+                    </div>
+                    <!-- ── end upload-sections-grid ── -->
+
+                    <!-- No file warning (shown if neither section has files on save attempt) -->
+                    <template if:true={showFileError}>
+                        <p class="file-error">⚠ Please attach at least one file before saving.</p>
+                    </template>
+                    <!-- ════════════════════════════════════════════════════════ -->
+
+                    <div class="divider"></div>
+
+                   
+                </div>
+
+                <!-- ── Save Section ─────────────────────────────────────────── -->
+               
+                    <div class="save-section">
+                        <span class="row-count">{totalRowCount} row(s) ready to save</span>
+                        <lightning-button
+                            label="Save"
+                            variant="brand"
+                            onclick={handleSave}>
+                        </lightning-button>
+                    </div>
+              
+
+            </div>
+        </lightning-card>
+    </template>

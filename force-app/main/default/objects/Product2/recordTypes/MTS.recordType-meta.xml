@@ -1,0 +1,1889 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MTS</fullName>
+    <active>true</active>
+    <label>MTS</label>
+    <picklistValues>
+        <picklist>Armour_Type__c</picklist>
+        <values>
+            <fullName>ALUMINIUM DOUBLE FLAT STRIP %28TYPE-B%29 ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ALUMINIUM DOUBLE FLAT STRIP ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ALUMINIUM DOUBLE ROUND WIRE ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ALUMINIUM FLAT STRIP %28TYPE-B%29 ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ALUMINIUM FLAT STRIP ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ALUMINIUM ROUND WIRE ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ALUMINIUM TAPE ARMOUR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ALUMNIUM DOUBLE TAPE ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CORRUGATION</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GALVANISED STEEL DOUBLE FLAT STRIP %28TYPE-B%29 ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GALVANISED STEEL DOUBLE FLAT STRIP ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GALVANISED STEEL DOUBLE ROUND WIRE ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GALVANISED STEEL DOUBLE TAPE ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GALVANISED STEEL FLAT STRIP %28TYPE-B%29 ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GALVANISED STEEL FLAT STRIP ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GALVANISED STEEL ROUND WIRE ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GALVANISED STEEL TAPE ARMOURED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UNARMOURED</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Business_Unit__c</picklist>
+        <values>
+            <fullName>FLEXIBLE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SOLAR</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CLASS_OF_CONDUCTOR_FOR_NEUTRAL_CORE__c</picklist>
+        <values>
+            <fullName>Class 2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CLASS_OF_CONDUCTOR_MESSENGER_CONDUCTOR__c</picklist>
+        <values>
+            <fullName>Class 2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CLASS_OF_CONDUCTOR_PHASE_CORE__c</picklist>
+        <values>
+            <fullName>Class 2</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CLASS_OF_CONDUCTOR_STREET_LIGHT__c</picklist>
+        <values>
+            <fullName>Class 2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CLASS_OF_CONDUCTOR__c</picklist>
+        <values>
+            <fullName>Class 1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Class 2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Class 5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Class 6</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CONDUCTOR_MATERIAL_FOR_MESSENGER_CONDUCT__c</picklist>
+        <values>
+            <fullName>Aluminium %2B Galvanized Steel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Aluminium Alloy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Aluminium Alloy %2B Galvanized Steel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded Aluminium Conductor</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CONDUCTOR_MATERIAL_FOR_STREET_LIGHT_COND__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded Aluminium Conductor</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CONDUCTOR_MATERIAL_NEUTRAL_CORE__c</picklist>
+        <values>
+            <fullName>Aluminium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded Aluminium Conductor</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CONDUCTOR_MATERIAL_PHASE_CORE__c</picklist>
+        <values>
+            <fullName>Stranded Aluminium Conductor</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CONDUCTOR_TYPE_MATERIAL__c</picklist>
+        <values>
+            <fullName>Aluminium Flexible Wire %28Class 5%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Annealed Bare Copper Conductor %28Class 5%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Annealed Tinned Copper Conductor %28Class 5%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FLEXIBLE COPPER</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SOLID ALUMINIUM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SOLID BARE COPPER</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>STANDARD ALUMINIUM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>STANDARD BARE COPPER</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Solid Aluminium Conductor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Solid Bare Copper Conductor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded Aluminium Conductor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded Annealed Bare Copper Conductor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded Annealed Tinned Copper Conductor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded Bare Copper Conductor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TINNED COPPER</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Colour_of_Outer_Sheath__c</picklist>
+        <values>
+            <fullName>Black</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Black With Red Strip</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Brown</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ivory</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Natural</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Orange</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pink</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Purple</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Turquoise</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Violet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>White</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yellow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yellow With Green Strip</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Core_Identification__c</picklist>
+        <values>
+            <fullName>Black</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Black with ridges</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Blue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>By colour polyester tape Red%2C Yellow%2C Blue below copper tape</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Natural</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pink</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red %26 Black</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red%2C Yellow %26 Blue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red%2C Yellow%2C Blue %26 Black</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red%2C Yellow%2C Blue coloured insulation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red%2C Yellow%2C Blue%2C Black %26 Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red%2C Yellow%2C Blue%2C Black %26 Grey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>White</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yellow</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Core_Layer_Single__c</picklist>
+        <values>
+            <fullName>Cores Laid up Together</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cores Laid up Together With LSZH FILLER</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cores Laid up Together With PP FILLER</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cores Laid up Together With PVC FILLER</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Family</picklist>
+        <values>
+            <fullName>None</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>INSULATION_MATERIAL_FOR_NEUTRAL_CORE__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PE Insulation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XLPE Insulation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XLPE Insulation Without Semicon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XLPE Insulation with Bonded Semicon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XLPE Insulation with Strippable Semicon</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>INSULATION_MATERIAL_FOR_PHASE_CORE__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XLPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XLPE Insulation Without Semicon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XLPE Insulation with Bonded Semicon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XLPE Insulation with Strippable Semicon</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>INSULATION_MATERIAL_MESSENGER_CONDUCTOR__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PE Insulation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XLPE Insulation</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>INSULATION_TYPE_MATERIAL__c</picklist>
+        <values>
+            <fullName>HR PVC Type %27C%27 Insulation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HR PVC Type %27C%27 Insulation %28FR%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HR PVC Type %27C%27 Insulation %28FRLSH%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LDPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSZH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSZH Insulation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LV XLPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MV XLPE WITH BONDED SEMICON</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MV XLPE WITH STRIPPABLE SEMICON</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MV XLPE WITHOUT SEMICON</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Applicable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE A</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE A FR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE A FR-LSH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE C</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE C FR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE C FR-LSH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE D</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE D FR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE D FR-LSH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC Type %27A%27 Insulation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC Type %27A%27 Insulation %28FR%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC Type %27A%27 Insulation %28FRLSH%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC Type %27C%27 Insulation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC Type %27C%27 Insulation %28FR%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC Type %27C%27 Insulation %28FRLSH%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC Type %27D%27 Insulation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC Type %27D%27 Insulation %28FR%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC Type %27D%27 Insulation %28FRLSH%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TR XLPE Insulation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TR-XLPE Insulation With Bonded Semicon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TR-XLPE Insulation With Strippable Semicon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TR-XLPE Insulation Without Semicon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XLPE Insulation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XLPE Insulation Without Semicon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XLPE Insulation with Bonded Semicon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XLPE Insulation with Strippable Semicon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ZHFR</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Inner_Sheath_Material__c</picklist>
+        <values>
+            <fullName>Extruded PVC ST1 %28FR%29 Inner Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST1 %28FR%29 Inner Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST1 %28FRLSH%29 Inner Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST1 %28FRLSH%29 Inner Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST1 Inner Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST1 Inner Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 %28FR%29 Inner Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 %28FR%29 Inner Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 %28FRLSH%29 Inner Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 %28FRLSH%29 Inner Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 Inner Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 Inner Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HDPE Inner Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HDPE Inner Sheath %28FR%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HDPE Inner Sheath %28FR%29 With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HDPE Inner Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSZH Inner Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSZH Inner Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MDPE Inner Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MDPE Inner Sheath %28FR%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MDPE Inner Sheath %28FR%29 With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MDPE Inner Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NONE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOT APPLICABLE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST1 FR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST1 FR-LSH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST2 FR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST2 FR-LSH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WRAPPED TAPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrapped PE Tape Inner Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrapped PVC Tape Inner Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrapped Tape PE Inner Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrapped Tape PVC Inner Sheath</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Laying_of_Core_in_Case_of_Multi_Core__c</picklist>
+        <values>
+            <fullName>Cores Laid up Together</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cores Laid up Together With LSZH FILLER</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cores Laid up Together With PP FILLER</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cores Laid up Together With PVC FILLER</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cores Laid up Together in Case of Multi Core</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Metallic_Screen__c</picklist>
+        <values>
+            <fullName>ALUMINIUM ARMOUR ACT AS A METALLIC PART OF INSULATION SCREENING</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Combination With Copper Tape</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Combination With Copper Wire Screen</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOT APPLICABLE</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>NUMBER_OF_MESSENGER_CONDUCTOR__c</picklist>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>NUMBER_OF_NEUTRAL_CORE__c</picklist>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>NUMBER_OF_PHASE_CORE__c</picklist>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>NUMBER_OF_STREET_LIGHT__c</picklist>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Number_of_Core__c</picklist>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>11</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>12</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>13</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>14</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>15</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>16</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>17</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>18</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>19</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>20</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>21</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>22</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>23</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>24</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>25</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>26</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>27</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>28</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3%2E5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>30</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>31</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>32</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>33</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>34</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>35</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>36</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>37</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>40</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>48</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>64</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>7</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>9</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>OUTER_SHEATH__c</picklist>
+        <values>
+            <fullName>HDPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSZH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MDPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Applicable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST1 FR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST1 FR-LSH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST2 FR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST2 FR-LSH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST3 FR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PVC TYPE ST3 FR-LSH</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Outer_Sheath_Material__c</picklist>
+        <values>
+            <fullName>Extruded PVC ST1 %28FR%29 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST1 %28FR%29 Outer Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST1 %28FRLSH%29 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST1 %28FRLSH%29 Outer Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST1 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST1 Outer Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 %28FR%29 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 %28FR%29 Outer Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 %28FRLSH%29 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 %28FRLSH%29 Outer Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 Outer Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HDPE Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HDPE Outer Sheath %28FR%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HDPE Outer Sheath %28FR%29 With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HDPE Outer Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSZH Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSZH Outer Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MDPE Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MDPE Outer Sheath %28FR%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MDPE Outer Sheath %28FR%29 With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MDPE Outer Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Product_Category_Type__c</picklist>
+        <values>
+            <fullName>Multi Core</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Single core</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Product_Category__c</picklist>
+        <values>
+            <fullName>HT-AB CABLE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HT-POWER CABLE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LT-AB CABLE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LT-CONTROL CABLE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LT-POWER CABLE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MULTI CORE FLEXIBLE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PROJECT WIRE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SINGLE CORE FLEXIBLE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SOLAR WIRE</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>QuantityUnitOfMeasure</picklist>
+        <values>
+            <fullName>Each</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SHAPE_OF_CONDUCTOR_MESSENGER_CONDUCTOR__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded compacted circular</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded non compacted circular</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SHAPE_OF_CONDUCTOR_NEUTRAL_CORE__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded compacted circular</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded non compacted circular</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SHAPE_OF_CONDUCTOR_PHASE_CORE__c</picklist>
+        <values>
+            <fullName>Stranded compacted circular</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded non compacted circular</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SHAPE_OF_CONDUCTOR_STREET_LIGHT__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded Compacted Circular</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded Non Compacted Circular</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SHEATH_MATERIAL__c</picklist>
+        <values>
+            <fullName>Extruded PVC ST1 %28FR%29 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST1 %28FRLSH%29 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST1 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 %28FR%29 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 %28FRLSH%29 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST2 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST3 %28FR%29 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST3 %28FRLSH%29 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extruded PVC ST3 Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSZH Outer Sheath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSZH Outer Sheath With ATR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UNSHEATHED</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SIZE_OF_MESSENGER_CONDUCTOR__c</picklist>
+        <values>
+            <fullName>120</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>150</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>16</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>185</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>240</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>25</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>300</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>35</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>50</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>70</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>95</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SIZE_OF_NEUTRAL_CONDUCTOR__c</picklist>
+        <values>
+            <fullName>120</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>150</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>16</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>185</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>240</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>25</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>300</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>35</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>400</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>50</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>70</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>95</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SIZE_OF_PHASE_CONDUCTOR__c</picklist>
+        <values>
+            <fullName>120</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>150</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>16</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>185</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>240</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>25</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>300</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>35</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>400</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>50</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>70</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>95</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SIZE_OF_STREET_LIGHT__c</picklist>
+        <values>
+            <fullName>16 SQMM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>STREET_LIGHT_CONDUCTOR_MATERIAL__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded Aluminium Conductor</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Shape_of_Conductor__c</picklist>
+        <values>
+            <fullName>Bunched Circular</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Solid circular</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded Non Compacted Circular</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded compacted circular</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stranded compacted sector</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Size_of_Conductor__c</picklist>
+        <values>
+            <fullName>0%2E50</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>0%2E75</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1%2E00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1%2E50</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1000</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>120</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>150</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>16</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>185</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2%2E50</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>240</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>25</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>300</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>35</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4%2E00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>400</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>50</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>500</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6%2E00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>630</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>70</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>800</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>95</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Standard__c</picklist>
+        <values>
+            <fullName>As Per IS 694</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Generally As Per IS 14255</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Generally As Per IS 694</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Generally As Per IS 7098 PART 2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IEC 60502-1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IEC 60502-2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IS 14255</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IS 7098 PART II</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IS%3A 1554 PART I</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IS%3A 7098 PART I</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Tape_Material__c</picklist>
+        <values>
+            <fullName>COPPER TAPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FIBER GLASS TAPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GLASS MICA TAPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NONCONDUCTIVE WATER SWELLABLE TAPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Applicable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>POLYESTER TAPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC TAPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SEMICON TAPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SEMICONDUCTIVE WATER SWELLABLE TAPE</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type_of_Material__c</picklist>
+        <values>
+            <fullName>MTO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MTS</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Voltage_Grade__c</picklist>
+        <values>
+            <fullName>0%2E6%2F1 %281%2E2%29 KV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1%2E8%2F3 %283%2E6%29 KV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1%2E9%2F3%2E3 kv %28 E %29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>11%2F11 kv %28UE%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1100 V</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>12%2E7%2F22 kv %28 E %29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>12%2F20 %2824%29 KV %28 E %29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>127%2F220 kV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1500 V DC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>18%2F30 %2836%29 KV %28 E %29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1800 V %28DC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>19%2F33 KV %28 E %29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3%2E3%2F3%2E3 kv %28UE%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3%2E6%2F6 %287%2E2%29 KV %28 E %29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3%2E8%2F6%2E6 kv %28 E %29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>300%2F500 V</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>33%2F33 KV %28UE%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>38%2F66 kV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>450%2F750 V</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6%2E35%2F11 kv %28 E %29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6%2E6%2F6%2E6 kv %28UE%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6%2F10 %2812%29 KV %28 E %29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>64%2F110 kV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>76%2F132 kV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8%2E7%2F15 %2817%2E5%29 KV %28 E %29</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Voltage_Grade__c</fullName>
+    <label>Voltage Grade</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Product_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>1.9/3.3 kv ( E )</fullName>
+                <default>false</default>
+                <label>1.9/3.3 KV ( E )</label>
+            </value>
+            <value>
+                <fullName>3.3/3.3 kv (UE)</fullName>
+                <default>false</default>
+                <label>3.3/3.3 KV (UE)</label>
+            </value>
+            <value>
+                <fullName>3.8/6.6 kv ( E )</fullName>
+                <default>false</default>
+                <label>3.8/6.6 KV ( E )</label>
+            </value>
+            <value>
+                <fullName>6.6/6.6 kv (UE)</fullName>
+                <default>false</default>
+                <label>6.6/6.6 KV (UE)</label>
+            </value>
+            <value>
+                <fullName>6.35/11 kv ( E )</fullName>
+                <default>false</default>
+                <label>6.35/11 KV ( E )</label>
+            </value>
+            <value>
+                <fullName>11/11 kv (UE)</fullName>
+                <default>false</default>
+                <label>11/11 KV (UE)</label>
+            </value>
+            <value>
+                <fullName>12.7/22 kv ( E )</fullName>
+                <default>false</default>
+                <label>12.7/22 KV ( E )</label>
+            </value>
+            <value>
+                <fullName>19/33 KV ( E )</fullName>
+                <default>false</default>
+                <label>19/33 KV ( E )</label>
+            </value>
+            <value>
+                <fullName>33/33 KV (UE)</fullName>
+                <default>false</default>
+                <label>33/33 KV (UE)</label>
+            </value>
+            <value>
+                <fullName>3.6/6 (7.2) KV ( E )</fullName>
+                <default>false</default>
+                <label>3.6/6 (7.2) KV ( E )</label>
+            </value>
+            <value>
+                <fullName>6/10 (12) KV ( E )</fullName>
+                <default>false</default>
+                <label>6/10 (12) KV ( E )</label>
+            </value>
+            <value>
+                <fullName>8.7/15 (17.5) KV ( E )</fullName>
+                <default>false</default>
+                <label>8.7/15 (17.5) KV ( E )</label>
+            </value>
+            <value>
+                <fullName>12/20 (24) KV ( E )</fullName>
+                <default>false</default>
+                <label>12/20 (24) KV ( E )</label>
+            </value>
+            <value>
+                <fullName>18/30 (36) KV ( E )</fullName>
+                <default>false</default>
+                <label>18/30 (36) KV ( E )</label>
+            </value>
+            <value>
+                <fullName>1800 V (DC)</fullName>
+                <default>false</default>
+                <label>1800 V (DC)</label>
+            </value>
+            <value>
+                <fullName>1100 V</fullName>
+                <default>false</default>
+                <label>1100 V</label>
+            </value>
+            <value>
+                <fullName>1500 V DC</fullName>
+                <default>false</default>
+                <label>1500 V DC</label>
+            </value>
+            <value>
+                <fullName>0.6/1 (1.2) KV</fullName>
+                <default>false</default>
+                <label>0.6/1 (1.2) KV</label>
+            </value>
+            <value>
+                <fullName>1.8/3 (3.6) KV</fullName>
+                <default>false</default>
+                <label>1.8/3 (3.6) KV</label>
+            </value>
+            <value>
+                <fullName>450/750 V</fullName>
+                <default>false</default>
+                <label>450/750 V</label>
+            </value>
+            <value>
+                <fullName>38/66 kV</fullName>
+                <default>false</default>
+                <label>38/66 KV</label>
+            </value>
+            <value>
+                <fullName>64/110 kV</fullName>
+                <default>false</default>
+                <label>64/110 KV</label>
+            </value>
+            <value>
+                <fullName>76/132 kV</fullName>
+                <default>false</default>
+                <label>76/132 KV</label>
+            </value>
+            <value>
+                <fullName>127/220 kV</fullName>
+                <default>false</default>
+                <label>127/220 KV</label>
+            </value>
+            <value>
+                <fullName>300/500 V</fullName>
+                <default>false</default>
+                <label>300/500 V</label>
+            </value>
+            <value>
+                <fullName>1500 V</fullName>
+                <default>false</default>
+                <label>1500 V</label>
+            </value>
+            <value>
+                <fullName>Not Applicable</fullName>
+                <default>false</default>
+                <label>Not Applicable</label>
+            </value>
+            <value>
+                <fullName>11/11 KV</fullName>
+                <default>false</default>
+                <label>11/11 KV</label>
+            </value>
+            <value>
+                <fullName>1.9/3.3 KV</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>1.9/3.3 KV</label>
+            </value>
+            <value>
+                <fullName>12.7/22 KV</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>12.7/22 KV</label>
+            </value>
+            <value>
+                <fullName>12/20 (24) KV</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>12/20 (24) KV</label>
+            </value>
+            <value>
+                <fullName>18/30 (36) KV</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>18/30 (36) KV</label>
+            </value>
+            <value>
+                <fullName>19/33 KV</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>19/33 KV</label>
+            </value>
+            <value>
+                <fullName>3.3/3.3 KV</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>3.3/3.3 KV</label>
+            </value>
+            <value>
+                <fullName>3.6/6 (7.2) KV</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>3.6/6 (7.2) KV</label>
+            </value>
+            <value>
+                <fullName>3.8/6.6 KV</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>3.8/6.6 KV</label>
+            </value>
+            <value>
+                <fullName>33/33 KV</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>33/33 KV</label>
+            </value>
+            <value>
+                <fullName>6.35/11 KV</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>6.35/11 KV</label>
+            </value>
+            <value>
+                <fullName>6.6/6.6 KV</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>6.6/6.6 KV</label>
+            </value>
+            <value>
+                <fullName>6/10 (12) KV</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>6/10 (12) KV</label>
+            </value>
+            <value>
+                <fullName>8.7/15 (17.5) KV</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>8.7/15 (17.5) KV</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>1.9/3.3 kv ( E )</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>3.3/3.3 kv (UE)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>3.8/6.6 kv ( E )</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>6.6/6.6 kv (UE)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>6.35/11 kv ( E )</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <valueName>11/11 kv (UE)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>12.7/22 kv ( E )</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>19/33 KV ( E )</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>33/33 KV (UE)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>3.6/6 (7.2) KV ( E )</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>6/10 (12) KV ( E )</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>8.7/15 (17.5) KV ( E )</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>12/20 (24) KV ( E )</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>18/30 (36) KV ( E )</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <valueName>1800 V (DC)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>1100 V</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>1500 V DC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>0.6/1 (1.2) KV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>1.8/3 (3.6) KV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>450/750 V</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>38/66 kV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>64/110 kV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>76/132 kV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>127/220 kV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>300/500 V</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>1500 V</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>Not Applicable</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>11/11 KV</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

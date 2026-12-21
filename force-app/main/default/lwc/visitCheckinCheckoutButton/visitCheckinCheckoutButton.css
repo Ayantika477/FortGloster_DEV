@@ -1,0 +1,80 @@
+/* Container alignment */
+.visitActionContainer {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background: #4dbbc514;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+/* Base Button Style */
+.custom-btn {
+    display: flex;
+    align-items: center;
+    padding: 0;
+    border: none;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 0px #d1d1d1; /* The 3D bottom effect */
+    cursor: pointer;
+    transition: all 0.2s ease;
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+    min-width: 200px; /* Larger size */
+}
+
+/* Hover & Active States */
+.custom-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0px #d1d1d1;
+}
+
+.custom-btn:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0px #d1d1d1;
+}
+
+/* Text Section */
+.btn-text {
+    flex-grow: 1;
+    color: #4dbbc5;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 15px 20px;
+    letter-spacing: 1px;
+}
+
+/* Icon Box Section (The blue box on the right) */
+.btn-icon-box {
+    background-color: #4dbbc5;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+/* Animation: Subtle Pulse */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+    100% { transform: scale(1); }
+}
+
+.custom-btn:hover .btn-icon-box {
+    filter: brightness(1.1);
+}
+
+/* Mobile Responsiveness */
+@media only screen and (max-width: 600px) {
+    .custom-btn {
+        width: 100%; /* Full width on mobile */
+        min-width: unset;
+    }
+    
+    .btn-text {
+        font-size: 1rem;
+        padding: 12px;
+    }
+}

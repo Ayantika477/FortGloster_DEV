@@ -1,0 +1,81 @@
+<!-- 
+ Usecase: Control visibility of Check-In and Check-Out buttons on Visit record page 
+ based on visit status and ensure only one active visit per user per day.
+
+ Functional Logic:
+ 1. If Check-In does NOT exist AND no other visit is active → show Check-In button
+ 2. If Check-In exists but Check-Out does NOT exist → show Check-Out button
+ 3. If both Check-In and Check-Out exist → hide both buttons
+ 4. If another visit is already active (Check-In done but Check-Out pending) → 
+    block Check-In for current visit
+
+ Additional Behavior:
+ - On Check-In click → open Check-In modal
+ - On Check-Out click → open Check-Out modal
+ - This component acts as parent for:
+     c-visit-checkin-form
+     c-visit-checkout-form
+
+ Distance Calculation Context:
+ - Distance API is triggered on:
+     • Check-In (previous point → current Check-In)
+     • Check-Out (Check-In → Check-Out)
+ - Ensures segment-wise travel tracking across visits
+
+ Created By - Ayantika Chakraborty
+ Date - 20-03-2026
+-->
+
+<!--<template>
+
+    <div class="visitActionContainer">
+
+        <template if:true={showCheckin}>
+            <lightning-button label="Check In" variant="brand" onclick={openCheckin}></lightning-button>
+        </template>
+
+        <template if:true={showCheckout}>
+            <lightning-button label="Check Out" variant="destructive" onclick={openCheckout}></lightning-button>
+        </template>
+
+    </div>
+    
+    <template if:true={showCheckinModal}>
+        <c-visit-checkin-form record-id={recordId}></c-visit-checkin-form>
+    </template>
+
+    <template if:true={showCheckoutModal}>
+        <c-visit-checkout-form record-id={recordId}></c-visit-checkout-form>
+    </template>
+
+</template>-->
+<template>
+    <div class="visitActionContainer">
+        
+        <template if:true={showCheckin}>
+            <button class="custom-btn checkin-btn" onclick={openCheckin}>
+                <span class="btn-text">CHECK IN</span>
+                <span class="btn-icon-box">
+                    <lightning-icon icon-name="utility:unlock" size="x-small" variant="inverse"></lightning-icon>
+                </span>
+            </button>
+        </template>
+
+        <template if:true={showCheckout}>
+            <button class="custom-btn checkout-btn" onclick={openCheckout}>
+                <span class="btn-text">CHECK OUT</span>
+                <span class="btn-icon-box">
+                    <lightning-icon icon-name="utility:lock" size="x-small" variant="inverse"></lightning-icon>
+                </span>
+            </button>
+        </template>
+
+    </div>
+
+    <template if:true={showCheckinModal}>
+        <c-visit-checkin-form record-id={recordId} onclose={handleCloseModal}></c-visit-checkin-form>
+    </template>
+    <template if:true={showCheckoutModal}>
+        <c-visit-checkout-form record-id={recordId} onclose={handleCloseModal}></c-visit-checkout-form>
+    </template>
+</template>

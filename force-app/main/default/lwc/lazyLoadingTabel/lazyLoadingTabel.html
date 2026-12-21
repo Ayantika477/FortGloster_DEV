@@ -1,0 +1,20 @@
+<template>
+    <header class="slds-p-horizontal_small slds-p-vertical_small">
+        <h1 class="slds-text-heading_medium">Lazy Loading Table</h1>
+    </header>
+    Total length : {totalRecords}
+    Load data : {handleLoadMoreDataLength}
+    <div class="slds-p-horizontal_small slds-p-vertical_small" 
+    style=" height : 400px; overflow-y: auto;">
+    <lightning-datatable
+        key-field="Id"
+        data={data}
+        columns={columns}
+        enable-infinite-loading
+        onloadmore={handleLoadMore}
+        hide-checkbox-column="true"
+        show-row-number-column="true"
+    >
+    </lightning-datatable>
+    </div>
+</template>

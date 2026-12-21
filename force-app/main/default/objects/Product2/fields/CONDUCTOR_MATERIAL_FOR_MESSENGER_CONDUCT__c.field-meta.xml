@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CONDUCTOR_MATERIAL_FOR_MESSENGER_CONDUCT__c</fullName>
+    <label>CONDUCTOR MATERIAL (MESSENGER CONDUCTOR)</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Product_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Aluminium Alloy</fullName>
+                <default>false</default>
+                <label>Aluminium Alloy</label>
+            </value>
+            <value>
+                <fullName>Aluminium + Galvanized Steel</fullName>
+                <default>false</default>
+                <label>Aluminium + Galvanized Steel</label>
+            </value>
+            <value>
+                <fullName>Aluminium Alloy + Galvanized Steel</fullName>
+                <default>false</default>
+                <label>Aluminium Alloy + Galvanized Steel</label>
+            </value>
+            <value>
+                <fullName>NA</fullName>
+                <default>false</default>
+                <label>NA</label>
+            </value>
+            <value>
+                <fullName>Stranded Aluminium Conductor</fullName>
+                <default>false</default>
+                <label>Stranded Aluminium Conductor</label>
+            </value>
+            <value>
+                <fullName>Aluminium</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Aluminium</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-AB CABLE</controllingFieldValue>
+            <valueName>Aluminium Alloy</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-AB CABLE</controllingFieldValue>
+            <valueName>Aluminium + Galvanized Steel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-AB CABLE</controllingFieldValue>
+            <valueName>Aluminium Alloy + Galvanized Steel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-AB CABLE</controllingFieldValue>
+            <valueName>NA</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-AB CABLE</controllingFieldValue>
+            <valueName>Stranded Aluminium Conductor</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

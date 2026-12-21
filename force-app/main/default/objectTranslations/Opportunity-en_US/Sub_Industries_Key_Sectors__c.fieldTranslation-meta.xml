@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sub-Industries / Key Sectors --></label>
+    <name>Sub_Industries_Key_Sectors__c</name>
+    <picklistValues>
+        <masterLabel>Aluminium</masterLabel>
+        <translation><!-- Aluminium --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Automotive</masterLabel>
+        <translation><!-- Automotive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aviation &amp; Aerospace</masterLabel>
+        <translation><!-- Aviation &amp; Aerospace --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Battery Energy Storage</masterLabel>
+        <translation><!-- Battery Energy Storage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bridges &amp; Tunnels</masterLabel>
+        <translation><!-- Bridges &amp; Tunnels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Broadcasting</masterLabel>
+        <translation><!-- Broadcasting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cement</masterLabel>
+        <translation><!-- Cement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chemical</masterLabel>
+        <translation><!-- Chemical --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cloud Infrastructure</masterLabel>
+        <translation><!-- Cloud Infrastructure --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commercial Buildings</masterLabel>
+        <translation><!-- Commercial Buildings --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commercial Vehicles</masterLabel>
+        <translation><!-- Commercial Vehicles --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Consumer Durables</masterLabel>
+        <translation><!-- Consumer Durables --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Copper</masterLabel>
+        <translation><!-- Copper --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Data Centres</masterLabel>
+        <translation><!-- Data Centres --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Defence</masterLabel>
+        <translation><!-- Defence --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Digital Infrastructure</masterLabel>
+        <translation><!-- Digital Infrastructure --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EV</masterLabel>
+        <translation><!-- EV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EV Charging</masterLabel>
+        <translation><!-- EV Charging --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Educational Institutions</masterLabel>
+        <translation><!-- Educational Institutions --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Electrical &amp; Electronics</masterLabel>
+        <translation><!-- Electrical &amp; Electronics --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Engineering &amp; OEM</masterLabel>
+        <translation><!-- Engineering &amp; OEM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fertilizer</masterLabel>
+        <translation><!-- Fertilizer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Food &amp; Beverage</masterLabel>
+        <translation><!-- Food &amp; Beverage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Glass &amp; Ceramics</masterLabel>
+        <translation><!-- Glass &amp; Ceramics --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Government Infrastructure</masterLabel>
+        <translation><!-- Government Infrastructure --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HVAC</masterLabel>
+        <translation><!-- HVAC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hospitals</masterLabel>
+        <translation><!-- Hospitals --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hotels</masterLabel>
+        <translation><!-- Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hydro</masterLabel>
+        <translation><!-- Hydro --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IT Infrastructure</masterLabel>
+        <translation><!-- IT Infrastructure --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IT Parks</masterLabel>
+        <translation><!-- IT Parks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Industrial Automation</masterLabel>
+        <translation><!-- Industrial Automation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Machinery</masterLabel>
+        <translation><!-- Machinery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Malls &amp; Retail</masterLabel>
+        <translation><!-- Malls &amp; Retail --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marine &amp; Shipbuilding</masterLabel>
+        <translation><!-- Marine &amp; Shipbuilding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Metro</masterLabel>
+        <translation><!-- Metro --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mining</masterLabel>
+        <translation><!-- Mining --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Network Infrastructure</masterLabel>
+        <translation><!-- Network Infrastructure --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nuclear</masterLabel>
+        <translation><!-- Nuclear --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oil &amp; Gas</masterLabel>
+        <translation><!-- Oil &amp; Gas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Paper &amp; Pulp</masterLabel>
+        <translation><!-- Paper &amp; Pulp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Petrochemical</masterLabel>
+        <translation><!-- Petrochemical --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pharmaceutical</masterLabel>
+        <translation><!-- Pharmaceutical --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Power Generation</masterLabel>
+        <translation><!-- Power Generation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Power Infrastructure</masterLabel>
+        <translation><!-- Power Infrastructure --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Railways</masterLabel>
+        <translation><!-- Railways --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Real Estate</masterLabel>
+        <translation><!-- Real Estate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Residential</masterLabel>
+        <translation><!-- Residential --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Roads &amp; Highways</masterLabel>
+        <translation><!-- Roads &amp; Highways --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rubber &amp; Plastics</masterLabel>
+        <translation><!-- Rubber &amp; Plastics --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Server &amp; Storage Infrastructure</masterLabel>
+        <translation><!-- Server &amp; Storage Infrastructure --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Smart Cities</masterLabel>
+        <translation><!-- Smart Cities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Solar</masterLabel>
+        <translation><!-- Solar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steel</masterLabel>
+        <translation><!-- Steel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Substations</masterLabel>
+        <translation><!-- Substations --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sugar</masterLabel>
+        <translation><!-- Sugar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Telecom</masterLabel>
+        <translation><!-- Telecom --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Textile</masterLabel>
+        <translation><!-- Textile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thermal</masterLabel>
+        <translation><!-- Thermal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Transmission &amp; Distribution</masterLabel>
+        <translation><!-- Transmission &amp; Distribution --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Two-Wheelers</masterLabel>
+        <translation><!-- Two-Wheelers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Warehouses &amp; Logistics</masterLabel>
+        <translation><!-- Warehouses &amp; Logistics --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Water &amp; Wastewater</masterLabel>
+        <translation><!-- Water &amp; Wastewater --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wind</masterLabel>
+        <translation><!-- Wind --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

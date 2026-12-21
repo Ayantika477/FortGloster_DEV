@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Visit_Is_Completed__c</fullName>
+    <description>This field gets True value when the visit is completed. Field is visible in the record page.</description>
+    <formula>IF( NOT(ISNULL(CheckIn_CMV__Check_out_Date_Time__c )) , True, False)</formula>
+    <inlineHelpText>Visit completion status</inlineHelpText>
+    <label>Visit Is Completed</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

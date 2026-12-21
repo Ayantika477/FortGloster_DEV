@@ -1,0 +1,529 @@
+/* ═══════════════════════════════════════════════════
+   CARD
+═══════════════════════════════════════════════════ */
+.config-card {
+    --slds-c-card-radius-border: 0.75rem;
+    --slds-c-card-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.container {
+    padding: 1.5rem 1.75rem 2rem;
+    position: relative;
+}
+
+/* ═══════════════════════════════════════════════════
+   LOADING OVERLAY
+═══════════════════════════════════════════════════ */
+.loading-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(3px);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loading-box {
+    background: white;
+    border-radius: 1rem;
+    padding: 2rem 2.5rem;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.loading-text {
+    margin: 0;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+/* ═══════════════════════════════════════════════════
+   TOP FORM SECTION
+═══════════════════════════════════════════════════ */
+.form-section {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    padding: 1.25rem 1.5rem 1.5rem;
+    margin-bottom: 1.75rem;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 1.1rem 0;
+}
+
+.desc-wrapper {
+    margin-bottom: 1rem;
+}
+
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* ═══════════════════════════════════════════════════
+   CHANGED: Upload Sections — side-by-side grid
+   Stacks to single column on narrow viewports
+═══════════════════════════════════════════════════ */
+.upload-sections-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+@media (max-width: 640px) {
+    .upload-sections-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ═══════════════════════════════════════════════════
+   FILE UPLOAD BOX — base styles (unchanged)
+═══════════════════════════════════════════════════ */
+.upload-box {
+    background: #ffffff;
+    border: 1.5px dashed #cbd5e1;
+    border-radius: 0.75rem;
+    padding: 1rem 1.1rem 0.9rem;
+    transition: border-color 0.2s ease;
+}
+
+.upload-box:focus-within {
+    border-color: #3b82f6;
+}
+
+/* CHANGED: Section-1 accent — indigo/blue (internal / restricted) */
+.upload-box--section1 {
+    border-color: #bfdbfe;
+    background: #fafcff;
+}
+
+.upload-box--section1:focus-within {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.08);
+}
+
+/* CHANGED: Section-2 accent — emerald/green (all users / open) */
+.upload-box--section2 {
+    border-color: #a7f3d0;
+    background: #fafffe;
+}
+
+.upload-box--section2:focus-within {
+    border-color: #10b981;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.08);
+}
+
+/* ── Upload Header ── */
+.upload-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 0.85rem;
+}
+
+.upload-icon {
+    font-size: 1.4rem;
+    margin-top: 0.05rem;
+    flex-shrink: 0;
+}
+
+/* CHANGED: title row holds title text + badge side by side */
+.upload-title-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.upload-title {
+    margin: 0;
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: #1e293b;
+}
+
+.required-star {
+    color: #dc2626;
+    margin-left: 2px;
+}
+
+.upload-subtitle {
+    margin: 0.2rem 0 0;
+    font-size: 0.73rem;
+    color: #64748b;
+    line-height: 1.4;
+}
+
+/* CHANGED: Section access-level badge */
+.section-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.62rem;
+    font-weight: 700;
+    border-radius: 999px;
+    padding: 2px 8px;
+    white-space: nowrap;
+    letter-spacing: 0.3px;
+    flex-shrink: 0;
+}
+
+/* Blue badge for internal / costing-team-only */
+.section-badge--internal {
+    background: #dbeafe;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+}
+
+/* Green badge for all users */
+.section-badge--public {
+    background: #d1fae5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}
+
+/* ── File Pills ── */
+.file-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.85rem;
+}
+
+.file-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    border-radius: 999px;
+    padding: 0.3rem 0.5rem 0.3rem 0.4rem;
+    font-size: 0.72rem;
+    max-width: 260px;
+}
+
+/* CHANGED: Section 1 pill — blue tint */
+.file-pill--section1 {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+}
+
+/* CHANGED: Section 2 pill — green tint */
+.file-pill--section2 {
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+}
+
+.file-type-badge {
+    font-size: 0.6rem;
+    font-weight: 700;
+    border-radius: 4px;
+    padding: 1px 5px;
+    letter-spacing: 0.4px;
+    flex-shrink: 0;
+    color: #fff;
+}
+
+/* CHANGED: badge color per section */
+.file-type-badge--section1 {
+    background: #1d4ed8;
+}
+
+.file-type-badge--section2 {
+    background: #059669;
+}
+
+.file-name {
+    color: #1e3a8a;
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 140px;
+    flex-shrink: 1;
+}
+
+.file-pill--section2 .file-name {
+    color: #064e3b;
+}
+
+.file-size {
+    color: #64748b;
+    font-size: 0.68rem;
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.remove-file-btn {
+    border: none;
+    background: #dbeafe;
+    color: #dc2626;
+    cursor: pointer;
+    font-size: 0.7rem;
+    font-weight: 800;
+    border-radius: 50%;
+    width: 16px;
+    height: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    flex-shrink: 0;
+    transition: background 0.15s;
+}
+
+.remove-file-btn:hover {
+    background: #fecdd3;
+}
+
+/* CHANGED: Section-2 remove button uses green background */
+.remove-file-btn--section2 {
+    background: #d1fae5;
+}
+
+.remove-file-btn--section2:hover {
+    background: #fecdd3;
+}
+
+/* File validation error */
+.file-error {
+    margin: 0.6rem 0 0;
+    font-size: 0.75rem;
+    color: #dc2626;
+    font-weight: 500;
+}
+
+/* ═══════════════════════════════════════════════════
+   TABLE WRAPPER — overflow:visible required for dropdowns
+═══════════════════════════════════════════════════ */
+.table-wrapper {
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    background: #fff;
+    overflow: visible !important;
+    position: relative;
+    margin-bottom: 0.5rem;
+}
+
+/* ═══════════════════════════════════════════════════
+   TABLE
+═══════════════════════════════════════════════════ */
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 0.8rem;
+    min-width: 580px;
+}
+
+.col-sr   { width: 72px; }
+.col-core { width: 160px; }
+.col-lbl  { width: 52px; }
+.col-cond { width: 160px; }
+.col-act  { width: 100px; }
+
+/* Header */
+.custom-table thead tr {
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.custom-table th {
+    padding: 0.65rem 0.5rem;
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #475569;
+    text-align: center;
+    background: #f1f5f9;
+    white-space: nowrap;
+}
+
+/* Cells */
+.custom-table td {
+    padding: 4px 4px;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+    overflow: visible !important;
+    position: relative;
+}
+
+/* Description / product header row */
+.desc-row {
+    border-top: 2px solid #dbeafe;
+    border-bottom: 2px solid #dbeafe;
+}
+
+.desc-row td {
+    background: #eff6ff;
+    padding: 0.65rem 0.6rem;
+}
+
+.product-id {
+    font-weight: 800;
+    font-size: 0.85rem;
+    text-align: center;
+    color: #1e40af;
+    background: #dbeafe !important;
+}
+
+.desc-text {
+    font-weight: 600;
+    color: #1e3a5f;
+    font-size: 0.82rem;
+    word-break: break-word;
+}
+
+/* Data rows */
+.data-row:hover td {
+    background: #f8fafc;
+}
+
+.sr-number {
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.78rem;
+    color: #334155;
+}
+
+.static-label {
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #64748b;
+    white-space: nowrap;
+}
+
+.action-cell {
+    text-align: center;
+}
+
+/* ═══════════════════════════════════════════════════
+   COMBOBOX / INPUT OVERRIDES
+═══════════════════════════════════════════════════ */
+.combobox-container {
+    position: relative;
+    min-width: 90px;
+}
+
+lightning-combobox,
+lightning-input {
+    display: block;
+    width: 100%;
+    --lwc-form-element-height: 1.9rem;
+}
+
+.slds-combobox__dropdown,
+lightning-combobox .slds-combobox__dropdown {
+    z-index: 9000 !important;
+    position: absolute !important;
+}
+
+.slds-combobox_container,
+.slds-combobox {
+    overflow: visible !important;
+}
+
+/* ═══════════════════════════════════════════════════
+   BUTTONS
+═══════════════════════════════════════════════════ */
+.add-btn,
+.delete-btn {
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 1.5rem;
+    padding: 0.28rem 0.85rem;
+    font-size: 0.7rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.2rem;
+    transition: all 0.18s ease;
+    white-space: nowrap;
+}
+
+.add-btn {
+    background: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+}
+
+.add-btn:hover {
+    background: #dbeafe;
+    color: #1e40af;
+    box-shadow: 0 2px 6px rgba(59, 130, 246, 0.18);
+    transform: translateY(-1px);
+}
+
+.delete-btn {
+    background: #fff1f2;
+    color: #be123c;
+    border: 1px solid #fecdd3;
+}
+
+.delete-btn:hover {
+    background: #ffe4e6;
+    color: #9f1239;
+    transform: scale(0.97);
+}
+
+/* ═══════════════════════════════════════════════════
+   SAVE SECTION
+═══════════════════════════════════════════════════ */
+.save-section {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e2e8f0;
+}
+
+.row-count {
+    font-size: 0.78rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* ═══════════════════════════════════════════════════
+   EMPTY STATE
+═══════════════════════════════════════════════════ */
+.empty-msg {
+    padding: 2.5rem 1rem !important;
+    background: #f8fafc !important;
+}
+
+.empty-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.empty-icon {
+    font-size: 2rem;
+    line-height: 1;
+    margin-bottom: 0.25rem;
+}
+
+.empty-inner p {
+    margin: 0;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+.empty-sub {
+    font-size: 0.78rem !important;
+    font-weight: 400 !important;
+    color: #94a3b8 !important;
+}

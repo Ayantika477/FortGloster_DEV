@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Colour_of_Outer_Sheath__c</fullName>
+    <label>Colour of Outer Sheath</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Product_Category__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Yellow</fullName>
+                <default>false</default>
+                <label>Yellow</label>
+            </value>
+            <value>
+                <fullName>Green</fullName>
+                <default>false</default>
+                <label>Green</label>
+            </value>
+            <value>
+                <fullName>Yellow With Green Strip</fullName>
+                <default>false</default>
+                <label>Yellow With Green Strip</label>
+            </value>
+            <value>
+                <fullName>Black With Red Strip</fullName>
+                <default>false</default>
+                <label>Black With Red Strip</label>
+            </value>
+            <value>
+                <fullName>White</fullName>
+                <default>false</default>
+                <label>White</label>
+            </value>
+            <value>
+                <fullName>Grey</fullName>
+                <default>false</default>
+                <label>Grey</label>
+            </value>
+            <value>
+                <fullName>Natural</fullName>
+                <default>false</default>
+                <label>Natural</label>
+            </value>
+            <value>
+                <fullName>Ivory</fullName>
+                <default>false</default>
+                <label>Ivory</label>
+            </value>
+            <value>
+                <fullName>Violet</fullName>
+                <default>false</default>
+                <label>Violet</label>
+            </value>
+            <value>
+                <fullName>Turquoise</fullName>
+                <default>false</default>
+                <label>Turquoise</label>
+            </value>
+            <value>
+                <fullName>Brown</fullName>
+                <default>false</default>
+                <label>Brown</label>
+            </value>
+            <value>
+                <fullName>Orange</fullName>
+                <default>false</default>
+                <label>Orange</label>
+            </value>
+            <value>
+                <fullName>Pink</fullName>
+                <default>false</default>
+                <label>Pink</label>
+            </value>
+            <value>
+                <fullName>Purple</fullName>
+                <default>false</default>
+                <label>Purple</label>
+            </value>
+            <value>
+                <fullName>Black</fullName>
+                <default>true</default>
+                <label>Black</label>
+            </value>
+            <value>
+                <fullName>Red</fullName>
+                <default>false</default>
+                <label>Red</label>
+            </value>
+            <value>
+                <fullName>Blue</fullName>
+                <default>false</default>
+                <label>Blue</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Yellow</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Green</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Yellow With Green Strip</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Black With Red Strip</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Black</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Red</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Blue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Orange</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>White</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Grey</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Natural</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Ivory</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Violet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Turquoise</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Brown</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Pink</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Purple</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

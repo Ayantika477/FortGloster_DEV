@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>INSULATION_MATERIAL_FOR_NEUTRAL_CORE__c</fullName>
+    <label>INSULATION MATERIAL FOR NEUTRAL CORE</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Product_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>XLPE Insulation</fullName>
+                <default>false</default>
+                <label>XLPE Insulation</label>
+            </value>
+            <value>
+                <fullName>PE Insulation</fullName>
+                <default>false</default>
+                <label>PE Insulation</label>
+            </value>
+            <value>
+                <fullName>NA</fullName>
+                <default>false</default>
+                <label>NA</label>
+            </value>
+            <value>
+                <fullName>XLPE Insulation Without Semicon</fullName>
+                <default>false</default>
+                <label>XLPE Insulation Without Semicon</label>
+            </value>
+            <value>
+                <fullName>XLPE Insulation with Bonded Semicon</fullName>
+                <default>false</default>
+                <label>XLPE Insulation with Bonded Semicon</label>
+            </value>
+            <value>
+                <fullName>XLPE Insulation with Strippable Semicon</fullName>
+                <default>false</default>
+                <label>XLPE Insulation with Strippable Semicon</label>
+            </value>
+            <value>
+                <fullName>HV XLPE WITH BONDED SEMICON</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HV XLPE WITH BONDED SEMICON</label>
+            </value>
+            <value>
+                <fullName>HV XLPE WITH STRIPPABLE SEMICON</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HV XLPE WITH STRIPPABLE SEMICON</label>
+            </value>
+            <value>
+                <fullName>HV XLPE WITHOUT SEMICON</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>HV XLPE WITHOUT SEMICON</label>
+            </value>
+            <value>
+                <fullName>PE</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PE</label>
+            </value>
+            <value>
+                <fullName>XLPE</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>XLPE</label>
+            </value>
+            <value>
+                <fullName>XLPE Without Semicon</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>XLPE Without Semicon</label>
+            </value>
+            <value>
+                <fullName>XLPE with Bonded Semicon</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>XLPE with Bonded Semicon</label>
+            </value>
+            <value>
+                <fullName>XLPE with Strippable Semicon</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>XLPE with Strippable Semicon</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <valueName>XLPE Insulation Without Semicon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <valueName>XLPE Insulation with Bonded Semicon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <valueName>XLPE Insulation with Strippable Semicon</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-AB CABLE</controllingFieldValue>
+            <valueName>XLPE Insulation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-AB CABLE</controllingFieldValue>
+            <valueName>PE Insulation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-AB CABLE</controllingFieldValue>
+            <valueName>NA</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

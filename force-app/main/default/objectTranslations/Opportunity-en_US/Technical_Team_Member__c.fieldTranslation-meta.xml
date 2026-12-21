@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Technical Team Member --></label>
+    <name>Technical_Team_Member__c</name>
+    <relationshipLabel><!-- Opportunities (Technical Team Member) --></relationshipLabel>
+</CustomFieldTranslation>

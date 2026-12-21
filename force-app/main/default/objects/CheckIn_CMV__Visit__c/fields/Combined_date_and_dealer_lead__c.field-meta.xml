@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Combined_date_and_dealer_lead__c</fullName>
+    <description>This field shows either the Dealer or Lead combined with the Date of the Visit. This field is visible in  the flow.</description>
+    <externalId>false</externalId>
+    <formula>IF(
+    NOT(ISBLANK(CheckIn_CMV__Account__r.Id)), CheckIn_CMV__Account__r.Name,
+    IF(NOT(ISBLANK(CheckIn_CMV__Lead__r.Id)), CheckIn_CMV__Lead__r.LastName,
+    IF(NOT(ISBLANK(CheckIn_CMV__Opportunity__r.Id)), CheckIn_CMV__Opportunity__r.Name,
+    &quot;No Name&quot;
+))) &amp; &quot; || &quot; &amp; 
+TEXT(DAY(Planned_Date_2__c)) &amp; &quot;-&quot; &amp; TEXT(MONTH(Planned_Date_2__c)) &amp; &quot;-&quot; &amp; TEXT(YEAR(Planned_Date_2__c))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Shows the Dealer/Leader and the Date</inlineHelpText>
+    <label>Combined Date and Visit</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

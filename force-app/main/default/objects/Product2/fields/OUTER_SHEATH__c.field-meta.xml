@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>OUTER_SHEATH__c</fullName>
+    <label>OUTER SHEATH</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Product_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>PVC TYPE ST1</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST1</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST1 FR</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST1 FR</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST1 FR-LSH</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST1 FR-LSH</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST2</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST2</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST2 FR</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST2 FR</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST2 FR-LSH</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST2 FR-LSH</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST3</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST3</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST3 FR</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST3 FR</label>
+            </value>
+            <value>
+                <fullName>PVC TYPE ST3 FR-LSH</fullName>
+                <default>false</default>
+                <label>PVC TYPE ST3 FR-LSH</label>
+            </value>
+            <value>
+                <fullName>LSZH</fullName>
+                <default>false</default>
+                <label>LSZH</label>
+            </value>
+            <value>
+                <fullName>HDPE</fullName>
+                <default>false</default>
+                <label>HDPE</label>
+            </value>
+            <value>
+                <fullName>MDPE</fullName>
+                <default>false</default>
+                <label>MDPE</label>
+            </value>
+            <value>
+                <fullName>Not Applicable</fullName>
+                <default>false</default>
+                <label>Not Applicable</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST1</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST1 FR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST1 FR-LSH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST2 FR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST2 FR-LSH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST3</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST3 FR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>PVC TYPE ST3 FR-LSH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>LSZH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>HDPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>MDPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>Not Applicable</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

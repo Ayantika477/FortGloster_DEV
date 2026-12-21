@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Check_Before_Status_Change</fullName>
+    <active>true</active>
+    <description>This validation will restrict the user to change the status if if Quote-Line -Items are not in Sync with Opportunity-Line-Items.</description>
+    <errorConditionFormula>AND(
+    ISCHANGED(Status),
+    Opportunity.Total_Opportunity_Line_Item_Length__c  &lt;&gt; Total_Quote_Line_Item_Length__c )</errorConditionFormula>
+    <errorMessage>Quote Line Items are not synchronized with the latest Opportunity Line Items.
+Please click the &quot;Sync Quote&quot; button and synchronize the Quote before changing the Quote Status.</errorMessage>
+</ValidationRule>

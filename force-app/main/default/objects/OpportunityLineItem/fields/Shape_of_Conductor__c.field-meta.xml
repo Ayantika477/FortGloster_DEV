@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Shape_of_Conductor__c</fullName>
+    <label>Shape of Conductor</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Stranded Compacted Circular</fullName>
+                <default>false</default>
+                <label>Stranded Compacted Circular</label>
+            </value>
+            <value>
+                <fullName>Stranded Compacted Sector</fullName>
+                <default>false</default>
+                <label>Stranded Compacted Sector</label>
+            </value>
+            <value>
+                <fullName>Stranded Non Compacted Circular</fullName>
+                <default>false</default>
+                <label>Stranded Non Compacted Circular</label>
+            </value>
+            <value>
+                <fullName>Solid Circular</fullName>
+                <default>false</default>
+                <label>Solid Circular</label>
+            </value>
+            <value>
+                <fullName>Bunched Circular</fullName>
+                <default>false</default>
+                <label>Bunched Circular</label>
+            </value>
+            <value>
+                <fullName>None</fullName>
+                <default>false</default>
+                <label>None</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

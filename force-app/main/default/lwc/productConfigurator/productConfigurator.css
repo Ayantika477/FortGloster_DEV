@@ -1,0 +1,492 @@
+:host {
+    --slds-c-modal-sizing-width-small: 100vw !important;
+    --slds-c-modal-sizing-width-medium: 100vw !important;
+    --slds-c-modal-sizing-width-large: 100vw !important;
+}
+/* ─── Card & Container ──────────────────────────────────────────────────── */
+.config-card {
+    --slds-c-card-shadow: 0 8px 20px rgba(0, 0, 0, 0.05), 0 2px 6px rgba(0, 0, 0, 0.02);
+    --slds-c-card-radius-border: 1rem;
+    overflow: visible;
+}
+
+.container {
+    padding: 1.2rem 1.5rem 1.8rem;
+    background: white;
+}
+
+/* ─── Fields Grid ───────────────────────────────────────────────────────── */
+.fields-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.field {
+    width: 100%;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 0.25rem;
+}
+
+/* ─── Table Wrapper — allows combobox dropdowns to overflow ─────────────── */
+.table-wrapper {
+    margin: 1.5rem 0;
+    border-radius: 0.75rem;
+    border: 1px solid #e2e8f0;
+    background: white;
+    overflow: visible !important;
+    position: relative;
+}
+
+/* Force all descendants to allow overflow so dropdowns aren't clipped */
+.table-wrapper,
+.table-wrapper * {
+    overflow: visible !important;
+}
+
+/* ─── Table ─────────────────────────────────────────────────────────────── */
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 0.8rem;
+    min-width: 1000px;
+    position: relative;
+}
+
+/* Column widths */
+.custom-table th:nth-child(1)  { width: 70px; }   /* Sr No */
+.custom-table th:nth-child(2)  { width: 110px; }  /* Core dropdown */
+.custom-table th:nth-child(3),
+.custom-table th:nth-child(4)  { width: 60px; }   /* Core / X */
+.custom-table th:nth-child(5)  { width: 130px; }  /* Conductor */
+.custom-table th:nth-child(6)  { width: 70px; }   /* Sq.mm */
+.custom-table th:nth-child(7)  { width: 110px; }  /* Qty */
+.custom-table th:nth-child(8)  { width: 110px; }  /* LP */
+.custom-table th:nth-child(9)  { width: 110px; }  /* Discount */
+.custom-table th:nth-child(10) { width: 120px; }  /* Unit Rate */
+.custom-table th:nth-child(11) { width: 130px; }  /* Total */
+.custom-table th:nth-child(12) { width: 100px; }  /* Actions */
+
+/* ─── Table Head ────────────────────────────────────────────────────────── */
+.custom-table thead tr {
+    background: #f8fafc;
+    border-bottom: 2px solid #e2edf2;
+}
+
+.custom-table th {
+    padding: 0.75rem 0.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 0.5px;
+    color: #1e293b;
+    text-align: center;
+    background: #f9fbfd;
+}
+
+/* ─── Table Cells ───────────────────────────────────────────────────────── */
+.custom-table td {
+    padding: 4px 3px;
+    border-bottom: 1px solid #ecf3f8;
+    vertical-align: middle;
+    overflow: visible !important;
+    position: relative;
+}
+
+/* ─── Description Row (product group header) ────────────────────────────── */
+.desc-row {
+    background: #fbfeff;
+    border-top: 2px solid #e2eaf1;
+    border-bottom: 2px solid #e2eaf1;
+}
+
+.desc-row td {
+    background: #fefefe;
+    padding: 0.8rem 0.5rem;
+}
+
+.desc-text {
+    font-weight: 600;
+    color: #0c4e6e;
+    font-size: 0.85rem;
+    word-break: break-word;
+}
+
+.product-id {
+    font-weight: 700;
+    text-align: center;
+    background-color: #f4f9fe;
+}
+
+.sr-number {
+    text-align: center;
+    font-weight: 600;
+    color: #0a3a5a;
+}
+
+/* ─── Static Labels (Core, X, Sq.mm) ───────────────────────────────────── */
+.static-label {
+    text-align: center;
+    white-space: nowrap;
+    width: 60px;
+    font-weight: 500;
+    color: #2c3e50;
+    background: #fefefe;
+    font-size: 0.8rem;
+}
+
+/* ─── Combobox inside table ─────────────────────────────────────────────── */
+.combobox-container {
+    position: relative;
+    min-width: 100px;
+}
+
+lightning-combobox {
+    display: block;
+    width: 100%;
+}
+
+/* Force dropdown to render above table rows */
+.slds-combobox__dropdown,
+lightning-combobox .slds-combobox__dropdown {
+    z-index: 9000 !important;
+    position: absolute !important;
+}
+
+.slds-combobox_container,
+.slds-combobox {
+    overflow: visible !important;
+}
+
+/* ─── Inputs & Comboboxes (general) ────────────────────────────────────── */
+lightning-input,
+lightning-combobox {
+    width: 100%;
+    --lwc-form-element-height: 2rem;
+}
+
+lightning-input[disabled] {
+    opacity: 0.7;
+}
+
+/* ─── Row Hover ─────────────────────────────────────────────────────────── */
+.custom-table tbody tr:not(.desc-row):hover td {
+    background-color: #fafdff;
+}
+
+/* ─── Buttons ───────────────────────────────────────────────────────────── */
+.add-btn,
+.delete-btn {
+    border: none;
+    background: transparent;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 2rem;
+    padding: 0.35rem 1rem;
+    transition: all 0.2s ease;
+    font-size: 0.7rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.add-btn {
+    background: #eff6ff;
+    color: #0369a1;
+    border: 1px solid #bfdbfe;
+}
+
+.add-btn:hover {
+    background: #e0f2fe;
+    color: #075985;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.delete-btn {
+    background: #fff1f0;
+    color: #b91c1c;
+    border: 1px solid #ffc9c9;
+}
+
+.delete-btn:hover {
+    background: #ffe4e4;
+    color: #991b1b;
+    transform: scale(0.97);
+}
+
+/* ─── Save Section ──────────────────────────────────────────────────────── */
+.save-section {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1.2rem;
+    padding-top: 0.8rem;
+    border-top: 1px solid #e9eef3;
+}
+
+/* ─── Empty State ───────────────────────────────────────────────────────── */
+.empty-msg {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+    font-size: 0.85rem;
+    font-weight: 500;
+    background: #f8fafc;
+}
+
+/* ═══════════════════════════════════════════════════
+   CONTAINER
+═══════════════════════════════════════════════════ */
+.container {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* ═══════════════════════════════════════════════════
+   SECTION BLOCKS
+═══════════════════════════════════════════════════ */
+.section-block {
+    background: #ffffff;
+    border: 1px solid #e0e5ee;
+    border-radius: 8px;
+    padding: 16px 20px 20px;
+}
+
+.section-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #0176d3;
+    margin: 0 0 14px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e8f0fb;
+}
+
+/* ═══════════════════════════════════════════════════
+   DESCRIPTION FIELDS GRID  (Section 1)
+═══════════════════════════════════════════════════ */
+.fields-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px 16px;
+}
+
+.field {
+    min-width: 0;
+}
+
+.field.full-width {
+    grid-column: 1 / -1;
+}
+
+/* ═══════════════════════════════════════════════════
+   COMBINED ROW  (Hidden Fields 6col + Other Spec 6col)
+═══════════════════════════════════════════════════ */
+.half-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.half-col {
+    min-width: 0;
+}
+
+.half-col .section-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #444;
+    margin: 0 0 12px 0;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+/* Hidden fields inside the half-col use a tighter 2-col grid */
+.half-col .fields-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px 14px;
+}
+
+/* ═══════════════════════════════════════════════════
+   DESCRIPTION + ADD PRODUCT ROW  (Row 2)
+═══════════════════════════════════════════════════ */
+.desc-action-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.desc-col {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.btn-col {
+    flex: 0 0 auto;
+    padding-bottom: 1px;
+}
+
+/* ═══════════════════════════════════════════════════
+   TABLE
+═══════════════════════════════════════════════════ */
+.table-wrapper {
+    overflow-x: auto;
+    border: 1px solid #e0e5ee;
+    border-radius: 8px;
+}
+
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.custom-table thead tr {
+    background: #f3f6fb;
+}
+
+.custom-table th {
+    padding: 10px 8px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #5a6a85;
+    white-space: nowrap;
+    border-bottom: 2px solid #dde3ee;
+    text-align: left;
+}
+
+.custom-table td {
+    padding: 6px 8px;
+    border-bottom: 1px solid #f0f0f0;
+    vertical-align: middle;
+}
+
+/* Description rows (product header rows) */
+.desc-row {
+    background: #f8faff;
+}
+
+.desc-row td {
+    border-bottom: 1px solid #dde3ee;
+}
+
+.product-id {
+    font-weight: 700;
+    color: #0176d3;
+    white-space: nowrap;
+    width: 48px;
+}
+
+.desc-text {
+    font-weight: 600;
+    color: #1c2533;
+    font-size: 12px;
+    letter-spacing: 0.01em;
+}
+
+.action-cell {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.sr-number {
+    color: #8a96a8;
+    font-size: 12px;
+    width: 48px;
+    padding-left: 16px;
+}
+
+.static-label {
+    font-size: 12px;
+    color: #5a6a85;
+    font-weight: 600;
+    white-space: nowrap;
+    padding: 6px 4px;
+}
+
+.combobox-container {
+    min-width: 100px;
+}
+
+/* ═══════════════════════════════════════════════════
+   BUTTONS  (ADD row / Delete row)
+═══════════════════════════════════════════════════ */
+.add-btn {
+    background: #0176d3;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 12px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.add-btn:hover {
+    background: #0155a0;
+}
+
+.delete-btn {
+    background: transparent;
+    color: #c23934;
+    border: 1px solid #c23934;
+    border-radius: 4px;
+    padding: 3px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+}
+
+.delete-btn:hover {
+    background: #c23934;
+    color: #fff;
+}
+
+/* ═══════════════════════════════════════════════════
+   EMPTY STATE
+═══════════════════════════════════════════════════ */
+.empty-msg {
+    text-align: center;
+    padding: 32px 16px;
+    color: #8a96a8;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ═══════════════════════════════════════════════════
+   SAVE BUTTON ROW
+═══════════════════════════════════════════════════ */
+.save-section {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 4px;
+}
+
+/* ═══════════════════════════════════════════════════
+   BUTTON CONTAINER (inside fields-grid)
+═══════════════════════════════════════════════════ */
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+}

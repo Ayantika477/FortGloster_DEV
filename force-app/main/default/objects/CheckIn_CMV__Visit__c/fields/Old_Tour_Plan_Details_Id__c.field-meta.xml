@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Old_Tour_Plan_Details_Id__c</fullName>
+    <description>This field store the Old Id, required for data migration. This is an internal field which is marked as External Id. To be hidden after data migration.</description>
+    <externalId>true</externalId>
+    <label>Old Tour Plan Details Id</label>
+    <length>50</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

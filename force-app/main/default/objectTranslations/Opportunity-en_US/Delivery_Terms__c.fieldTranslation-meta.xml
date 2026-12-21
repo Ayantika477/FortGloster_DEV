@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Delivery Terms --></label>
+    <name>Delivery_Terms__c</name>
+    <picklistValues>
+        <masterLabel>1-2 Weeks</masterLabel>
+        <translation><!-- 1-2 Weeks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>2-4 Weeks</masterLabel>
+        <translation><!-- 2-4 Weeks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4-6 Weeks</masterLabel>
+        <translation><!-- 4-6 Weeks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>&gt;6 Weeks</masterLabel>
+        <translation><!-- &gt;6 Weeks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Immediate</masterLabel>
+        <translation><!-- Immediate --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

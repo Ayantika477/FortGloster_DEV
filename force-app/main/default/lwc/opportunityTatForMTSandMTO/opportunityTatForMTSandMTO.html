@@ -1,0 +1,61 @@
+<template>
+    <lightning-card  class="full-card">
+
+        <div class="tat-container">
+
+            <div class="header">
+                Technical & Costing Evaluation TAT
+            </div>
+
+            <div class="clock-section">
+
+                <div class="time-box">
+                    <div class="number">{days}</div>
+                    <div class="label">Days</div>
+                </div>
+
+                <div class="separator">:</div>
+
+                <div class="time-box">
+                    <div class="number">{hours}</div>
+                    <div class="label">Hours</div>
+                </div>
+
+                <div class="separator">:</div>
+
+                <div class="time-box">
+                    <div class="number">{minutes}</div>
+                    <div class="label">Min</div>
+                </div>
+
+                <div class="separator">:</div>
+
+                <div class="time-box">
+                    <div class="number">{seconds}</div>
+                    <div class="label">Sec</div>
+                </div>
+
+            </div>
+
+            <div class={statusClass}>
+                {statusText}
+            </div>
+
+            <div class="details">
+
+                <div class="detail-row">
+                    <span class="detail-label">Start Time</span>
+                    <span class="detail-value">{formattedStart}</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">End Time</span>
+                    <span class="detail-value">{formattedEnd}</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </lightning-card>
+</template>

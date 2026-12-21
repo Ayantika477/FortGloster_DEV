@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Expenes_Status__c</fullName>
+    <label>Expense Status</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>New</fullName>
+                <default>true</default>
+                <label>New</label>
+            </value>
+            <value>
+                <fullName>Approved By Manager</fullName>
+                <default>false</default>
+                <label>Approved By Manager</label>
+            </value>
+            <value>
+                <fullName>Approved By Finance team</fullName>
+                <default>false</default>
+                <label>Approved By Finance team</label>
+            </value>
+            <value>
+                <fullName>Rejected By Manager</fullName>
+                <default>false</default>
+                <label>Rejected By Manager</label>
+            </value>
+            <value>
+                <fullName>Rejected By Finance</fullName>
+                <default>false</default>
+                <label>Rejected By Finance</label>
+            </value>
+            <value>
+                <fullName>Send Approval To Manager</fullName>
+                <default>false</default>
+                <label>Send Approval To Manager</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

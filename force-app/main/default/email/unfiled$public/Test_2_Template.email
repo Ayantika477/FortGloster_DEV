@@ -1,0 +1,7 @@
+Hello {!Contact.FirstName}
+
+Welcome to Salesforce Environment
+
+Your Account is Associated with: {!Account.Name}
+
+Thank You for using Salesforce.

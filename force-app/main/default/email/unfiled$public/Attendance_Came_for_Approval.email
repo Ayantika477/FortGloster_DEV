@@ -1,0 +1,12 @@
+Hello {!User.Name},
+
+A record has been submitted for your approval.
+
+Record Name: {!Daily_Log__c.Name}
+Deviation : {!Daily_Log__c.Total_Deviation_Percentage__c}
+{!Daily_Log__c.Total_KM__c}
+
+Please review and approve or reject it.
+
+Thank You
+Fort Gloster

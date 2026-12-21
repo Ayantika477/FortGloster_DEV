@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Planned_Tour_Day__c</fullName>
+    <description>This Field Was Created To Check Visit Tour Day Like Day1,Day2 and so on</description>
+    <externalId>false</externalId>
+    <formula>&quot;DAY-&quot;+TEXT((Planned_Date_2__c - Tour_Plans__r.Start_Date__c)+1)</formula>
+    <label>Planned Tour Day</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,179 @@
+/* ===== OVERALL CONTAINER ===== */
+.upload-container {
+    background: linear-gradient(135deg, #f0f4ff, #e8f0fe);
+    border-radius: 12px;
+    overflow: hidden;
+    font-family: 'Salesforce Sans', Arial, sans-serif;
+    box-shadow: 0 8px 24px rgba(0, 112, 210, 0.15);
+}
+
+/* ===== HEADER ===== */
+.modal-header {
+    background: linear-gradient(90deg, #0052cc, #0070d2, #00a3e0);
+    padding: 18px 24px;
+    text-align: center;
+    border-bottom: 4px solid #003f99;
+    box-shadow: 0 4px 12px rgba(0, 80, 200, 0.4);
+}
+
+.header-title {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0;
+    text-shadow: 
+        2px 2px 4px rgba(0, 0, 0, 0.4),
+        0 0 20px rgba(255, 255, 255, 0.3);
+    -webkit-text-stroke: 0.5px rgba(255, 255, 255, 0.8);
+}
+
+/* ===== UPLOAD BODY ===== */
+.upload-body {
+    padding: 24px;
+}
+
+/* ===== UPLOAD BOX ===== */
+.upload-box {
+    background: #ffffff;
+    border: 2px dashed #0070d2;
+    border-radius: 10px;
+    padding: 28px 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 112, 210, 0.08);
+}
+
+.upload-box:hover {
+    background: #f0f8ff;
+    border-color: #005fb2;
+    box-shadow: 0 6px 18px rgba(0, 112, 210, 0.18);
+    transform: translateY(-2px);
+}
+
+.upload-icon {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.upload-hint {
+    font-size: 13px;
+    color: #5a6a85;
+    margin-bottom: 14px;
+    font-style: italic;
+}
+
+.format-hint {
+    font-size: 11px;
+    color: #0070d2;
+    margin-top: 12px;
+    font-weight: 500;
+}
+
+/* ===== UPLOAD INVOICE LABEL ===== */
+.upload-invoice-label {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #0070d2;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    display: block;
+    text-align: center;
+}
+
+/* ===== CUSTOM UPLOAD BUTTON OVERRIDE ===== */
+.custom-upload-wrapper {
+    position: relative;
+    display: inline-block;
+    margin: 10px auto;
+}
+
+/* Hide the default Salesforce upload button visually */
+.custom-upload-wrapper lightning-file-upload {
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    z-index: 2;
+}
+
+/* Custom styled button shown on top */
+.custom-upload-btn {
+    background: linear-gradient(135deg, #0070d2, #005fb2);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 12px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 112, 210, 0.4);
+    transition: all 0.3s ease;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.custom-upload-btn:hover {
+    background: linear-gradient(135deg, #005fb2, #004fa3);
+    box-shadow: 0 6px 18px rgba(0, 112, 210, 0.5);
+    transform: translateY(-2px);
+}
+
+/* ===== UPLOADED FILES SECTION ===== */
+.uploaded-section {
+    margin-top: 20px;
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 14px;
+    border: 1px solid #d0e4f7;
+    box-shadow: 0 2px 8px rgba(0, 112, 210, 0.06);
+}
+
+.uploaded-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #0070d2;
+    margin: 0 0 10px 0;
+    border-bottom: 2px solid #d0e4f7;
+    padding-bottom: 6px;
+}
+
+/* ===== FILE ITEMS ===== */
+.file-item {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg, #f0f8ff, #e8f4ff);
+    border: 1px solid #b3d4f5;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    transition: all 0.2s ease;
+}
+
+.file-item:hover {
+    background: linear-gradient(90deg, #dceeff, #c8e4ff);
+    border-color: #0070d2;
+    transform: translateX(4px);
+}
+
+.file-name {
+    font-size: 13px;
+    color: #032d60;
+    font-weight: 500;
+}
+
+/* ===== FOOTER ===== */
+.modal-footer {
+    background: linear-gradient(90deg, #f4f6f9, #eaf0fb);
+    padding: 14px 24px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    border-top: 2px solid #d0e4f7;
+    gap: 10px;
+}

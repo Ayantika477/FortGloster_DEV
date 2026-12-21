@@ -1,0 +1,326 @@
+<template>
+
+    <div class="mainWrapper">
+
+        <!-- Loading -->
+
+        <template if:true={isLoading}>
+
+            <div class="spinnerWrapper">
+
+                <lightning-spinner alternative-text="Preparing upload session" size="medium">
+                </lightning-spinner>
+
+            </div>
+
+        </template>
+
+        <!-- Main Content -->
+
+        <template if:false={isLoading}>
+
+            <!-- Header -->
+
+            <div class="header">
+
+                <div class="headerLeft">
+
+                    <div class="iconBox">
+
+                        <lightning-icon icon-name="utility:upload" size="small">
+                        </lightning-icon>
+
+                    </div>
+
+                    <div>
+
+                        <h1>ORDER REQUEST</h1>
+
+                        <p>
+                            Upload purchase order documents for review
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Upload Section -->
+
+
+            <div class="uploadContainer">
+
+                <div class="uploadGrid">
+
+                    <!-- PO Copy -->
+
+                    <div class="uploadCard poCard">
+
+                        <div class="sectionHeader">
+
+                            <div class="sectionIcon">
+
+                                <lightning-icon icon-name="doctype:pdf" size="small">
+                                </lightning-icon>
+
+                            </div>
+
+                            <div>
+
+                                <div class="sectionTitle">
+                                    PO Copy
+                                </div>
+
+                                <div class="sectionSubTitle">
+                                    Upload Purchase Order copy
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="uploadArea">
+
+                            <lightning-file-upload label="Upload PO Copy" name="poUploader" record-id={recordId}
+                                multiple onuploadfinished={handlePOUpload}>
+                            </lightning-file-upload>
+
+                            <template if:true={poFiles.length}>
+
+                                <div class="sectionFileList">
+
+                                    <template for:each={poFiles} for:item="file">
+
+                                        <div key={file.documentId} class="miniFileItem">
+
+                                            <span>{file.name}</span>
+
+                                            <button
+                                                class="removeBtn"
+                                                data-id={file.documentId}
+                                                onclick={removeFile}>
+                                                ✕
+                                            </button>
+
+                                        </div>
+
+                                    </template>
+
+                                </div>
+
+                            </template>
+
+                        </div>
+
+                    </div>
+
+                    <!-- GTP/TDS -->
+
+                    <div class="uploadCard gtpCard">
+
+                        <div class="sectionHeader">
+
+                            <div class="sectionIcon">
+
+                                <lightning-icon icon-name="doctype:excel" size="small">
+                                </lightning-icon>
+
+                            </div>
+
+                            <div>
+
+                                <div class="sectionTitle">
+                                    GTP / TDS
+                                </div>
+
+                                <div class="sectionSubTitle">
+                                    Upload technical documents
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="uploadArea">
+
+                            <lightning-file-upload label="Upload GTP / TDS" name="gtpUploader"
+                                record-id={recordId} multiple onuploadfinished={handleGTPUpload}>
+                            </lightning-file-upload>
+
+                            <template if:true={gtpFiles.length}>
+                            
+                                <div class="sectionFileList">
+                            
+                                   <template for:each={gtpFiles} for:item="file">
+                            
+                                        <div key={file.documentId} class="miniFileItem">
+                            
+                                            <span>{file.name}</span>
+                            
+                                            <button
+                                                class="removeBtn"
+                                                data-id={file.documentId}
+                                                onclick={removeFile}>
+                                                ✕
+                                            </button>
+                            
+                                        </div>
+                            
+                                    </template>
+                            
+                                </div>
+                            
+                            </template>
+
+                        </div>
+
+                    </div>
+
+                    <!-- QAP -->
+
+                    <div class="uploadCard qapCard">
+
+                        <div class="sectionHeader">
+
+                            <div class="sectionIcon">
+
+                                <lightning-icon icon-name="utility:check" size="small">
+                                </lightning-icon>
+
+                            </div>
+
+                            <div>
+
+                                <div class="sectionTitle">
+                                    QAP (If Any)
+                                </div>
+
+                                <div class="sectionSubTitle">
+                                    Upload quality assurance plan
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="uploadArea">
+
+                            <lightning-file-upload label="Upload QAP" name="qapUploader" record-id={recordId}
+                                multiple onuploadfinished={handleQAPUpload}>
+                            </lightning-file-upload>
+
+                               <template if:true={qapFiles.length}>
+                            
+                                <div class="sectionFileList">
+                            
+                                  <template for:each={qapFiles} for:item="file">
+                            
+                                        <div key={file.documentId} class="miniFileItem">
+                            
+                                            <span>{file.name}</span>
+                            
+                                            <button
+                                                class="removeBtn"
+                                                data-id={file.documentId}
+                                                onclick={removeFile}>
+                                                ✕
+                                            </button>
+                            
+                                        </div>
+                            
+                                    </template>
+                            
+                                </div>
+                            
+                            </template>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Other Documents -->
+
+                    <div class="uploadCard otherCard">
+
+                        <div class="sectionHeader">
+
+                            <div class="sectionIcon">
+
+                                <lightning-icon icon-name="doctype:attachment" size="small">
+                                </lightning-icon>
+
+                            </div>
+
+                            <div>
+
+                                <div class="sectionTitle">
+                                    Other Documents
+                                </div>
+
+                                <div class="sectionSubTitle">
+                                    Upload supporting documents
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="uploadArea">
+
+                            <lightning-file-upload label="Upload Documents" name="otherUploader"
+                                record-id={recordId} multiple onuploadfinished={handleOtherUpload}>
+                            </lightning-file-upload>
+
+
+                            <template if:true={otherFiles.length}>
+                            
+                                <div class="sectionFileList">
+                            
+                                    <template for:each={otherFiles} for:item="file">
+                            
+                                        <div key={file.documentId} class="miniFileItem">
+                            
+                                            <span>{file.name}</span>
+                            
+                                            <button
+                                                class="removeBtn"
+                                                data-id={file.documentId}
+                                                onclick={removeFile}>
+                                                ✕
+                                            </button>
+                            
+                                        </div>
+                            
+                                    </template>
+                            
+                                </div>
+                            
+                            </template>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            
+            <!-- Footer -->
+
+            <div class="footer">
+
+                <lightning-button label="Cancel" onclick={handleCancel}>
+                </lightning-button>
+
+                <lightning-button variant="brand" label="Send to Costing" onclick={handleSave}>
+                </lightning-button>
+
+            </div>
+
+        </template>
+
+    </div>
+
+</template>

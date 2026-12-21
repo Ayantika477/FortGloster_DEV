@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Costing Sub Stage --></label>
+    <name>Costing_Sub_Stage__c</name>
+    <picklistValues>
+        <masterLabel>Costing Team Review</masterLabel>
+        <translation><!-- Costing Team Review --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Final Costing</masterLabel>
+        <translation><!-- Final Costing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Forwarded to Manager for Reassignment</masterLabel>
+        <translation><!-- Forwarded to Manager for Reassignment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Technical Team Review</masterLabel>
+        <translation><!-- Technical Team Review --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

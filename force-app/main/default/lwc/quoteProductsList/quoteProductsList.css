@@ -1,0 +1,103 @@
+.title-text {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #032d60;
+}
+
+/* header (2.5rem) + 3 rows (2.5rem each) = 10rem; the rest scrolls */
+.products-scroll {
+    max-height: 10.25rem;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.products-table {
+    font-size: 0.8125rem;
+    width: 100%;
+}
+
+.products-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: #f3f3f3;
+    font-weight: 600;
+    color: #444;
+}
+
+.products-table th,
+.products-table td {
+    height: 2.5rem;
+    padding-top: 0;
+    padding-bottom: 0;
+    vertical-align: middle;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.product-link {
+    color: #0b5cab;
+    border-bottom: 1px dotted #0b5cab;
+    text-decoration: none;
+}
+
+/* ---------- Hover popover ---------- */
+.hover-card {
+    position: fixed;
+    z-index: 9999;
+    background: #ffffff;
+    border: 1px solid #c9c9c9;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+    padding: 1rem;
+}
+
+.hover-close {
+    position: absolute;
+    top: 0.25rem;
+    right: 0.5rem;
+    border: none;
+    background: transparent;
+    font-size: 1.25rem;
+    line-height: 1;
+    color: #444;
+    cursor: pointer;
+}
+
+.hover-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    padding-right: 1.25rem;
+}
+
+.hover-title {
+    font-size: 1.25rem;
+    color: #181818;
+    line-height: 1.3;
+}
+
+.hover-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem 1rem;
+    font-size: 0.8125rem;
+}
+
+.hover-label {
+    color: #5c5c5c;
+    margin-bottom: 0.125rem;
+}
+
+.hover-value {
+    color: #181818;
+}
+
+.hover-link {
+    color: #0b5cab;
+    text-decoration: none;
+}
+
+.hover-link:hover {
+    text-decoration: underline;
+}

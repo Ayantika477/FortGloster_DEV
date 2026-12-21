@@ -1,0 +1,142 @@
+<template>
+
+    <!-- HEADER -->
+    <header class="slds-modal__header">
+
+        <h2 class="slds-modal__title slds-hyphenate">
+
+            <lightning-icon
+                icon-name="utility:email"
+                size="small"
+                style="margin-right:6px;">
+            </lightning-icon>
+
+            Send Quote via Email — {quoteNumber}
+
+        </h2>
+
+        <p class="slds-m-top_xx-small"
+           style="font-size:12px; color:#f7f7f7;">
+
+            PDF will be auto-attached
+
+        </p>
+
+    </header>
+
+    <!-- BODY -->
+    <div class="slds-modal__content slds-p-around_medium">
+
+        <!-- TO -->
+        <lightning-input
+            label="To"
+            type="text"
+            value={toAddress}
+            placeholder="abc@test.com, xyz@test.com"
+            onchange={handleTo}
+            required
+            class="slds-m-bottom_small">
+        </lightning-input>
+
+        <!-- CC -->
+        <lightning-input
+            label="CC (Optional)"
+            type="text"
+            value={ccAddress}
+            placeholder="cc1@test.com, cc2@test.com"
+            onchange={handleCc}
+            class="slds-m-bottom_small">
+        </lightning-input>
+
+        <!-- SUBJECT -->
+        <lightning-input
+            label="Subject"
+            type="text"
+            value={emailSubject}
+            onchange={handleSubject}
+            required
+            class="slds-m-bottom_small">
+        </lightning-input>
+
+        <!-- BODY -->
+        <lightning-textarea
+            label="Message Body"
+            value={emailBody}
+            onchange={handleBody}
+            max-length="5000"
+            class="slds-m-bottom_small">
+        </lightning-textarea>
+
+        <!-- PDF INFO -->
+        <div class="slds-box slds-box_x-small slds-theme_shade slds-m-top_small"
+             style="display:flex; align-items:center; gap:8px;">
+
+            <lightning-icon
+                icon-name="doctype:pdf"
+                size="small">
+            </lightning-icon>
+
+            <span style="font-size:13px;">
+
+                <strong>Attachment:</strong>
+
+                Quote_{quoteNumber}.pdf
+
+            </span>
+
+        </div>
+
+        <!-- ERROR -->
+        <template if:true={errorMsg}>
+
+            <div class="slds-notify slds-notify_alert slds-theme_error slds-m-top_small"
+                 role="alert">
+
+                <span>{errorMsg}</span>
+
+            </div>
+
+        </template>
+
+        <!-- SUCCESS -->
+        <template if:true={successMsg}>
+
+            <div class="slds-notify slds-notify_alert slds-theme_success slds-m-top_small"
+                 role="alert">
+
+                <lightning-icon
+                    icon-name="utility:check"
+                    size="x-small"
+                    style="margin-right:6px;">
+                </lightning-icon>
+
+                <span>{successMsg}</span>
+
+            </div>
+
+        </template>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="slds-modal__footer">
+
+        <lightning-button
+            variant="neutral"
+            label="Cancel"
+            onclick={handleCancel}
+            disabled={isSending}>
+        </lightning-button>
+
+        <lightning-button
+            variant="brand"
+            label={sendLabel}
+            icon-name="utility:send"
+            onclick={sendEmail}
+            disabled={isSending}
+            class="slds-m-left_small">
+        </lightning-button>
+
+    </footer>
+
+</template>

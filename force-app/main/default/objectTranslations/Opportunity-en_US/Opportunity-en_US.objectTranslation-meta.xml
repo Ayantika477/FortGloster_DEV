@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <layouts>
+        <layout>New Opportunity Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+        <sections>
+            <label><!-- Project Details --></label>
+            <section>Project Details</section>
+        </sections>
+        <sections>
+            <label><!-- SPA Details --></label>
+            <section>SPA Details</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+        <sections>
+            <label><!-- Team Member --></label>
+            <section>Team Member</section>
+        </sections>
+        <sections>
+            <label><!-- Terms &amp; Conditions --></label>
+            <section>Terms &amp; Conditions</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- BOQ &amp; Technical Specifications Doc --></label>
+        <name>BOQ_Technical_Specifications_Doc</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Create Line Item(MTS) --></label>
+        <name>Create_Line_Item</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Create Line Item(MTO) --></label>
+        <name>Create_Line_Item_MTO</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Create Quote --></label>
+        <name>Create_Quote</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Email Quotation PDF --></label>
+        <name>Email_Quotation_PDF</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Final Costing --></label>
+        <name>Final_Costing</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Forward to Manager --></label>
+        <name>Forward_to_Manager</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Order Request --></label>
+        <name>PO_Upload</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Validate Order Request --></label>
+        <name>PO_Validate</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Quote Revision Request --></label>
+        <name>Quote_Revision_Request</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Raise a Query --></label>
+        <name>Raise_a_Query</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Reassign Opportunity to Costing Team --></label>
+        <name>Reassign_Opportunity_to_Costing_Team</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Send Costing Team --></label>
+        <name>Send_Costing_Team</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Send Technical Team --></label>
+        <name>Send_Technical_Team</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- SM --></label>
+        <name>Send_To_Manager</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Upload Invoice(s) --></label>
+        <name>Upload_Invoice_s</name>
+    </quickActions>
+    <validationRules>
+        <errorMessage><!-- !! Please Enter The Inspector Name !! --></errorMessage>
+        <name>Inspectors_Must_Be_Filled_In</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Before moving to the next stage, make sure the following fields are filled: Expected Order Date, Delivery Terms, Win Percentage,Payment Terms, Delivery Address . --></errorMessage>
+        <name>Opportunity_Stage_NEW</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Sub Stage is required when Stage is Costing. --></errorMessage>
+        <name>SubStage_Required_When_Costing</name>
+    </validationRules>
+    <workflowTasks>
+        <name>Order_Request_Reviewed</name>
+        <subject><!-- Order Request Reviewed --></subject>
+    </workflowTasks>
+    <workflowTasks>
+        <description><!-- The order request is reviewed by Costing and Technical team members. Now you can proceed with the next steps. --></description>
+        <name>Order_Request_Reviewed4</name>
+        <subject><!-- Order Request Reviewed --></subject>
+    </workflowTasks>
+</CustomObjectTranslation>

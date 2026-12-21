@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Standard__c</fullName>
+    <label>Standard</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Product_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>IS 7098 PART II</fullName>
+                <default>false</default>
+                <label>IS 7098 PART II</label>
+            </value>
+            <value>
+                <fullName>IEC 60502-2</fullName>
+                <default>false</default>
+                <label>IEC 60502-2</label>
+            </value>
+            <value>
+                <fullName>IS: 7098 PART I</fullName>
+                <default>false</default>
+                <label>IS: 7098 PART I</label>
+            </value>
+            <value>
+                <fullName>IS: 1554 PART I</fullName>
+                <default>false</default>
+                <label>IS: 1554 PART I</label>
+            </value>
+            <value>
+                <fullName>IEC 60502-1</fullName>
+                <default>false</default>
+                <label>IEC 60502-1</label>
+            </value>
+            <value>
+                <fullName>IS 14255</fullName>
+                <default>false</default>
+                <label>IS 14255</label>
+            </value>
+            <value>
+                <fullName>Generally As Per IS 14255</fullName>
+                <default>false</default>
+                <label>Generally As Per IS 14255</label>
+            </value>
+            <value>
+                <fullName>Generally As Per IS 7098 PART 2</fullName>
+                <default>false</default>
+                <label>Generally As Per IS 7098 PART 2</label>
+            </value>
+            <value>
+                <fullName>Generally As Per IS 694</fullName>
+                <default>false</default>
+                <label>Generally As Per IS 694</label>
+            </value>
+            <value>
+                <fullName>As Per IS 694</fullName>
+                <default>false</default>
+                <label>As Per IS 694</label>
+            </value>
+            <value>
+                <fullName>IS: 694</fullName>
+                <default>false</default>
+                <label>IS: 694</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>IS 7098 PART II</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-POWER CABLE</controllingFieldValue>
+            <valueName>IEC 60502-2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HT-AB CABLE</controllingFieldValue>
+            <valueName>Generally As Per IS 7098 PART 2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>IS: 7098 PART I</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>IS: 1554 PART I</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-POWER CABLE</controllingFieldValue>
+            <controllingFieldValue>LT-CONTROL CABLE</controllingFieldValue>
+            <valueName>IEC 60502-1</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-AB CABLE</controllingFieldValue>
+            <valueName>IS 14255</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LT-AB CABLE</controllingFieldValue>
+            <valueName>Generally As Per IS 14255</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Generally As Per IS 694</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>As Per IS 694</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROJECT WIRE</controllingFieldValue>
+            <controllingFieldValue>SOLAR WIRE</controllingFieldValue>
+            <valueName>IS: 694</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

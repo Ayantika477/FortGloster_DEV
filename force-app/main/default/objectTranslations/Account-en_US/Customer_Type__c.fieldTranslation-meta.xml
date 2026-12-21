@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Customer Type --></label>
+    <name>Customer_Type__c</name>
+    <picklistValues>
+        <masterLabel>Architect</masterLabel>
+        <translation><!-- Architect --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Consultant</masterLabel>
+        <translation><!-- Consultant --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Contractor</masterLabel>
+        <translation><!-- Contractor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dealer/Distributor</masterLabel>
+        <translation><!-- Dealer/Distributor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>End User</masterLabel>
+        <translation><!-- End User --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Goverment</masterLabel>
+        <translation><!-- Goverment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Industrial Trader</masterLabel>
+        <translation><!-- Industrial Trader --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OEM</masterLabel>
+        <translation><!-- OEM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Panel Builder</masterLabel>
+        <translation><!-- Panel Builder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Solar EPC</masterLabel>
+        <translation><!-- Solar EPC --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

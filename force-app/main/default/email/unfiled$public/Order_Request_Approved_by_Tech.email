@@ -1,0 +1,13 @@
+Hi {!Opportunity.Costing_Member__c},
+
+Order Request was approved by the Technical team.
+Please proceed with next steps.
+
+Details - 
+
+Opportunity Id- {!Opportunity.Opportunity_Id__c}
+Opportunity Name - {!Opportunity.Name}
+Approved by - {!Opportunity.Technical_Team_Member__c}
+
+Thank You
+Fort Gloster

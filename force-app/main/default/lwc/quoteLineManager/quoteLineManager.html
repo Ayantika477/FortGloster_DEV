@@ -1,0 +1,49 @@
+<template>
+    <lightning-card title="Quote Line Items">
+
+        <div class="table">
+
+            <!-- Header -->
+            <div class="header">
+                <div>Sr No.</div>
+                <div>Description</div>
+                <div>Qty</div>
+                <div>Price</div>
+                <div>Disc %</div>
+                <div>Total</div>
+                <div></div>
+            </div>
+
+            <!-- Body -->
+            <div class="body">
+                <template for:each={items} for:item="item">
+                    <div key={item.id} class="row">
+
+                        <div>{item.srNo}</div>
+
+                        <div class="desc">{item.description}</div>
+
+                        <lightning-input type="number" variant="label-hidden" value={item.qty} class="input-small"
+                            data-id={item.id} data-field="qty" onchange={handleChange}>
+                        </lightning-input>
+
+                        <div class="price">₹ {item.price}</div>
+
+                        <lightning-input type="number" variant="label-hidden" value={item.discount} class="input-small"
+                            data-id={item.id} data-field="discount" onchange={handleChange}>
+                        </lightning-input>
+
+                        <div class="total">₹ {item.total}</div>
+
+                        <lightning-button-icon icon-name="utility:delete" variant="bare" data-id={item.id}
+                            onclick={handleDelete}>
+                        </lightning-button-icon>
+
+                    </div>
+                </template>
+            </div>
+
+        </div>
+
+    </lightning-card>
+</template>

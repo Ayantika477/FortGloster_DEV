@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Distance__c</fullName>
+    <description>CheckIn Distance from Dealer/Lead Location with Visit Location in Km</description>
+    <externalId>false</externalId>
+    <formula>DISTANCE(CheckIn_CMV__Check_in_Coordinates__c,  CheckIn_CMV__Check_out_Coordinates__c , &apos;km&apos;)</formula>
+    <label>Distance In Km</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>4</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

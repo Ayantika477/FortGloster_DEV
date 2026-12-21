@@ -1,0 +1,280 @@
+:host {
+    display: block;
+    width: 100%;
+}
+
+.tat-container {
+    background: linear-gradient(180deg, #d9ebfd6e 0%, #d8d8d8 100%);
+    border: 1px solid #a2a2a24d;
+    border-radius: 32px;
+    box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.1),
+                0 0 0 1px rgba(0, 0, 0, 0.02);
+
+    padding: 2rem;
+
+    width: 100%;
+    max-width: 100%;
+
+    margin: 0;
+    box-sizing: border-box;
+
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, sans-serif;
+    transition: all 0.2s ease;
+}
+.full-card {
+    width: 100%;
+}
+.header {
+    text-align: center;
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #1d2d6b;
+    margin-bottom: 2.2rem;
+    letter-spacing: 0.4px;
+    position: relative;
+}
+
+.header::after {
+    content: '';
+    width: 95px;
+    height: 3px;
+    background: linear-gradient(90deg, #1d2d6b, #5f74c9);
+    display: block;
+    margin: 0.8rem auto 0;
+    border-radius: 20px;
+}
+
+@media (max-width: 480px) {
+    .header {
+        font-size: 1.1rem;
+        white-space: normal;
+        width: 100%;
+        text-align: center;
+        transform: none;
+        left: 0;
+    }
+}
+
+/* Clock section – responsive modern flex row */
+.clock-section {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin: 1.5rem 0 1rem;
+}
+
+.time-box {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(2px);
+    border-radius: 28px;
+    padding: 0.85rem 0.5rem;
+    min-width: 85px;
+    text-align: center;
+    box-shadow: 0 8px 20px -8px rgba(0, 0, 0, 0.08), inset 0 1px 0 rgba(255,255,255,0.6);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid rgba(42, 63, 138, 0.08);
+}
+
+.time-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 24px -12px rgba(0, 0, 0, 0.12);
+    background: white;
+}
+
+.number {
+    /* font-size: clamp(2rem, 7vw, 3.8rem);
+    font-weight: 400; */
+    font-size: 37px;
+    font-weight: 500;
+    line-height: 1.1;
+    background: linear-gradient(145deg, #1a2c5e, #2c3f7c);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    letter-spacing: -1px;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+.status.not-started {
+    background: #eef2ff;
+    color: #4256a6;
+    border: 1px solid #d6defc;
+}
+.status {
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+.label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #5b6e9c;
+    margin-top: 0.4rem;
+}
+
+.separator {
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: #b7c3e0;
+    line-height: 1;
+    align-self: center;
+    margin-bottom: 0.5rem;
+}
+
+/* status styling — dynamic classes (add your own status types) */
+.tat-container div[class*="status"] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: fit-content;
+
+    padding: 0.55rem 1.8rem;
+    margin: 1rem auto 1.2rem auto;
+
+    border-radius: 60px;
+
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+
+    text-align: center;
+
+    background: #f1f4fd;
+    color: #2d3e7a;
+    border: 1px solid #e0e7ff;
+}
+
+/* example status variants – feel free to use in your JS */
+.status-success {
+    background: #e2f3e9;
+    color: #136b47;
+    border-color: #b8e0cc;
+}
+.status-warning {
+    background: #fff0e6;
+    color: #b45f1b;
+    border-color: #ffdbbe;
+}
+.status-expired {
+    background: #ffe8eb;
+    color: #b91c2c;
+    border-color: #ffcdd3;
+}
+.status-active {
+    background: #e6edfc;
+    color: #1f489e;
+    border-color: #cbddfa;
+    box-shadow: 0 2px 8px rgba(31,72,158,0.08);
+}
+
+/* details section – clean and spaced */
+.details {
+    background: #fafcff;
+    border-radius: 24px;
+    padding: 1rem 1.25rem;
+    margin-top: 1.5rem;
+    border: 1px solid #edf2f9;
+    box-shadow: inset 0 1px 2px #ffffff80, 0 4px 10px rgba(0, 0, 0, 0.02);
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    padding: 0.65rem 0;
+    border-bottom: 1px dashed #e2eafc;
+}
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #5f729e;
+}
+
+.detail-value {
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: #14213d;
+    background: #ffffff;
+    padding: 0.25rem 0.6rem;
+    border-radius: 40px;
+    font-family: 'JetBrains Mono', 'SF Mono', monospace;
+}
+
+/* responsive refinements for tiny screens */
+@media (max-width: 550px) {
+    .tat-container {
+        padding: 1.2rem;
+        border-radius: 28px;
+    }
+    .clock-section {
+        gap: 0.3rem;
+    }
+    .time-box {
+        min-width: 68px;
+        padding: 0.5rem 0.2rem;
+        border-radius: 22px;
+    }
+    .number {
+        font-size: clamp(1.7rem, 5vw, 2.5rem);
+    }
+    .separator {
+        font-size: 1.8rem;
+        margin: 0 -0.1rem;
+    }
+    .label {
+        font-size: 0.6rem;
+    }
+    .detail-row {
+        flex-direction: column;
+        gap: 0.3rem;
+    }
+    .detail-label, .detail-value {
+        width: 100%;
+    }
+    .detail-value {
+        background: transparent;
+        padding-left: 0;
+        font-size: 0.95rem;
+    }
+    .tat-container div[class*="status"] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    }
+}
+
+/* optional subtle animation on load */
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.tat-container {
+    animation: fadeSlide 0.4s ease-out;
+}
+
+/* improve touch targets on mobile */
+@media (max-width: 480px) {
+    .time-box {
+        cursor: default;
+    }
+    .detail-row {
+        padding: 0.75rem 0;
+    }
+}

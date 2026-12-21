@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Order_request_approved_by_tech</fullName>
+        <description>Order request approved by tech</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Costing_Member__c</field>
+            <type>userLookup</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Order_Request_Approved_by_Tech</template>
+    </alerts>
+    <alerts>
+        <fullName>cost_to_tech_email</fullName>
+        <description>cost to tech email</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Technical_Team_Member__c</field>
+            <type>userLookup</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Cost_to_tech_Order_Request</template>
+    </alerts>
+    <alerts>
+        <fullName>notify_costing_user</fullName>
+        <description>notify costing user</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Costing_Member__c</field>
+            <type>userLookup</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Quote_Revision_request_approval</template>
+    </alerts>
+    <alerts>
+        <fullName>notify_sales_user</fullName>
+        <description>notify sales user</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/cost_to_sales_after_approval</template>
+    </alerts>
+    <alerts>
+        <fullName>order_request_rejected_by_tech</fullName>
+        <description>order request rejected by tech</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Costing_Member__c</field>
+            <type>userLookup</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Order_request_rejetced_By_tech</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Cost_Sent_to_Technical</fullName>
+        <field>Cost_Sent_to_Technical__c</field>
+        <literalValue>1</literalValue>
+        <name>Cost Sent to Technical</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Cost_Sent_to_Technical1</fullName>
+        <field>Cost_To_Tech_For_PO__c</field>
+        <literalValue>1</literalValue>
+        <name>Cost Sent to Technical1</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Order_Request_Approved_by_Tech</fullName>
+        <field>Order_Request_Approved_by_Tech__c</field>
+        <literalValue>1</literalValue>
+        <name>Order Request Approved by Tech</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Quote_Check</fullName>
+        <field>Quote_Check__c</field>
+        <literalValue>0</literalValue>
+        <name>Quote Check</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Quote_Check1</fullName>
+        <field>Quote_Check__c</field>
+        <literalValue>0</literalValue>
+        <name>Quote Check</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Quote_Revision_Approved</fullName>
+        <field>Quote_Revision_Approved__c</field>
+        <literalValue>1</literalValue>
+        <name>Quote Revision Approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Quote_Revision_Request</fullName>
+        <field>Quote_Revision_Request__c</field>
+        <literalValue>1</literalValue>
+        <name>Quote Revision Request</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Quote_Revision_Request1</fullName>
+        <field>Quote_Revision_Request__c</field>
+        <literalValue>1</literalValue>
+        <name>Quote Revision Request</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Quote_Revision_Request3</fullName>
+        <field>Quote_Revision_Request__c</field>
+        <literalValue>0</literalValue>
+        <name>Quote Revision Request</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Quote_uncheck</fullName>
+        <field>Check_Quote__c</field>
+        <literalValue>1</literalValue>
+        <name>Quote uncheck</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Status</fullName>
+        <field>Check_Quote__c</field>
+        <literalValue>1</literalValue>
+        <name>Update Status</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Status2</fullName>
+        <field>Quote_Check__c</field>
+        <literalValue>1</literalValue>
+        <name>Update Status</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>cost_to_sales</fullName>
+        <field>Cost_to_Sales_for_PO__c</field>
+        <literalValue>1</literalValue>
+        <name>cost to sales</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>query_raised</fullName>
+        <field>Query_Raised__c</field>
+        <literalValue>1</literalValue>
+        <name>query raised</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>rejected_update</fullName>
+        <field>Quote_Revision_Request__c</field>
+        <literalValue>0</literalValue>
+        <name>rejected update</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>stage_update</fullName>
+        <field>StageName</field>
+        <literalValue>Invoice Upload</literalValue>
+        <name>stage update</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>tech_to_cost</fullName>
+        <field>Tech_to_Cost_for_PO__c</field>
+        <literalValue>1</literalValue>
+        <name>tech to cost</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>update_Approval_message5</fullName>
+        <field>Approval_Message__c</field>
+        <literalValue>Pending Quote Revision Approval – Quote initiated by Costing Team, submitted by Sales User for revision approval.</literalValue>
+        <name>update Approval message</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>update_approval_message</fullName>
+        <field>Approval_Message__c</field>
+        <literalValue>Pending Technical Approval – Order request approved by Costing Team, forwarded to Technical Team for approval.</literalValue>
+        <name>update approval message</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>update_approval_message1</fullName>
+        <field>Approval_Message__c</field>
+        <literalValue>Pending Costing Review – Order request approved by Technical Team, returned to Costing Team for review.</literalValue>
+        <name>update approval message1</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>update_approval_message3</fullName>
+        <field>Approval_Message__c</field>
+        <literalValue>Pending Final Check – Order request approved by Costing Team, sent to Sales User for final confirmation.</literalValue>
+        <name>update approval message3</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>update_quote_approved</fullName>
+        <field>Quote_Approved__c</field>
+        <literalValue>0</literalValue>
+        <name>update quote approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>update_quote_check</fullName>
+        <field>Quote_Check__c</field>
+        <literalValue>0</literalValue>
+        <name>update quote check</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>update_quote_revision</fullName>
+        <field>Quote_Revision_Request__c</field>
+        <literalValue>1</literalValue>
+        <name>update  quote revision</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <tasks>
+        <fullName>Order_Request_Reviewed</fullName>
+        <assignedToType>owner</assignedToType>
+        <dueDateOffset>7</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <offsetFromField>User.CreatedDate</offsetFromField>
+        <priority>High</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>Order Request Reviewed</subject>
+    </tasks>
+    <tasks>
+        <fullName>Order_Request_Reviewed4</fullName>
+        <assignedToType>owner</assignedToType>
+        <description>The order request is reviewed by Costing and Technical team members. Now you can proceed with the next steps.</description>
+        <dueDateOffset>7</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <offsetFromField>Quote.CreatedDate</offsetFromField>
+        <priority>High</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>Order Request Reviewed</subject>
+    </tasks>
+</Workflow>

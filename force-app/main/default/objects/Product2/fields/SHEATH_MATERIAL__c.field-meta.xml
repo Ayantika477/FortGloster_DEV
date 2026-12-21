@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SHEATH_MATERIAL__c</fullName>
+    <label>SHEATH MATERIAL</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Product_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Extruded PVC ST1 Outer Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST1 Outer Sheath</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST1 (FR) Outer Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST1 (FR) Outer Sheath</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST1 (FRLSH) Outer Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST1 (FRLSH) Outer Sheath</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST2 Outer Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST2 Outer Sheath</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST2 (FR) Outer Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST2 (FR) Outer Sheath</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST2 (FRLSH) Outer Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST2 (FRLSH) Outer Sheath</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST3 Outer Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST3 Outer Sheath</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST3 (FR) Outer Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST3 (FR) Outer Sheath</label>
+            </value>
+            <value>
+                <fullName>Extruded PVC ST3 (FRLSH) Outer Sheath</fullName>
+                <default>false</default>
+                <label>Extruded PVC ST3 (FRLSH) Outer Sheath</label>
+            </value>
+            <value>
+                <fullName>UNSHEATHED</fullName>
+                <default>false</default>
+                <label>UNSHEATHED</label>
+            </value>
+            <value>
+                <fullName>LSZH Outer Sheath</fullName>
+                <default>false</default>
+                <label>LSZH Outer Sheath</label>
+            </value>
+            <value>
+                <fullName>LSZH Outer Sheath With ATR</fullName>
+                <default>false</default>
+                <label>LSZH Outer Sheath With ATR</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Extruded PVC ST1 Outer Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Extruded PVC ST1 (FR) Outer Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Extruded PVC ST1 (FRLSH) Outer Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Extruded PVC ST2 Outer Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Extruded PVC ST2 (FR) Outer Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Extruded PVC ST2 (FRLSH) Outer Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Extruded PVC ST3 Outer Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Extruded PVC ST3 (FR) Outer Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>Extruded PVC ST3 (FRLSH) Outer Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>UNSHEATHED</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>LSZH Outer Sheath</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SINGLE CORE FLEXIBLE</controllingFieldValue>
+            <controllingFieldValue>MULTI CORE FLEXIBLE</controllingFieldValue>
+            <valueName>LSZH Outer Sheath With ATR</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

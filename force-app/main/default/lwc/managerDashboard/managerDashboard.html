@@ -1,0 +1,66 @@
+<template>
+
+    <lightning-card title="Manager Dashboard" icon-name="standard:opportunity">
+
+        <template if:true={data}>
+
+            <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+
+                <thead>
+                    <tr>
+                        <th>Opportunity Name</th>
+                        <th>Sent By</th>
+                        <th>Note</th>
+                        <th>Re-assign User</th>
+                        <th>Status</th>
+                        <th>Assign To</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <template for:each={data} for:item="row">
+
+                        <tr key={row.oppId}>
+
+                        <td>
+                            <a href={row.oppLink} target="_blank">
+                                {row.oppName}
+                            </a>
+                        </td>
+
+                            <td>{row.sentBy}</td>
+                                                      
+
+                            <td>
+                                <div class="note-box">
+                                    {row.note}
+                                </div>
+                            </td>
+                            <td>{row.assignedUser}</td>
+                            <td>{row.status}</td>
+
+                            <td>
+                                <lightning-combobox name={row.oppId} options={row.userOptions} onchange={handleUserChange}>
+                                </lightning-combobox>
+                            </td>
+
+                            <td>
+                                <lightning-button label="Reassign" name={row.oppId} onclick={handleReassign}>
+                                </lightning-button>
+                            </td>
+
+                        </tr>
+
+                    </template>
+
+                </tbody>
+
+            </table>
+
+        </template>
+
+    </lightning-card>
+
+</template>

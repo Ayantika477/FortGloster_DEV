@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Action_Pending_from_Technical_member</fullName>
+    <columns>OPPORTUNITY.NAME</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>OPPORTUNITY.STAGE_NAME</columns>
+    <columns>OPPORTUNITY.CLOSE_DATE</columns>
+    <columns>OPPORTUNITY.AMOUNT</columns>
+    <columns>Costing_Member__c</columns>
+    <columns>MTO_created_by_Technical_Team__c</columns>
+    <columns>Technical_Team_Member__c</columns>
+    <columns>OPPORTUNITY.CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Cost_Sent_to_Technical__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <filters>
+        <field>MTO_created_by_Technical_Team__c</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <label>Action Pending from Technical member</label>
+    <sharedTo>
+        <group>FG_Tech_Team</group>
+    </sharedTo>
+</ListView>

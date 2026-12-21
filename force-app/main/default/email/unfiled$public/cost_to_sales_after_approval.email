@@ -1,0 +1,12 @@
+Hi {!Opportunity.OwnerFirstName},
+
+Submitted order request has been successfully reviewed by the Costing and technical team .
+
+Details - 
+
+Opportunity Id- {!Opportunity.Opportunity_Id__c}
+Opportunity Name- {!Opportunity.Name}
+Reviewed By- {!Opportunity.Costing_Member__c} & {!Opportunity.Technical_Team_Member__c}
+
+Thank You
+Fort Gloster

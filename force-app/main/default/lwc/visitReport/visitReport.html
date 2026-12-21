@@ -1,0 +1,120 @@
+<template>
+    <lightning-card title="User Visit Report">
+        <template if:true={isLoading}>
+            <lightning-spinner alternative-text="Loading" size="medium"></lightning-spinner>
+        </template>
+
+        <!-- <div class="slds-grid slds-gutters slds-p-horizontal_small slds-p-bottom_small slds-wrap"> -->
+            <div class="slds-grid slds-gutters slds-p-horizontal_small slds-p-bottom_small slds-wrap filter-bar">
+            <lightning-input type="date" label="From Date" value={fromDate} onchange={handleFromDate} required>
+            </lightning-input>
+
+            <lightning-input type="date" label="To Date" value={toDate} onchange={handleToDate} required>
+            </lightning-input>
+
+            <div class="slds-col slds-align-bottom slds-p-left_small">
+                <lightning-button label="Load Data" variant="brand" onclick={handleLoad}></lightning-button>
+                <lightning-button label="Refresh" icon-name="utility:refresh"
+                    onclick={handleRefresh}></lightning-button>
+                <lightning-button label="Export (Max 7 Days)" onclick={handleExport}></lightning-button>
+            </div>
+        </div>
+
+        <div class="table-wrapper">
+            <table class="custom-table">
+                <thead>
+                    <tr>
+                        <th class="sticky-col first">Full Name</th>
+                        <th class="sticky-col second"> Attendance </th>
+                        <th>BP Name</th>
+                        <th>Account Type</th>
+                        <th>Subject</th>
+                        <th>Contact Person</th>
+                        <th>Profile Name</th>
+                        <th>Bill To State</th>
+                        <th>User State</th>
+                        <th>Region</th>
+                        <th>Visit Number</th>
+                        <th>Visit Type</th>
+                        <th>Customer Status</th>
+                        <th>Purpose</th>
+                        <th>Check In</th>
+                        <th>Check Out</th>
+                        <th>Check In Address</th>
+                        <th>Check Out Address</th>
+                        <th>Total KM</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <template if:true={isNoData}>
+                        <tr>
+                            <td colspan="19" class="no-data">
+                                🚫 No data available for selected date range
+                            </td>
+                        </tr>
+                    </template>
+
+                    <template if:false={isNoData}>
+
+                        <template for:each={data} for:item="row">
+                            <template if:true={row.isUserHeader}>
+                                <tr key={row.fullName} class="user-row">
+                                    <td class="sticky-col first user-cell">👤 {row.fullName}</td>
+                                    <td class="sticky-col second"></td>
+
+                                    <td colspan="17"></td>
+                                </tr>
+                            </template>
+                            <template if:true={row.isLogHeader}>
+                                <tr key={row.dailyLogName} class="log-row">
+                                    <td class="sticky-col first"></td>
+
+                                    <td class="sticky-col second log-cell">
+                                        📄 <a href={row.dailyLogUrl} target="_blank">{row.dailyLogName}</a>
+                                    </td>
+
+                                    <td colspan="16"></td>
+                                    <td class="log-cell">
+                                        {row.logTotalKM} km
+                                    </td>
+                                </tr>
+                            </template>
+
+                            <template if:true={row.isData}>
+                                <tr key={row.visitNumber}>
+                                    <td class="sticky-col first"></td>
+                                    <td class="sticky-col second">
+                                        <!-- <a href={row.dailyLogUrl} target="_blank">{row.dailyLogName}</a> -->
+                                    </td>
+                                    <td>{row.bpName}</td>
+                                    <td>{row.accType}</td>
+                                    <td>{row.subject}</td>
+                                    <td>{row.contactPerson}</td>
+                                    <td>{row.profileName}</td>
+                                    <td>{row.billToState}</td>
+                                    <td>{row.userState}</td>
+                                    <td>{row.region}</td>
+
+                                    <td>
+                                        <a href={row.visitUrl} target="_blank">{row.visitNumber}</a>
+                                    </td>
+
+                                    <td>{row.visitType}</td>
+                                    <td>{row.customerStatus}</td>
+                                    <td>{row.purpose}</td>
+                                    <td>{row.checkIn}</td>
+                                    <td>{row.checkOut}</td>
+                                    <td>{row.checkInAddress}</td>
+                                    <td>{row.checkOutAddress}</td>
+                                    <td></td>
+                                </tr>
+                            </template>
+
+                        </template>
+                    </template>
+                
+                </tbody>
+            </table>
+        </div>
+    </lightning-card>
+</template>

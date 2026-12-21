@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Expense Status --></label>
+    <name>Expenes_Status__c</name>
+    <picklistValues>
+        <masterLabel>Approved By Finance team</masterLabel>
+        <translation><!-- Approved By Finance team --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Approved By Manager</masterLabel>
+        <translation><!-- Approved By Manager --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New</masterLabel>
+        <translation><!-- New --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rejected By Finance</masterLabel>
+        <translation><!-- Rejected By Finance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rejected By Manager</masterLabel>
+        <translation><!-- Rejected By Manager --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Send Approval To Manager</masterLabel>
+        <translation><!-- Send Approval To Manager --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

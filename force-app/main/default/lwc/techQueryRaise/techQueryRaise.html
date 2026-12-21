@@ -1,0 +1,30 @@
+<template>
+    <!-- HEADER is automatically "ADD COMMENTS" via Action Label -->
+
+    <!-- BODY / COMMENT BOX -->
+    <div class="slds-p-around_medium">
+        <lightning-textarea
+            label="Comment"
+            value={commentText}
+            onchange={handleCommentChange}
+            placeholder="Write your comment here..."
+            max-length="5000"
+            rows="6">
+        </lightning-textarea>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="slds-modal__footer slds-theme_default">
+        <lightning-button
+            label="CANCEL"
+            variant="neutral"
+            onclick={closeModal}
+            class="slds-m-right_small">
+        </lightning-button>
+        <lightning-button
+            label="SAVE"
+            variant="brand"
+            onclick={saveComment}>
+        </lightning-button>
+    </div>
+</template>

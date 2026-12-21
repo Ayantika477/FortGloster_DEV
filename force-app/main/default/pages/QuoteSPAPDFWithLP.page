@@ -1,0 +1,366 @@
+<apex:page controller="QuoteSPAPDFControllerWithLP"
+           renderAs="pdf"
+           showHeader="false"
+           sidebar="false"
+           applyBodyTag="false"
+           applyHtmlTag="false">
+<html>
+<head>
+<style>
+  @page { size: A4 landscape; margin: 8mm 7mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 7.5pt; color: #000; }
+  .hdr { width:100%; border-collapse:collapse; margin-bottom:3px; }
+  .hdr td { vertical-align:top; padding:0; }
+  .hdr-logo { width:15%; }
+  .hdr-company { text-align:right; color:#1F4E79; }
+  .hdr-company h1 { font-size:14pt; font-weight:bold; }
+  .hdr-company p { font-size:7.5pt; margin-top:1px; }
+  .title-bar { text-align:center; font-size:11pt; font-weight:bold; border:1.5px solid #000; padding:4px 0; margin-bottom:4px; letter-spacing:1px; }
+  .meta { width:100%; font-size:7.5pt; margin-bottom:5px; border-collapse:collapse; }
+  .meta td { padding:1px 0; }
+  .bold { font-weight:bold; }
+  .right { text-align:right; }
+  .center { text-align:center; }
+  .addr { font-size:7.5pt; margin-bottom:5px; line-height:1.5; }
+  .main { width:100%; border-collapse:collapse; font-size:7.5pt; margin-bottom:5px; }
+  .main th { background:#1F4E79; color:#fff; border:1px solid #000; padding:3px 2px; text-align:center; font-size:7pt; }
+  .main td { border:1px solid #aaa; padding:2px 3px; vertical-align:middle; }
+  .sec-hdr td { background:#D6DCE4; font-size:6.8pt; border:1px solid #aaa; padding:3px 4px; }
+  .sec-num { background:#1F4E79; color:#fff; text-align:center; font-weight:bold; border:1px solid #000 !important; width:3.5%; }
+  .sub-row td { font-weight:bold; text-align:right; background:#EEF0F3; border:1px solid #666; padding:2px 4px; }
+  .grand-row td { font-weight:bold; text-align:right; background:#1F4E79; color:#fff; border:1px solid #000; padding:3px 4px; font-size:8pt; }
+  .tnc { width:100%; border-collapse:collapse; font-size:6.8pt; margin-bottom:5px; }
+  .tnc td { border:1px solid #aaa; padding:2px 4px; vertical-align:top; }
+  .tnc .lbl { font-weight:bold; white-space:nowrap; width:22%; }
+  .notes { font-size:6.8pt; margin-bottom:6px; }
+  .notes ol { margin-left:14px; }
+  .notes li { margin-bottom:1px; }
+  .sig { width:100%; border-collapse:collapse; margin-top:8px; }
+  .sig td { width:33%; text-align:center; font-size:7.5pt; padding:3px; vertical-align:top; }
+  .sig-box {
+    border:1px solid #000;
+    height:55px;
+    margin:0 4px;
+    display:block;
+    font-weight:bold;
+    padding:3px 5px;
+    text-align:center;
+  }
+  .sig-label { font-size:7pt; margin-top:2px; text-align:center; }
+  .underline { text-decoration:underline; }
+</style>
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<table class="hdr">
+  <tr>
+    <td class="hdr-logo">
+      <apex:image url="{!$Resource.FGI_Logo}" width="120"/>
+    </td>
+    <td class="hdr-company">
+      <h1>FORT GLOSTER INDUSTRIES LIMITED</h1>
+      <p>PO-Fort Gloster, Bauria, Howrah</p>
+      <p>West Bengal 711310</p>
+      <p>Tel: +Tel. 6292319430</p>
+      <p>Website: www.fortgloster.com</p>
+    </td>
+  </tr>
+</table>
+
+<!-- ═══ TITLE ═══ -->
+<div class="title-bar">SPECIAL PRICE OFFER</div>
+<div style="text-align:center; font-weight:bold; font-size:12pt; margin-top:2px; margin-bottom:4px;">
+    <apex:outputText value="{!quoteRecord.Status}"/>
+</div>
+
+<!-- ═══ OFFER META ═══ -->
+<table class="meta">
+  <tr>
+    <td class="bold">Offer No : <apex:outputText value="{!quoteRecord.Name}"/></td>
+    <td class="right bold">
+      Date: <apex:outputText value="{0,date,dd MMM yyyy}"><apex:param value="{!NOW()}"/></apex:outputText>
+    </td>
+  </tr>
+</table>
+
+<!-- ═══ ADDRESS ═══ -->
+<div class="addr">
+  <p><span class="bold">To,</span></p>
+  <p class="bold"><apex:outputText value="{!quoteRecord.Account.Name}"/></p>
+  <p>
+    <apex:outputText value="{!quoteRecord.Account.BillingStreet}"/>,
+    <apex:outputText value="{!quoteRecord.Account.BillingCity}"/>,
+    <apex:outputText value="{!quoteRecord.Account.BillingState}"/> -
+    <apex:outputText value="{!quoteRecord.Account.BillingPostalCode}"/>
+  </p>
+  <p style="margin-top:3px;">
+    <span class="bold">Kind Attention:</span>
+     <apex:outputText value="{!quoteRecord.Contact.Name}"/>
+</p>
+
+<p>
+    <span class="bold">Email:</span>
+    <apex:outputText value="{!quoteRecord.Email}"/>
+</p>
+
+<p>
+    <span class="bold">Phone:</span>
+    <apex:outputText value="{!quoteRecord.Phone}"/>
+</p>
+  <p style="margin-top:3px;">
+    <span class="bold">Subject:</span>
+    <apex:outputText value="{!quoteRecord.Opportunity.Name}"/>
+  </p>
+</div>
+
+<!-- ═══ MAIN TABLE ═══ -->
+<table class="main">
+  <thead>
+    <tr>
+      <th style="width:4.5%;">Sr. No.</th>
+      <th style="width:40%;">Description, Core &amp; Sizes</th>
+      <th style="width:7%;">Qty Mtrs</th>
+      <th style="width:5%;">UOM</th>
+      <th style="width:5%;">Color</th>
+      <th style="width:7%;">LP/Mtr</th>
+      <th style="width:6%;">Disc%</th>
+      <th style="width:8%;">Unit Rate/Mtr</th>
+      <th style="width:9%;">Total Amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <apex:repeat value="{!groups}" var="grp">
+      <tr class="sec-hdr">
+        <td class="sec-num"><apex:outputText value="{!grp.sectionNum}"/></td>
+        <td colspan="8"><apex:outputText value="{!grp.sectionHeader}" escape="false"/></td>
+      </tr>
+      <apex:repeat value="{!grp.lines}" var="line">
+        <tr>
+          <td class="center"><apex:outputText value="{!line.serialNo}"/></td>
+          <td><apex:outputText value="{!line.description}"/></td>
+          <td class="right">
+            <apex:outputText value="{0,number,#,##0}"><apex:param value="{!line.qty}"/></apex:outputText>
+          </td>
+          <td class="center"><apex:outputText value="{!line.uom}"/></td>
+          <td class="center"><apex:outputText value="{!line.color}"/></td>
+          <td class="right">
+            <apex:outputText value="{0,number,#,##0}"><apex:param value="{!line.lpPerMtr}"/></apex:outputText>
+          </td>
+          <td class="right">
+            <apex:outputText value="{0,number,##0.00}"><apex:param value="{!line.discPercent}"/></apex:outputText>%
+          </td>
+          <td class="right">
+            <apex:outputText value="{0,number,#,##0.00}"><apex:param value="{!line.unitRatePerMtr}"/></apex:outputText>
+          </td>
+          <td class="right">
+            <apex:outputText value="{0,number,#,##0}"><apex:param value="{!line.totalAmount}"/></apex:outputText>
+          </td>
+        </tr>
+      </apex:repeat>
+      <tr class="sub-row">
+        <td colspan="8">Sub Total</td>
+        <td>
+          <apex:outputText value="{0,number,#,##0}"><apex:param value="{!grp.subTotal}"/></apex:outputText>
+        </td>
+      </tr>
+    </apex:repeat>
+    <tr class="grand-row">
+      <td colspan="8">Grand Total</td>
+      <td>
+        <apex:outputText value="{0,number,#,##0}"><apex:param value="{!grandTotal}"/></apex:outputText>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- ═══ TERMS AND CONDITIONS ═══ -->
+<p class="bold" style="font-size:7.5pt; margin-bottom:2px;">Terms &amp; Conditions:</p>
+<table class="tnc">
+  <tr>
+    <td class="lbl">Price Basis:</td>
+    <td>The prices quoted above are <span class="bold underline">Firm</span> inclusive of packing and forwarding but exclusive of GST/Statutory levies as per Govt.</td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Goods and Service Tax (GST):</span></td>
+    <td>GST shall be charged 18% extra. Statutory variation as applicable.</td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">TCS:</span></td>
+    <td>TCS Shall be charged extra at actual as per Government norms.</td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Force Majeure:</span></td>
+    <td>We shall not be liable to damages for any delay or default caused by conditions beyond our control.</td>
+  </tr>
+
+  <!-- ═══ DYNAMIC FROM OPPORTUNITY ═══ -->
+  <tr>
+    <td class="lbl"><span class="bold">Payment Term:</span></td>
+    <td>
+      <apex:outputText rendered="{!NOT(ISBLANK(quoteRecord.Opportunity.Payment_Terms__c))}"
+          value="{!quoteRecord.Opportunity.Payment_Terms__c}"/>
+      <apex:outputText rendered="{!ISBLANK(quoteRecord.Opportunity.Payment_Terms__c)}"
+          value="20% Advance along with PO &amp; Rest 80% against PI before Dispatch"/>
+    </td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Freight Term:</span></td>
+    <td>
+      <apex:outputText rendered="{!NOT(ISBLANK(quoteRecord.Opportunity.Freight_Terms__c))}"
+          value="{!quoteRecord.Opportunity.Freight_Terms__c}"/>
+    </td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Freight Remarks:</span></td>
+    <apex:outputText rendered="{!NOT(ISBLANK(quoteRecord.Opportunity.Freight_Remarks_if_Any__c))}"
+          value="{!quoteRecord.Opportunity.Freight_Remarks_if_Any__c}"/>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Site Location:</span></td>
+    <td>
+      <apex:outputText rendered="{!NOT(ISBLANK(quoteRecord.Opportunity.Site_Address__c))}"
+          value="{!quoteRecord.Opportunity.Site_Address__c}"/>
+    </td>
+  </tr>
+<tr>
+  <td class="lbl"><span class="bold">Validity:</span></td>
+  <td>
+    <apex:outputText rendered="{!NOT(ISBLANK(quoteRecord.ExpirationDate))}"
+        value="Our offer is valid till {0,date,dd.MM.yyyy}">
+      <apex:param value="{!quoteRecord.ExpirationDate}"/>
+    </apex:outputText>
+  </td>
+</tr>
+  <tr>
+    <td class="lbl"><span class="bold">Warranty:</span></td>
+    <td>12 months from the date of commissioning or 18 months from the date of supply, whichever expires first.</td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Tolerance:</span></td>
+    <td>Drum Tolerance: +5.00% / -5.00%. Overall Tolerance: +2.00% / -2.00%.</td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Drum Length:</span></td>
+    <td>Cable Standard drum length as per TDS. If non-standard lengths are required, FGIL reserve the right to revise prices. Drum / Cutting Charges shall be Extra as Applicable.</td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Drum Type Information:</span></td>
+    <td>Non-returnable wooden drums in packing. In case the drum type is changed we reserve the right to revise prices.</td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Third Party Inspection:</span></td>
+    <td>Shall be charged extra at actual, if applicable.</td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Type Test:</span></td>
+    <td>Type tests, if applicable, shall be charged extra at actual including the cost of sample consumed.</td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Quantity Variance:</span></td>
+    <td>Any change in quantity is subject to price revision which shall be finalised based on mutual agreement.</td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Liquidated Damages (LD):</span></td>
+    <td>Not Applicable</td>
+  </tr>
+
+  <!-- ═══ DYNAMIC INSPECTION FIELDS ═══ -->
+  <tr>
+    <td class="lbl"><span class="bold">Inspection Applicable:</span></td>
+    <td>
+      <apex:outputText rendered="{!NOT(ISBLANK(quoteRecord.Opportunity.Inspection_Involved__c))}"
+          value="{!quoteRecord.Opportunity.Inspection_Involved__c}"/>
+      <apex:outputText rendered="{!ISBLANK(quoteRecord.Opportunity.Inspection_Involved__c)}"
+          value="Not Applicable"/>
+    </td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Inspection Authority:</span></td>
+    <td>
+      <apex:outputText rendered="{!NOT(ISBLANK(quoteRecord.Opportunity.Inspection_By__c))}"
+          value="{!quoteRecord.Opportunity.Inspection_By__c}"/>
+      <apex:outputText rendered="{!ISBLANK(quoteRecord.Opportunity.Inspection_By__c)}"
+          value="Not Applicable"/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="lbl"><span class="bold">Delay in lifting of material:</span></td>
+    <td>In case offered materials are not lifted within 7 days from the date of readiness due to reasons pertaining to purchaser, inventory carrying cost @ 0.5% per week will be charged.</td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Delay in Inspection:</span></td>
+    <td>In case offered materials are not inspected within 7 days from the inspection call date, inventory carrying cost @ 0.5% per week will be charged extra.</td>
+  </tr>
+  <tr>
+    <td class="lbl"><span class="bold">Special Note:</span></td>
+    <td>The quoted rates are based on our TDS, any constructional changes, if required, will impact the rates accordingly.</td>
+  </tr>
+</table>
+
+<!-- ═══ NOTES ═══ -->
+<div class="notes">
+  <p class="bold">Note:</p>
+  <ol>
+    <li>In case of any discrepancy between the unit prices and the total price, the unit prices will govern.</li>
+    <li>The prices are valid for the entire package and not for few sizes or split order.</li>
+    <li>Please mention our quotation number in all your future correspondences.</li>
+    <li>Our offer is only for supply of cables and not for laying, erection, commissioning and supply of jointing kits.</li>
+  </ol>
+</div>
+
+<!-- ═══ SIGNATURES ═══ -->
+<p class="bold" style="font-size:7.5pt;">For FORT GLOSTER INDUSTRIES LIMITED</p>
+<table class="sig">
+  <tr>
+    <td>
+      <div class="sig-box">
+        <apex:outputText value="{!quoteRecord.Opportunity.Owner.Name}"/>
+        <br/>
+        <span style="font-size:6.5pt; color:#555;">Digital Sign</span>
+      </div>
+      <div class="sig-label"><span class="bold">Created By (Sales Person Name)</span></div>
+    </td>
+    <td>
+      <div class="sig-box">
+        <br/>
+        <span style="font-size:6.5pt; color:#555;">Digital Sign</span>
+      </div>
+      <div class="sig-label"><span class="bold">Checked BY (Dept Head)</span></div>
+    </td>
+    <td>
+      <div class="sig-box">
+        <br/>
+        <span style="font-size:6.5pt; color:#555;">Digital Sign</span>
+      </div>
+      <div class="sig-label"><span class="bold">Approved By (Functional Head)</span></div>
+    </td>
+  </tr>
+</table>
+
+<!-- ═══ BOTTOM BLOCK — now shows Sales Person, not Costing Person ═══ -->
+<div style="margin-top:8px;">
+  <p class="bold" style="font-size:7.5pt;">For FORT GLOSTER INDUSTRIES LIMITED</p>
+  <p style="margin-top:2px;">
+    <apex:outputText value="{!quoteRecord.Opportunity.Owner.Name}"/>
+  </p>
+  <p>
+    <apex:outputText rendered="{!NOT(ISBLANK(quoteRecord.Opportunity.Owner.Title))}"
+                     value="{!quoteRecord.Opportunity.Owner.Title}"/>
+    <apex:outputText rendered="{!ISBLANK(quoteRecord.Opportunity.Owner.Title)}">Sales Person</apex:outputText>
+  </p>
+  <p>
+    <apex:outputText rendered="{!NOT(ISBLANK(quoteRecord.Opportunity.Owner.MobilePhone))}"
+                     value="{!quoteRecord.Opportunity.Owner.MobilePhone}"/>
+  </p>
+  <p>
+    <apex:outputText rendered="{!NOT(ISBLANK(quoteRecord.Opportunity.Owner.Email))}"
+                     value="{!quoteRecord.Opportunity.Owner.Email}"/>
+  </p>
+</div>
+
+</body>
+</html>
+</apex:page>

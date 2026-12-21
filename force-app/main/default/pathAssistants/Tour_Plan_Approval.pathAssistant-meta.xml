@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Tour_Plan__c</entityName>
+    <fieldName>Approval_Status__c</fieldName>
+    <masterLabel>Tour Plan Approval</masterLabel>
+    <recordTypeName>Tour_Plan_Layout</recordTypeName>
+</PathAssistant>

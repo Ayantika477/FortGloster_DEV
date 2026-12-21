@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Payment Terms --></label>
+    <name>Payment_Terms__c</name>
+    <picklistValues>
+        <masterLabel>Advance</masterLabel>
+        <translation><!-- Advance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CF</masterLabel>
+        <translation><!-- CF --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Credit</masterLabel>
+        <translation><!-- Credit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LC</masterLabel>
+        <translation><!-- LC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PDC</masterLabel>
+        <translation><!-- PDC --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

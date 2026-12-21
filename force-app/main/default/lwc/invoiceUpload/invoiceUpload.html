@@ -1,0 +1,89 @@
+<template>
+    <div class="upload-container">
+
+        <!-- HEADER -->
+        <div class="modal-header">
+            <h6 class="header-title">📎 ADD ATTACHMENT</h6>
+        </div>
+
+        <!-- LOADING SPINNER (shown during Invoice creation) -->
+        <template if:true={isLoading}>
+            <div class="slds-spinner_container slds-is-fixed">
+                <lightning-spinner
+                    alternative-text="Creating Invoice..."
+                    size="medium"
+                    variant="brand">
+                </lightning-spinner>
+            </div>
+        </template>
+
+        <!-- UPLOAD AREA -->
+        <div class="upload-body slds-p-around_medium">
+
+            <!-- Upload Box -->
+            <div class="upload-box">
+                <div class="upload-icon">📤</div>
+                <p class="upload-hint">Drag & Drop your files here or click below to browse</p>
+
+                <!-- Custom Upload Wrapper -->
+                <div class="custom-upload-wrapper">
+                    <span class="upload-invoice-label">Upload Invoice</span>
+
+                    <lightning-file-upload
+                        label=""
+                        name="fileUploader"
+                        accept={acceptedFormats}
+                        record-id={recordId}
+                        onuploadfinished={handleUploadFinished}
+                        multiple>
+                    </lightning-file-upload>
+
+                    <div class="custom-upload-btn">
+                        📁 Upload Invoice
+                    </div>
+                </div>
+
+                <p class="format-hint">
+                    ✅ Supported: PDF, Excel, Word, PPT, Text, Images, ZIP & more
+                </p>
+            </div>
+
+            <!-- Uploaded Files Preview List -->
+            <template if:true={uploadedFiles.length}>
+                <div class="uploaded-section">
+                    <h4 class="uploaded-title">✅ Uploaded Files ({uploadedFiles.length})</h4>
+                    <template for:each={uploadedFiles} for:item="file">
+                        <div key={file.documentId} class="file-item">
+                            <lightning-icon
+                                icon-name="doctype:attachment"
+                                size="x-small"
+                                class="slds-m-right_x-small">
+                            </lightning-icon>
+                            <span class="file-name">{file.name}</span>
+                        </div>
+                    </template>
+                </div>
+            </template>
+
+        </div>
+
+        <!-- FOOTER -->
+        <div class="modal-footer">
+            <lightning-button
+                label="CANCEL"
+                variant="neutral"
+                onclick={handleCancel}
+                disabled={isLoading}
+                class="slds-m-right_small footer-btn">
+            </lightning-button>
+            <lightning-button
+                label="SAVE"
+                variant="brand"
+                onclick={handleDone}
+                disabled={isDoneDisabled}
+                class="footer-btn">
+            </lightning-button>
+        </div>
+
+    </div>
+</template>

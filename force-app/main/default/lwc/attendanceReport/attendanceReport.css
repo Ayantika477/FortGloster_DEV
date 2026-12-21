@@ -1,0 +1,161 @@
+:host {
+    --header-bg: #f8f9fb;
+    --border-color: #e5e7eb;
+}
+
+/* Header & Logo */
+.header-content {
+    display: flex;
+    align-items: center;
+}
+
+.header-logo {
+    height: 32px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Table Header (Desktop Only) */
+/* .table-header {
+    background-color: #748ab661; 
+    color: #444;
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 0.05rem;
+    border-bottom: 2px solid var(--border-color);
+} */
+
+/* Scroll Area */
+.scroll-area {
+    max-height: 500px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Log Rows */
+.log-row {
+    transition: background-color 0.2s;
+    border-bottom: 1px solid var(--border-color);
+    background: white;
+}
+
+.log-row:hover {
+    background-color: #f0f7ff;
+}
+
+/* Mobile Styling */
+.mobile-label {
+    font-size: 0.65rem;
+    color: #718096;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+}
+
+.data-value {
+    font-size: 0.95rem;
+    color: #2d3748;
+    font-weight: 500;
+}
+
+.data-value small {
+        font-size: 0.7rem;
+    font-weight: 700;
+    color: #369525;
+}
+
+/* Custom Badges/Pills */
+.badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+}
+
+.badge-success {
+    background-color: #059669;
+    color: white;
+}
+
+.badge-warning {
+    background-color: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fde68a;
+}
+
+/* Animation */
+.animate-fade-in {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+/* .slds-card{
+    background: linear-gradient(135deg, #16325c21 0%, #0070d252 100%) !important;
+} */
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Adjustments for Mobile */
+@media (max-width: 768px) {
+    .log-row {
+        margin: 8px;
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    }
+    .date-cell {
+        border-bottom: 1px dashed var(--border-color);
+        padding-bottom: 8px;
+        margin-bottom: 8px;
+        color: #0070d28c;
+    }
+}
+/*  MAIN BACKGROUND FOR THE TABLE CONTAINER */
+.table-container {
+    background-color: #fff5f5; /* Light Red background */
+    border: 1px solid #8381fc6a; /* Soft red border */
+    border-radius: 8px;
+    margin: 8px;
+    overflow: hidden;
+}
+
+/*  SMALL SCROLL AREA WITH CUSTOM SCROLLBAR */
+.scroll-area {
+    max-height: 450px; /* Small scroll height */
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #8381fc6a transparent;
+}
+
+/* CUSTOM SCROLLBAR FOR CHROME/SAFARI */
+.scroll-area::-webkit-scrollbar {
+    width: 6px;
+}
+
+.scroll-area::-webkit-scrollbar-thumb {
+    background-color: #8381fc6a; /* Red scroll handle */
+    border-radius: 10px;
+}
+
+/* HEADER BACKGROUND */
+.table-header {
+        background-color: rgb(27 27 255 / 15%);
+    color: #5a688c;
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 0.05rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+/* ROW STYLING */
+.log-row {
+    border-bottom: 1px solid #ddd7fe;
+    transition: background-color 0.2s;
+}
+
+.log-row:hover {
+    background-color: #fffafa; /* Highlight row on hover */
+}

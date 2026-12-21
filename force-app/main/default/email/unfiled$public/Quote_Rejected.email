@@ -1,0 +1,14 @@
+Dear Team,
+
+We would like to inform you that the quote has been rejected during the approval process.
+
+Quote Details:
+
+Quote Name: {!Quote.Name}
+Quote Status: Rejected
+
+
+
+Please review the quote details, make the necessary updates, and resubmit it for approval if required.
+
+Thank you.

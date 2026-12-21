@@ -1,0 +1,79 @@
+<template>
+    <lightning-card variant="base">
+        <div slot="title" class="slds-media slds-media_center">
+            <lightning-icon icon-name="standard:team_member" size="small"
+                            alternative-text="Opportunity Team"></lightning-icon>
+            <span class="slds-m-left_small title-text">Opportunity Team ({totalCount})</span>
+        </div>
+
+        <template if:true={hasRecords}>
+            <div class="members-scroll">
+                <ul>
+                    <template for:each={rows} for:item="row">
+                        <li key={row.id} class="member-row slds-p-horizontal_medium">
+                            <lightning-avatar src={row.photoUrl}
+                                              fallback-icon-name="standard:user"
+                                              alternative-text={row.userName}
+                                              size="medium" variant="circle"
+                                              class="slds-m-right_small"></lightning-avatar>
+                            <div class="member-info">
+                                <a href={row.userUrl} class="member-link" data-id={row.id}
+                                   onclick={handleUserClick}
+                                   onmouseenter={handleLinkEnter}
+                                   onmouseleave={handleLinkLeave}>{row.userName}</a>
+                                <div class="member-role">
+                                    <span class="role-label">Member Role:</span>
+                                    <span class="role-value">{row.role}</span>
+                                </div>
+                            </div>
+                        </li>
+                    </template>
+                </ul>
+            </div>
+        </template>
+
+        <template if:false={hasRecords}>
+            <p class="slds-p-horizontal_medium slds-text-color_weak">No team members to display.</p>
+        </template>
+    </lightning-card>
+
+    <!-- Hover popover -->
+    <template if:true={showPopover}>
+        <section class="hover-card" style={popoverStyle}
+                 onmouseenter={handlePopoverEnter}
+                 onmouseleave={handlePopoverLeave}>
+            <button class="hover-close" title="Close" onclick={closePopover}>&times;</button>
+
+            <div class="hover-header">
+                <lightning-avatar src={activeRow.photoUrl}
+                                  fallback-icon-name="standard:user"
+                                  alternative-text={activeRow.userName}
+                                  size="large" variant="circle"></lightning-avatar>
+                <div class="hover-titles">
+                    <div class="hover-title">{activeRow.opportunityName}</div>
+                    <div class="hover-title">{activeRow.userName}</div>
+                </div>
+            </div>
+
+            <div class="hover-body">
+                <div class="hover-field">
+                    <div class="hover-label">User</div>
+                    <a href={activeRow.userUrl} class="hover-link"
+                       onclick={handleHoverUserClick}>{activeRow.userName}</a>
+                </div>
+                <div class="hover-field">
+                    <div class="hover-label">Member Role</div>
+                    <div class="hover-value">{activeRow.role}</div>
+                </div>
+                <div class="hover-field">
+                    <div class="hover-label">Title</div>
+                    <div class="hover-value">{activeRow.title}</div>
+                </div>
+                <div class="hover-field">
+                    <div class="hover-label">Email</div>
+                    <div class="hover-value">{activeRow.email}</div>
+                </div>
+            </div>
+        </section>
+    </template>
+</template>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Negotiation Sub Stage --></label>
+    <name>Negotiation_Sub_Stage__c</name>
+    <picklistValues>
+        <masterLabel>PO upload</masterLabel>
+        <translation><!-- PO upload --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PO validated</masterLabel>
+        <translation><!-- PO validated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Send Quotation</masterLabel>
+        <translation><!-- Send Quotation --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

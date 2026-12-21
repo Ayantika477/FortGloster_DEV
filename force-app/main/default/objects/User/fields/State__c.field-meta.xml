@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>State__c</fullName>
+    <label>State</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <controllingField>Region__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Delhi NCR</fullName>
+                <default>false</default>
+                <label>Delhi NCR</label>
+            </value>
+            <value>
+                <fullName>Western UP</fullName>
+                <default>false</default>
+                <label>Western UP</label>
+            </value>
+            <value>
+                <fullName>Eastern UP</fullName>
+                <default>false</default>
+                <label>Eastern UP</label>
+            </value>
+            <value>
+                <fullName>Central UP</fullName>
+                <default>false</default>
+                <label>Central UP</label>
+            </value>
+            <value>
+                <fullName>Haryana</fullName>
+                <default>false</default>
+                <label>Haryana</label>
+            </value>
+            <value>
+                <fullName>Punjab</fullName>
+                <default>false</default>
+                <label>Punjab</label>
+            </value>
+            <value>
+                <fullName>J&amp;K</fullName>
+                <default>false</default>
+                <label>J&amp;K</label>
+            </value>
+            <value>
+                <fullName>Himachal Pradesh</fullName>
+                <default>false</default>
+                <label>Himachal Pradesh</label>
+            </value>
+            <value>
+                <fullName>Uttarakhand</fullName>
+                <default>false</default>
+                <label>Uttarakhand</label>
+            </value>
+            <value>
+                <fullName>Chandigarh</fullName>
+                <default>false</default>
+                <label>Chandigarh</label>
+            </value>
+            <value>
+                <fullName>Rajasthan</fullName>
+                <default>false</default>
+                <label>Rajasthan</label>
+            </value>
+            <value>
+                <fullName>Madhya Pradesh</fullName>
+                <default>false</default>
+                <label>Madhya Pradesh</label>
+            </value>
+            <value>
+                <fullName>Goa</fullName>
+                <default>false</default>
+                <label>Goa</label>
+            </value>
+            <value>
+                <fullName>Maharashtra</fullName>
+                <default>false</default>
+                <label>Maharashtra</label>
+            </value>
+            <value>
+                <fullName>Dadra Nagar Haveli &amp; Daman &amp; Diu</fullName>
+                <default>false</default>
+                <label>Dadra Nagar Haveli &amp; Daman &amp; Diu</label>
+            </value>
+            <value>
+                <fullName>Gujarat</fullName>
+                <default>false</default>
+                <label>Gujarat</label>
+            </value>
+            <value>
+                <fullName>West Bengal 1</fullName>
+                <default>false</default>
+                <label>West Bengal 1</label>
+            </value>
+            <value>
+                <fullName>West Bengal 2</fullName>
+                <default>false</default>
+                <label>West Bengal 2</label>
+            </value>
+            <value>
+                <fullName>Odisha</fullName>
+                <default>false</default>
+                <label>Odisha</label>
+            </value>
+            <value>
+                <fullName>Jharkhand</fullName>
+                <default>false</default>
+                <label>Jharkhand</label>
+            </value>
+            <value>
+                <fullName>North East</fullName>
+                <default>false</default>
+                <label>North East</label>
+            </value>
+            <value>
+                <fullName>Sikkim</fullName>
+                <default>false</default>
+                <label>Sikkim</label>
+            </value>
+            <value>
+                <fullName>Bihar</fullName>
+                <default>false</default>
+                <label>Bihar</label>
+            </value>
+            <value>
+                <fullName>Chattisgarh</fullName>
+                <default>false</default>
+                <label>Chattisgarh</label>
+            </value>
+            <value>
+                <fullName>Karnataka</fullName>
+                <default>false</default>
+                <label>Karnataka</label>
+            </value>
+            <value>
+                <fullName>Tamil Nadu</fullName>
+                <default>false</default>
+                <label>Tamil Nadu</label>
+            </value>
+            <value>
+                <fullName>Kerala</fullName>
+                <default>false</default>
+                <label>Kerala</label>
+            </value>
+            <value>
+                <fullName>Telengana</fullName>
+                <default>false</default>
+                <label>Telengana</label>
+            </value>
+            <value>
+                <fullName>Andhra Pradesh</fullName>
+                <default>false</default>
+                <label>Andhra Pradesh</label>
+            </value>
+            <value>
+                <fullName>Puducherry</fullName>
+                <default>false</default>
+                <label>Puducherry</label>
+            </value>
+            <value>
+                <fullName>Andaman &amp; Nicobar Islands</fullName>
+                <default>false</default>
+                <label>Andaman &amp; Nicobar Islands</label>
+            </value>
+            <value>
+                <fullName>Lakshadweep</fullName>
+                <default>false</default>
+                <label>Lakshadweep</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>North</controllingFieldValue>
+            <valueName>Delhi NCR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>North</controllingFieldValue>
+            <valueName>Western UP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>North</controllingFieldValue>
+            <valueName>Eastern UP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>North</controllingFieldValue>
+            <valueName>Central UP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>North</controllingFieldValue>
+            <valueName>Haryana</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>North</controllingFieldValue>
+            <valueName>Punjab</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>North</controllingFieldValue>
+            <valueName>J&amp;K</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>North</controllingFieldValue>
+            <valueName>Himachal Pradesh</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>North</controllingFieldValue>
+            <valueName>Uttarakhand</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>North</controllingFieldValue>
+            <valueName>Chandigarh</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>North</controllingFieldValue>
+            <valueName>Rajasthan</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>North</controllingFieldValue>
+            <valueName>Madhya Pradesh</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>East</controllingFieldValue>
+            <valueName>West Bengal 1</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>East</controllingFieldValue>
+            <valueName>West Bengal 2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>East</controllingFieldValue>
+            <valueName>Odisha</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>East</controllingFieldValue>
+            <valueName>Jharkhand</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>East</controllingFieldValue>
+            <valueName>North East</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>East</controllingFieldValue>
+            <valueName>Sikkim</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>East</controllingFieldValue>
+            <valueName>Bihar</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>East</controllingFieldValue>
+            <valueName>Chattisgarh</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>South</controllingFieldValue>
+            <valueName>Karnataka</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>South</controllingFieldValue>
+            <valueName>Tamil Nadu</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>South</controllingFieldValue>
+            <valueName>Kerala</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>South</controllingFieldValue>
+            <valueName>Telengana</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>South</controllingFieldValue>
+            <valueName>Andhra Pradesh</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>South</controllingFieldValue>
+            <valueName>Puducherry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>South</controllingFieldValue>
+            <valueName>Andaman &amp; Nicobar Islands</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>South</controllingFieldValue>
+            <valueName>Lakshadweep</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>West</controllingFieldValue>
+            <valueName>Goa</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>West</controllingFieldValue>
+            <valueName>Maharashtra</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>West</controllingFieldValue>
+            <valueName>Dadra Nagar Haveli &amp; Daman &amp; Diu</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>West</controllingFieldValue>
+            <valueName>Gujarat</valueName>
+        </valueSettings>
+    </valueSet>
+    <visibleLines>8</visibleLines>
+</CustomField>

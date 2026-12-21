@@ -1,0 +1,92 @@
+<!-- 
+    Usecase :- It's created for HRMS Intregration purpose.
+    1. Date Range Selection where user can select the date range for which they want to see the KM data.
+    2. 'Submit' button will trigger the integration with the HRMS system to submit the KM data for payroll processing.
+    3. 'Submit for Manager Approval' button will submit the KM data for manager approval.
+
+ -->
+<!-- 
+     Created By - Ayantika Chakraborty
+     Date - 19-03-2026
+-->
+
+<template>
+    <lightning-card title="Field Visit Tracker & KM Report">
+        <div class="slds-p-around_medium">
+            <!-- DATE RANGE -->
+            <div class="slds-grid slds-wrap slds-m-bottom_medium">
+
+                <div class="slds-col slds-size_1-of-2">
+                    <lightning-input type="date" label="Start Date" value={startDate} onchange={handleStartDate}>
+                    </lightning-input>
+                </div>
+
+                <div class="slds-col slds-size_1-of-2">
+                    <lightning-input type="date" label="End Date" value={endDate} onchange={handleEndDate}>
+                    </lightning-input>
+                </div>
+
+            </div>
+
+            <!-- TABLE -->
+            <template if:false={noData}>
+                <lightning-datatable key-field="visitId" data={data} columns={columns} draft-values={draftValues}
+                    onsave={handleSave} hide-checkbox-column save-label="Save KM">
+                </lightning-datatable>
+            </template>
+
+            <!-- NO DATA MESSAGE -->
+            <template if:true={noData}>
+                <div class="slds-align_absolute-center slds-p-around_large slds-text-color_weak">
+                    No visits available for the selected date range.
+                </div>
+            </template>
+
+
+            <template if:false={noData}>
+                <!-- TOTAL SECTION -->
+                <div class="summaryBox">
+
+                    <div class="summaryItem">
+                        <div class="title">TOTAL SYSTEM KM</div>
+                        <div class="value">{totalActualKm}</div>
+                    </div>
+
+                    <div class="summaryItem">
+                        <div class="title">TOTAL ADJUSTED KM</div>
+                        <div class="value">{totalAdjustedKm}</div>
+                    </div>
+
+                </div>
+
+                <!-- DEVIATION -->
+                <div class="deviationBox">
+
+                    Actual KM ({totalActualKm}) and Adjusted KM ({totalAdjustedKm})
+                    show a <b>{deviation}% Deviation</b>
+
+                </div>
+
+                <!-- BUTTONS -->
+                <div class="slds-align_absolute-center slds-m-top_medium">
+
+                    <template if:true={showSubmit}>
+                        <lightning-button label="Submit" variant="brand" onclick={handleSubmit}
+                            title=" This button will trigger the integration with the HRMS system to submit the KM data for payroll processing.">
+                        </lightning-button>
+                    </template>
+
+                    <template if:true={showManagerApproval}>
+                        <lightning-button label="Submit for Manager Approval" variant="brand"
+                            onclick={handleManagerSubmit}
+                            title=" This button will submit the KM data for manager approval.">
+                        </lightning-button>
+                    </template>
+
+                </div>
+            </template>
+        </div>
+
+    </lightning-card>
+
+</template>

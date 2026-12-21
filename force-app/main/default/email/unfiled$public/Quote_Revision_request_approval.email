@@ -1,0 +1,7 @@
+Hi {!Opportunity.Costing_Member__c},
+
+Quote created by you need to be revised as sales user  {!Opportunity.OwnerFirstName} want that quote to be revised . And it was successfully approved by Avishek . 
+Now you can create another quote for this opportunity - {!Opportunity.Name} . 
+
+Thank You 
+Fort Gloster

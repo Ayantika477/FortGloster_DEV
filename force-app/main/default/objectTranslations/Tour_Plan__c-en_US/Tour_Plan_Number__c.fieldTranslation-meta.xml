@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This field is used in Email Templates and Reports. Do not Delete --></help>
+    <label><!-- Tour Plan Number --></label>
+    <name>Tour_Plan_Number__c</name>
+</CustomFieldTranslation>

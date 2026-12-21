@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>Day_In_KM__c</columns>
+    <columns>Day_Out_KM__c</columns>
+    <columns>Day_In_Time__c</columns>
+    <columns>Day_Out_Time__c</columns>
+    <columns>Day_In_Latitude__c</columns>
+    <columns>Day_In_Longitude__c</columns>
+    <columns>Day_Out_Latitude__c</columns>
+    <columns>Day_Out_Longitude__c</columns>
+    <columns>Status__c</columns>
+    <columns>Total_KM__c</columns>
+    <columns>OWNER.ALIAS</columns>
+    <columns>Auto_Day_Out__c</columns>
+    <columns>CREATEDBY_USER</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

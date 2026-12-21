@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Negotiation_Sub_Stage__c</fullName>
+    <label>Negotiation Sub Stage</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Send Quotation</fullName>
+                <default>false</default>
+                <label>Send Quotation</label>
+            </value>
+            <value>
+                <fullName>PO upload</fullName>
+                <default>false</default>
+                <label>PO upload</label>
+            </value>
+            <value>
+                <fullName>PO validated</fullName>
+                <default>false</default>
+                <label>PO validated</label>
+            </value>
+            <value>
+                <fullName>Generate PO</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Generate PO</label>
+            </value>
+            <value>
+                <fullName>PO Send from Client</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PO Send from Client</label>
+            </value>
+            <value>
+                <fullName>Quote Created</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Quote Created</label>
+            </value>
+            <value>
+                <fullName>Tech Team Review</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Tech Team Review</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

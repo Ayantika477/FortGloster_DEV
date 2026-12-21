@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Checking_of_BOQ_Tech_Specification__c</fullName>
+    <defaultValue>false</defaultValue>
+    <label>Checking of BOQ &amp; Tech Specification</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

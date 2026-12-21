@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Quote_Approval_request</fullName>
+        <description>Quote Submited For Approval</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Costing_member__c</field>
+            <type>userLookup</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Quote_Submit_for_Approval</template>
+    </alerts>
+    <alerts>
+        <fullName>Quote_Approved</fullName>
+        <description>Quote Approved</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>Costing</recipient>
+            <type>opportunityTeam</type>
+        </recipients>
+        <recipients>
+            <recipient>Costing Manager</recipient>
+            <type>opportunityTeam</type>
+        </recipients>
+        <recipients>
+            <recipient>Sales Manager</recipient>
+            <type>opportunityTeam</type>
+        </recipients>
+        <recipients>
+            <recipient>anuj.kumar@fortgloster.in</recipient>
+            <type>user</type>
+        </recipients>
+        <recipients>
+            <recipient>sagar@fortgloster.in</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Quote_Approved</template>
+    </alerts>
+    <alerts>
+        <fullName>Quote_Approved1</fullName>
+        <description>Quote Approved</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>anuj.kumar@fortgloster.in</recipient>
+            <type>user</type>
+        </recipients>
+        <recipients>
+            <recipient>sagar@fortgloster.in</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Quote_Approved</template>
+    </alerts>
+    <alerts>
+        <fullName>Quote_Rejected</fullName>
+        <description>Quote Rejected</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>anuj.kumar@fortgloster.in</recipient>
+            <type>user</type>
+        </recipients>
+        <recipients>
+            <recipient>sagar@fortgloster.in</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Quote_Rejected</template>
+    </alerts>
+    <alerts>
+        <fullName>Quote_Rejected1</fullName>
+        <description>Quote Rejected</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>anuj.kumar@fortgloster.in</recipient>
+            <type>user</type>
+        </recipients>
+        <recipients>
+            <recipient>sagar@fortgloster.in</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Quote_Rejected</template>
+    </alerts>
+    <alerts>
+        <fullName>Quote_Submited_For_Approval</fullName>
+        <description>Quote Submited For Approval</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>Costing Manager</recipient>
+            <type>opportunityTeam</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Quote_Submit_for_Approval</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Quote_Rejected</fullName>
+        <field>Status</field>
+        <literalValue>Rejected</literalValue>
+        <name>Quote Rejected</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Approved</fullName>
+        <field>Status</field>
+        <literalValue>Approved</literalValue>
+        <name>Update Approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Approved_Status</fullName>
+        <field>Status</field>
+        <literalValue>Approved</literalValue>
+        <name>Update Approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Feild</fullName>
+        <field>Status</field>
+        <literalValue>In Review</literalValue>
+        <name>Update Feild</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Status</fullName>
+        <field>Status</field>
+        <literalValue>In Review</literalValue>
+        <name>Update Status</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Status_As_Approved</fullName>
+        <field>Status</field>
+        <literalValue>Approved</literalValue>
+        <name>Update Status As Approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Status_as_rejected</fullName>
+        <field>Status</field>
+        <literalValue>Rejected</literalValue>
+        <name>Update Status as rejected</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>update_approval_message</fullName>
+        <field>Approval_Message__c</field>
+        <literalValue>Pending Quote Approval – Quote created by Costing Team, submitted for final Quote Approval.</literalValue>
+        <name>update approval message</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+</Workflow>

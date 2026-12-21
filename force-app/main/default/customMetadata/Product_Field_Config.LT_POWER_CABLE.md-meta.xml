@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>LT-POWER CABLE</label>
+    <protected>false</protected>
+    <values>
+        <field>API_Names__c</field>
+        <value xsi:type="xsd:string">Product_Category_Type__c,Standard__c,Voltage_Grade__c,CONDUCTOR_TYPE_MATERIAL__c,CLASS_OF_CONDUCTOR__c,INSULATION_TYPE_MATERIAL__c,Laying_of_Core_in_Case_of_Multi_Core__c,Inner_Sheath_Material__c,Armour_Type__c,Outer_Sheath_Material__c,Colour_of_Outer_Sheath__c</value>
+    </values>
+    <values>
+        <field>Business_Unit__c</field>
+        <value xsi:type="xsd:string">LT</value>
+    </values>
+    <values>
+        <field>Field_Labels__c</field>
+        <value xsi:type="xsd:string">Product Category Type,Standard,Voltage Grade,Conductor Type / Material,Class of Conductor,Insulation Type / Material,Laying of Core in Case of Multi Core,Inner Sheath Material,Armour Type,Outer Sheath Material,Colour of Outer Sheath</value>
+    </values>
+    <values>
+        <field>Hidden_Fields__c</field>
+        <value xsi:type="xsd:string">Shape of Conductor,Core Identification</value>
+    </values>
+    <values>
+        <field>Hidden_Fields_api__c</field>
+        <value xsi:type="xsd:string">Shape_of_Conductor__c,Core_Identification__c</value>
+    </values>
+    <values>
+        <field>Product_Category__c</field>
+        <value xsi:type="xsd:string">LT-POWER CABLE</value>
+    </values>
+    <values>
+        <field>X1st_Dependency__c</field>
+        <value xsi:type="xsd:string">Business_Unit__c</value>
+    </values>
+    <values>
+        <field>X2nd_Dependency__c</field>
+        <value xsi:type="xsd:string">Product_Category__c</value>
+    </values>
+</CustomMetadata>
